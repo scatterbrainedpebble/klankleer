@@ -3462,7 +3462,7 @@ const DATA = {
             }
           ],
           "ref": "Zie: week 1, college 1, dia 56–62",
-          "theory": "<ul><li><b>Lateraal</b> (lucht langs de zijkanten van de tong): [l] = de l in <i>land</i>.</li><li><b>Trilklank</b> (serie korte afsluitingen): [r] = tongpunt-r, [ʀ] = huig-r (de ‘keel-r’), allebei de r in <i>rood</i>.</li><li><b>Approximant</b> (nauwelijks vernauwing): [j] = de j in <i>ja</i>; [ʋ] = de w in <i>wat</i> (onderlip vlak bij de boventanden).</li></ul>"
+          "theory": "<ul><li><b>Lateraal:</b> lucht langs de zijkanten van de tong.</li><li><b>Trilklank:</b> serie korte afsluitingen. [r] = tongpunt-r (rollende r), [ʀ] = huig-r (keel-r).</li><li><b>Approximant:</b> nauwelijks vernauwing. [ʋ] = de w in <i>wat</i> (onderlip vlak bij de boventanden).</li></ul>"
         },
         {
           "code": "KLC1D54V1",
