@@ -5358,7 +5358,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 56 en 59",
           "image": null,
           "alt": "",
-          "theory": "<p>Dit is een combinatie van twee wijzen: lateraal (lucht langs de zijkanten van de tong) en fricatief (ruis door turbulentie).</p>"
+          "theory": "<ul><li><b>Lateraal:</b> lucht langs de zijkanten van de tong.</li><li><b>Fricatief:</b> ruis door een smalle doorgang (turbulentie).</li><li><b>Zelf horen:</b> zeg een lange [l]: rustig, geen ruis (laterale approximant). Blaas dan met dezelfde tongstand hard en zonder stem: nu hoor je ruis langs de zijkanten. Dat is de laterale fricatief [ɬ].</li></ul>"
         },
         {
           "code": "KLC1D61V1",
@@ -5716,7 +5716,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 47",
           "image": "images/KLC1D47V39.webp",
           "alt": "IPA-tabel van de pulmonische consonanten met één kop vervangen door een rood vraagteken",
-          "theory": "<p>De lucht stroomt langs de zijkanten van de tong en een turbulente luchtstroom geeft een ruisachtig geluid.</p>"
+          "theory": "<ul><li><b>Lateraal:</b> lucht langs de zijkanten van de tong.</li><li><b>Fricatief:</b> ruis door een smalle doorgang (turbulentie).</li><li><b>Zelf horen:</b> zeg een lange [l]: rustig, geen ruis (laterale approximant). Blaas dan met dezelfde tongstand hard en zonder stem: nu hoor je ruis langs de zijkanten. Dat is de laterale fricatief [ɬ].</li></ul>"
         },
         {
           "code": "KLC1D66V3",
