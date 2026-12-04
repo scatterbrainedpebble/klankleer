@@ -5049,14 +5049,22 @@ const DATA = {
                 "tap or flap",
                 "tap",
                 "flap",
-                "taps"
+                "taps",
+                "flap or tap",
+                "tap of flap",
+                "flap of tap",
+                "tap",
+                "flap",
+                "flap",
+                "tap",
+                "flaps"
               ]
             },
             {
               "text": "</p>"
             }
           ],
-          "correct": "Tap or Flap (tap)",
+          "correct": "Tap or Flap",
           "ref": "Zie: week 1, college 1, dia 47",
           "image": "images/KLC1D47V37.webp",
           "alt": "IPA-tabel van de pulmonische consonanten met één kop vervangen door een rood vraagteken",
@@ -5196,14 +5204,22 @@ const DATA = {
                 "tap or flap",
                 "tap",
                 "flap",
-                "taps"
+                "taps",
+                "flap or tap",
+                "tap of flap",
+                "flap of tap",
+                "tap",
+                "flap",
+                "flap",
+                "tap",
+                "flaps"
               ]
             },
             {
               "text": "</p>"
             }
           ],
-          "correct": "tap or flap (tap)",
+          "correct": "tap or flap",
           "ref": "Zie: week 1, college 1, dia 61",
           "image": null,
           "alt": "",
