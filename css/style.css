@@ -1217,7 +1217,8 @@ details.cat[open] .chev {
   color: var(--muted);
 }
 
-.dq-example b {
+/* Het voorbeeldwoord zelf in gewone tekstkleur; de letters die de klank maken vet (dou<b>ch</b>e). */
+.dq-example .dq-word {
   color: var(--ink);
 }
 

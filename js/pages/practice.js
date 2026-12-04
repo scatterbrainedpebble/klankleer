@@ -214,8 +214,16 @@ function renderPractice(page, college) {
 
     let question;
     if (state.book[item.code]) {
-      // Al beantwoord in deze ronde: alleen bekijken.
-      question = answeredCard(item);
+      // Al beantwoord in deze ronde: alleen bekijken. Had je hem onjuist, dan kun je hem
+      // met de knop 'Nu opnieuw proberen' meteen nog een keer doen.
+      question = answeredCard(item, () => {
+        const again = tryAgainCard(item, () => {
+          nextButton.classList.add('primary');
+          focusLater(nextButton);
+        });
+        question.replaceWith(again);
+        question = again;
+      });
     } else {
       question = renderQuestion(item, {
         onAnswer: (score, max, given) => {
@@ -255,9 +263,10 @@ function renderPractice(page, college) {
 
 /**
  * Een vraag die je in deze ronde al beantwoord hebt, blijft zichtbaar maar staat op slot.
- * Had je hem goed, dan zie je de oplossing. Had je hem onjuist, dan niet: hij komt nog terug.
+ * Had je hem goed, dan zie je de oplossing. Had je hem onjuist, dan niet: hij komt nog terug,
+ * maar met de knop 'Nu opnieuw proberen' (onTryAgain) kun je hem ook meteen nog eens doen.
  */
-function answeredCard(item) {
+function answeredCard(item, onTryAgain) {
   const correct = status(item) === 'good';
   const fixedLater = correct && Boolean(state.book[item.code].fixed);
   const comesBackSoon = !correct && inRetry(item);
@@ -281,18 +290,64 @@ function answeredCard(item) {
   }
 
   // Had je hem onjuist, dan zie je je eigen antwoord van toen terug (als dat bewaard is).
+  const given = state.book[item.code].given;
   const card = renderQuestion(item, {
     view: correct ? 'solved' : 'locked',
-    given: state.book[item.code].given,
+    given,
   });
-  return add(
-    card,
-    h(
-      'div',
-      { class: 'feedback show ' + (correct ? 'good' : 'bad') },
-      h('div', { class: 'score' }, headline),
-      h('div', {}, explanation),
-      refLine(item),
-    ),
+  const feedback = h(
+    'div',
+    { class: 'feedback show ' + (correct ? 'good' : 'bad') },
+    h('div', { class: 'score' }, headline),
+    h('div', {}, explanation),
   );
+  if (!correct && !hasAnswer(given)) {
+    // Antwoorden uit een oudere versie van de site (of een leeg nagekeken vraag) hebben niets bewaard.
+    add(feedback, h('div', { class: 'muted small' }, 'Je antwoord van toen is niet bewaard.'));
+  }
+  add(feedback, refLine(item));
+  if (!correct && onTryAgain) {
+    add(feedback, h('div', { class: 'btns' }, button('Nu opnieuw proberen', onTryAgain)));
+  }
+  return add(card, feedback);
+}
+
+/** Is er bij een antwoord iets ingevuld of gekozen? (Een leeg veld of lege lijst telt niet.) */
+function hasAnswer(given) {
+  if (given == null) {
+    return false;
+  }
+  if (Array.isArray(given)) {
+    return given.some((value) => String(value).trim() !== '');
+  }
+  if (typeof given === 'object') {
+    return Object.keys(given).length > 0;
+  }
+  return String(given).trim() !== '';
+}
+
+/**
+ * Een vraag die je in deze ronde onjuist had, nog een keer doen vanaf zijn gewone plek.
+ * Het telt als een herhaling: goed = de vraag staat op goed en komt niet meer terug;
+ * onjuist = hij blijft onjuist en komt later nog terug. De onderdelen die je de vorige keer
+ * al goed had, staan er meteen in. done() wordt aangeroepen na het nakijken.
+ */
+function tryAgainCard(item, done) {
+  const lastAnswer = state.book[item.code].given;
+  let answered = false;
+  return renderQuestion(item, {
+    keepRight: lastAnswer,
+    onAnswer: (score, max, given) => {
+      if (answered) {
+        return;
+      }
+      answered = true;
+      const correct = score === max;
+      // Weer onjuist? Dan blijft hij onjuist staan; aan het eind van de ronde komen alle
+      // onjuiste vragen nog een keer (zie advance in renderPractice).
+      recordAgain(item, correct, given);
+      done();
+    },
+    onOverride: () => override(item, false),
+  });
 }

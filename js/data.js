@@ -1840,7 +1840,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "piano"
+              "example": "**p**iano"
             },
             {
               "text": "<p>[z]</p>",
@@ -1848,7 +1848,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "zee"
+              "example": "**z**ee"
             },
             {
               "text": "<p>[d]</p>",
@@ -1856,7 +1856,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "doek"
+              "example": "**d**oek"
             },
             {
               "text": "<p>[k]</p>",
@@ -1864,7 +1864,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "kool"
+              "example": "**k**ool"
             },
             {
               "text": "<p>[b]</p>",
@@ -1872,7 +1872,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "boek"
+              "example": "**b**oek"
             },
             {
               "text": "<p>[s]</p>",
@@ -1880,7 +1880,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "storm"
+              "example": "**s**torm"
             },
             {
               "text": "<p>[t]</p>",
@@ -1888,7 +1888,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "tak"
+              "example": "**t**ak"
             },
             {
               "text": "<p>[g]</p>",
@@ -1896,7 +1896,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "goal"
+              "example": "**g**oal"
             }
           ],
           "zones": [
@@ -3232,7 +3232,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "piano"
+              "example": "**p**iano"
             },
             {
               "text": "<p>[v]</p>",
@@ -3240,7 +3240,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "vier"
+              "example": "**v**ier"
             },
             {
               "text": "<p>[ŋ]</p>",
@@ -3248,7 +3248,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "bang"
+              "example": "ba**ng**"
             },
             {
               "text": "<p>[d]</p>",
@@ -3256,7 +3256,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "doek"
+              "example": "**d**oek"
             },
             {
               "text": "<p>[s]</p>",
@@ -3264,7 +3264,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "storm"
+              "example": "**s**torm"
             }
           ],
           "zones": [
@@ -3407,7 +3407,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "leren"
+              "example": "**l**eren"
             },
             {
               "text": "<p>[r]</p>",
@@ -3415,7 +3415,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "ramp (tongpunt-r)"
+              "example": "**r**amp (tongpunt-r)"
             },
             {
               "text": "<p>[j]</p>",
@@ -3423,7 +3423,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "jaar"
+              "example": "**j**aar"
             },
             {
               "text": "<p>[ʋ]</p>",
@@ -3431,7 +3431,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "waar"
+              "example": "**w**aar"
             },
             {
               "text": "<p>[ʀ]</p>",
@@ -3439,7 +3439,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "ramp (huig-r)"
+              "example": "**r**amp (huig-r)"
             }
           ],
           "zones": [
@@ -3480,7 +3480,7 @@ const DATA = {
             }
           ],
           "ref": "Zie: week 1, college 1, dia 56–62",
-          "theory": "<ul><li><b>Lateraal:</b> lucht langs de zijkanten van de tong.</li><li><b>Trilklank:</b> serie korte afsluitingen. [r] = tongpunt-r (rollende r), [ʀ] = huig-r (keel-r).</li><li><b>Approximant:</b> nauwelijks vernauwing. [ʋ] = de w in <i>wat</i> (onderlip vlak bij de boventanden).</li></ul>"
+          "theory": "<ul><li><b>Lateraal:</b> lucht langs de zijkanten van de tong.</li><li><b>Trilklank:</b> serie korte afsluitingen. [r] = tongpunt-r (rollende r), [ʀ] = huig-r (keel-r).</li><li><b>Approximant:</b> nauwelijks vernauwing. [ʋ] = de w in <i><b>w</b>at</i> (onderlip vlak bij de boventanden).</li></ul>"
         },
         {
           "code": "KLC1D54V1",
@@ -3530,7 +3530,7 @@ const DATA = {
           "title": "Wijze – plosieven en fricatieven",
           "cat": "Wijze",
           "type": "blanks",
-          "question": "<p>Wat is de Nederlandse naam voor plosieven?</p>",
+          "question": "<p>Wat is een ander Nederlands woord voor plosieven?</p>",
           "segs": [
             {
               "text": "<p>"
@@ -3695,7 +3695,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "kool"
+              "example": "**k**ool"
             },
             {
               "text": "<p>[m]</p>",
@@ -3703,7 +3703,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "maat"
+              "example": "**m**aat"
             },
             {
               "text": "<p>[ɹ]</p>",
@@ -3711,7 +3711,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "maar"
+              "example": "maa**r** (Gooise r)"
             },
             {
               "text": "<p>[b]</p>",
@@ -3719,7 +3719,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "boek"
+              "example": "**b**oek"
             }
           ],
           "zones": [
@@ -3884,7 +3884,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 47 en 51",
           "image": null,
           "alt": "",
-          "theory": "<p>Genoemd naar de uvula, de huig. De huig-r [ʀ] is uvulair, net als [χ] in gans.</p>"
+          "theory": "<p>Genoemd naar de uvula, de huig. De huig-r [ʀ] is uvulair, net als [χ] in <i><b>g</b>ans</i>.</p>"
         },
         {
           "code": "KLC1D47V33",
@@ -3932,7 +3932,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "ramp (tongpunt-r)"
+              "example": "**r**amp (tongpunt-r)"
             },
             {
               "text": "<p>[ɾ]</p>",
@@ -3940,7 +3940,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "bureau"
+              "example": "bu**r**eau (tongpunt-r, één tikje)"
             },
             {
               "text": "<p>[l]</p>",
@@ -3948,7 +3948,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "leren"
+              "example": "**l**eren"
             }
           ],
           "zones": [
@@ -3987,7 +3987,7 @@ const DATA = {
             }
           ],
           "ref": "Zie: week 1, college 1, dia 56–62",
-          "theory": "<ul><li><b>[r]</b> trilklank: rollende tongpunt-r, zoals in <i>rood</i>.</li><li><b>[ɾ]</b> tap: één tikje van de tongpunt, zoals de r in <i>bureau</i>.</li><li><b>[l]</b> lateraal: lucht langs de zijkanten van de tong.</li></ul>"
+          "theory": "<ul><li><b>[r]</b> trilklank: rollende tongpunt-r, zoals in <i><b>r</b>ood</i>.</li><li><b>[ɾ]</b> tap: één tikje van de tongpunt, zoals de r in <i>bu<b>r</b>eau</i>.</li><li><b>[l]</b> lateraal: lucht langs de zijkanten van de tong.</li></ul>"
         },
         {
           "code": "KLC1D47V16",
@@ -4049,7 +4049,7 @@ const DATA = {
               "y": 71.14,
               "w": 2.125,
               "h": 2.25,
-              "example": "ramp (huig-r)"
+              "example": "**r**amp (huig-r)"
             },
             {
               "text": "<p>m</p>",
@@ -4057,7 +4057,7 @@ const DATA = {
               "y": 71.14,
               "w": 2.125,
               "h": 2.25,
-              "example": "maat"
+              "example": "**m**aat"
             },
             {
               "text": "<p>ɣ</p>",
@@ -4065,7 +4065,7 @@ const DATA = {
               "y": 71.14,
               "w": 2.125,
               "h": 2.25,
-              "example": "dertig duizend"
+              "example": "derti**g** duizend"
             },
             {
               "text": "<p>j</p>",
@@ -4073,7 +4073,7 @@ const DATA = {
               "y": 71.14,
               "w": 2.125,
               "h": 2.25,
-              "example": "jaar"
+              "example": "**j**aar"
             },
             {
               "text": "<p>ʋ</p>",
@@ -4081,7 +4081,7 @@ const DATA = {
               "y": 71.14,
               "w": 2.125,
               "h": 2.25,
-              "example": "waar"
+              "example": "**w**aar"
             },
             {
               "text": "<p>l</p>",
@@ -4089,7 +4089,7 @@ const DATA = {
               "y": 71.14,
               "w": 2.125,
               "h": 2.25,
-              "example": "leren"
+              "example": "**l**eren"
             },
             {
               "text": "<p>h</p>",
@@ -4097,7 +4097,7 @@ const DATA = {
               "y": 71.14,
               "w": 2.125,
               "h": 2.25,
-              "example": "hulp"
+              "example": "**h**ulp"
             },
             {
               "text": "<p>k</p>",
@@ -4105,7 +4105,7 @@ const DATA = {
               "y": 71.14,
               "w": 2.125,
               "h": 2.25,
-              "example": "kool"
+              "example": "**k**ool"
             },
             {
               "text": "<p>ɟ</p>",
@@ -4113,7 +4113,7 @@ const DATA = {
               "y": 71.14,
               "w": 2.125,
               "h": 2.25,
-              "example": "adieu (d + j tussen klinkers)"
+              "example": "a**di**eu (d + j tussen klinkers)"
             },
             {
               "text": "<p>w</p>",
@@ -4121,7 +4121,7 @@ const DATA = {
               "y": 71.14,
               "w": 2.125,
               "h": 2.25,
-              "example": "bouwen"
+              "example": "bou**w**en"
             },
             {
               "text": "<p>x</p>",
@@ -4129,7 +4129,7 @@ const DATA = {
               "y": 71.14,
               "w": 2.125,
               "h": 2.25,
-              "example": "goud"
+              "example": "**g**oud"
             },
             {
               "text": "<p>g</p>",
@@ -4137,7 +4137,7 @@ const DATA = {
               "y": 71.14,
               "w": 2.125,
               "h": 2.25,
-              "example": "goal"
+              "example": "**g**oal"
             },
             {
               "text": "<p>z</p>",
@@ -4145,7 +4145,7 @@ const DATA = {
               "y": 71.14,
               "w": 2.125,
               "h": 2.25,
-              "example": "zee"
+              "example": "**z**ee"
             },
             {
               "text": "<p>c</p>",
@@ -4153,7 +4153,7 @@ const DATA = {
               "y": 71.14,
               "w": 2.125,
               "h": 2.25,
-              "example": "potje"
+              "example": "po**tj**e"
             },
             {
               "text": "<p>ʒ</p>",
@@ -4161,7 +4161,7 @@ const DATA = {
               "y": 71.14,
               "w": 2.125,
               "h": 2.25,
-              "example": "bagage"
+              "example": "baga**g**e"
             },
             {
               "text": "<p>d</p>",
@@ -4169,7 +4169,7 @@ const DATA = {
               "y": 84.912,
               "w": 2.125,
               "h": 2.25,
-              "example": "doek"
+              "example": "**d**oek"
             },
             {
               "text": "<p>p</p>",
@@ -4177,7 +4177,7 @@ const DATA = {
               "y": 84.912,
               "w": 2.125,
               "h": 2.25,
-              "example": "piano"
+              "example": "**p**iano"
             },
             {
               "text": "<p>ɹ</p>",
@@ -4185,7 +4185,7 @@ const DATA = {
               "y": 84.912,
               "w": 2.125,
               "h": 2.25,
-              "example": "maar"
+              "example": "maa**r** (Gooise r)"
             },
             {
               "text": "<p>b</p>",
@@ -4193,7 +4193,7 @@ const DATA = {
               "y": 84.912,
               "w": 2.125,
               "h": 2.25,
-              "example": "boek"
+              "example": "**b**oek"
             },
             {
               "text": "<p>ʃ</p>",
@@ -4201,7 +4201,7 @@ const DATA = {
               "y": 84.912,
               "w": 2.125,
               "h": 2.25,
-              "example": "douche"
+              "example": "dou**ch**e"
             },
             {
               "text": "<p>ɲ</p>",
@@ -4209,7 +4209,7 @@ const DATA = {
               "y": 84.912,
               "w": 2.125,
               "h": 2.25,
-              "example": "oranje"
+              "example": "ora**nj**e"
             },
             {
               "text": "<p>f</p>",
@@ -4217,7 +4217,7 @@ const DATA = {
               "y": 84.912,
               "w": 2.125,
               "h": 2.25,
-              "example": "fier"
+              "example": "**f**ier"
             },
             {
               "text": "<p>ʔ</p>",
@@ -4225,7 +4225,7 @@ const DATA = {
               "y": 84.912,
               "w": 2.125,
               "h": 2.25,
-              "example": "be_amen"
+              "example": "be**_**amen"
             },
             {
               "text": "<p>ɱ</p>",
@@ -4233,7 +4233,7 @@ const DATA = {
               "y": 84.912,
               "w": 2.125,
               "h": 2.25,
-              "example": "onweer"
+              "example": "o**n**weer"
             },
             {
               "text": "<p>s</p>",
@@ -4241,7 +4241,7 @@ const DATA = {
               "y": 84.912,
               "w": 2.125,
               "h": 2.25,
-              "example": "storm"
+              "example": "**s**torm"
             },
             {
               "text": "<p>r</p>",
@@ -4249,7 +4249,7 @@ const DATA = {
               "y": 84.912,
               "w": 2.125,
               "h": 2.25,
-              "example": "ramp (tongpunt-r)"
+              "example": "**r**amp (tongpunt-r)"
             },
             {
               "text": "<p>v</p>",
@@ -4257,7 +4257,7 @@ const DATA = {
               "y": 84.912,
               "w": 2.125,
               "h": 2.25,
-              "example": "vier"
+              "example": "**v**ier"
             },
             {
               "text": "<p>ŋ</p>",
@@ -4265,7 +4265,7 @@ const DATA = {
               "y": 84.912,
               "w": 2.125,
               "h": 2.25,
-              "example": "bang"
+              "example": "ba**ng**"
             },
             {
               "text": "<p>t</p>",
@@ -4273,7 +4273,7 @@ const DATA = {
               "y": 84.912,
               "w": 2.125,
               "h": 2.25,
-              "example": "tak"
+              "example": "**t**ak"
             },
             {
               "text": "<p>n</p>",
@@ -4281,7 +4281,7 @@ const DATA = {
               "y": 84.912,
               "w": 2.125,
               "h": 2.25,
-              "example": "nu"
+              "example": "**n**u"
             }
           ],
           "zones": [
@@ -4703,7 +4703,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 47 en 51",
           "image": null,
           "alt": "",
-          "theory": "<p>Post betekent achter: net achter de alveolen. In het Nederlands zijn dat [ʃ] en [ʒ], zoals in bagage.</p>"
+          "theory": "<p>Post betekent achter: net achter de alveolen. In het Nederlands zijn dat [ʃ] en [ʒ], zoals in <i>baga<b>g</b>e</i>.</p>"
         },
         {
           "code": "KLC1D47V26",
@@ -4752,7 +4752,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "gans (zuidelijke uitspraak)"
+              "example": "**g**ans (zuidelijke uitspraak)"
             },
             {
               "text": "<p>[g]</p>",
@@ -4760,7 +4760,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "goal"
+              "example": "**g**oal"
             },
             {
               "text": "<p>[n]</p>",
@@ -4768,7 +4768,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "nu"
+              "example": "**n**u"
             },
             {
               "text": "<p>[w]</p>",
@@ -4776,7 +4776,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "bouwen"
+              "example": "bou**w**en"
             },
             {
               "text": "<p>[z]</p>",
@@ -4784,7 +4784,7 @@ const DATA = {
               "y": 72,
               "w": 3.5,
               "h": 2,
-              "example": "zee"
+              "example": "**z**ee"
             }
           ],
           "zones": [
@@ -4835,7 +4835,7 @@ const DATA = {
             }
           ],
           "ref": "Zie: week 1, college 1, dia 56–62",
-          "theory": "<p>[χ] is de eerste klank in gans: een fricatief. [g] is de stemhebbende tegenhanger van [k], zoals in goal: een plosief. [w] is een approximant.</p>"
+          "theory": "<p>[χ] is de eerste klank in <i><b>g</b>ans</i>: een fricatief. [g] is de stemhebbende tegenhanger van [k], zoals in <i><b>g</b>oal</i>: een plosief. [w] is een approximant.</p>"
         },
         {
           "code": "KLC1D47V21",
@@ -4864,7 +4864,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 62",
           "image": null,
           "alt": "",
-          "theory": "<p>Approximanten heten ook halfvocalen of halfklinkers. Voorbeelden: [j] in jan en [ʋ] in wesp. Vergelijk [i] met [j].</p>"
+          "theory": "<p>Approximanten heten ook halfvocalen of halfklinkers. Voorbeelden: [j] in <i><b>j</b>an</i> en [ʋ] in <i><b>w</b>esp</i>. Vergelijk [i] met [j].</p>"
         },
         {
           "code": "KLC1D62V1",
@@ -5027,7 +5027,7 @@ const DATA = {
           "cat": "Wijze",
           "type": "card",
           "front": "<p>Welke klank is [χ]?</p>",
-          "back": "<p>De eerste klank in <em>gans</em> (een fricatief)</p>",
+          "back": "<p>De eerste klank in <em><b>g</b>ans</em> (een fricatief)</p>",
           "ref": "Zie: week 1, college 1, dia 56",
           "image": null,
           "alt": "",
@@ -5260,7 +5260,7 @@ const DATA = {
               "text": "</p>"
             }
           ],
-          "correct": "Lateral approximant (laterale approximant)",
+          "correct": "Lateral approximant",
           "ref": "Zie: week 1, college 1, dia 47",
           "image": "images/KLC1D47V41.webp",
           "alt": "IPA-tabel van de pulmonische consonanten met één kop vervangen door een rood vraagteken",
@@ -5291,7 +5291,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 47 en 51",
           "image": null,
           "alt": "",
-          "theory": "<p>Genoemd naar het palatum. De Nederlandse [j] is palataal. Door assimilatie hoor je ook [ɲ], zoals in aanjagen.</p>"
+          "theory": "<p>Genoemd naar het palatum. De Nederlandse [j] is palataal. Door assimilatie hoor je ook [ɲ], zoals in <i>aa<b>n</b>jagen</i>.</p>"
         },
         {
           "code": "KLC1D47V28",
@@ -5371,7 +5371,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 61",
           "image": null,
           "alt": "",
-          "theory": "<p><b>[r]</b> trilklank: rollende tongpunt-r, zoals in <i>rood</i>.<br><b>[ɾ]</b> tap: één tikje van de tongpunt, zoals de r in <i>bureau</i>.<br>Op de dia: de tt in Amerikaans-Engels <i>better</i> is ook een [ɾ].</p>"
+          "theory": "<p><b>[r]</b> trilklank: rollende tongpunt-r, zoals in <i><b>r</b>ood</i>.<br><b>[ɾ]</b> tap: één tikje van de tongpunt, zoals de r in <i>bu<b>r</b>eau</i>.<br>Op de dia: de tt in Amerikaans-Engels <i>be<b>tt</b>er</i> is ook een [ɾ].</p>"
         },
         {
           "code": "KLC1D47V36",
@@ -5671,11 +5671,11 @@ const DATA = {
               "text": "</p>"
             }
           ],
-          "correct": "lateral approximant (laterale approximant)",
+          "correct": "lateral approximant",
           "ref": "Zie: week 1, college 1, dia 59 en 62",
           "image": null,
           "alt": "",
-          "theory": "<p>Dit is een combinatie van lateraal en approximant. De Nederlandse [l] hoort hier.</p>"
+          "theory": "<ul><li><b>Lateraal:</b> lucht langs de zijkanten van de tong.</li><li><b>Approximant:</b> de tong komt dichtbij, maar niet zo dicht dat je ruis hoort.</li><li><b>Voorbeeld:</b> de [l] in <i><b>l</b>am</i>.</li><li><b>Zelf horen:</b> zeg een lange [l]: rustig, geen ruis. Blaas je met dezelfde tongstand hard en zonder stem, dan hoor je wel ruis: dat is de laterale fricatief [ɬ].</li></ul>"
         },
         {
           "code": "KLC1D63V1",
@@ -5738,7 +5738,7 @@ const DATA = {
           "cat": "Wijze",
           "type": "card",
           "front": "<p>Welke klank is [ŋ]?</p>",
-          "back": "<p>De laatste klank in <em>slang</em></p>",
+          "back": "<p>De laatste klank in <em>sla<b>ng</b></em></p>",
           "ref": "Zie: week 1, college 1, dia 58",
           "image": null,
           "alt": "",
@@ -5750,7 +5750,7 @@ const DATA = {
           "title": "Wijze – plosieven en fricatieven",
           "cat": "Wijze",
           "type": "blanks",
-          "question": "<p>Wat is de Nederlandse naam voor fricatieven?</p>",
+          "question": "<p>Wat is een ander Nederlands woord voor fricatieven?</p>",
           "segs": [
             {
               "text": "<p>"
@@ -5778,11 +5778,11 @@ const DATA = {
           "cat": "Wijze",
           "type": "card",
           "front": "<p>Kunnen klinkers ook nasaal zijn? Geef een voorbeeld.</p>",
-          "back": "<p>Ja, bijvoorbeeld in het Frans: <em>un bon vin blanc</em> → /œ̃ bɔ̃ vɛ̃ blɑ̃/</p>",
+          "back": "<p>Ja, bijvoorbeeld in het Frans: <em><b>un</b> b<b>on</b> v<b>in</b> bl<b>an</b>c</em> → /œ̃ bɔ̃ vɛ̃ blɑ̃/</p>",
           "ref": "Zie: week 1, college 1, dia 58",
           "image": null,
           "alt": "",
-          "theory": "<p>In IPA schrijf je een nasale klinker met een tilde (golfje) erboven. De vier klinkers in un bon vin blanc zijn alle vier nasaal.</p>"
+          "theory": "<p>In IPA schrijf je een nasale klinker met een tilde (golfje) erboven. De vier klinkers in <i><b>un</b> b<b>on</b> v<b>in</b> bl<b>an</b>c</i> zijn alle vier nasaal.</p>"
         },
         {
           "code": "KLC1D63V2",
@@ -5791,11 +5791,11 @@ const DATA = {
           "cat": "Wijze",
           "type": "card",
           "front": "<p>Wat is een glide (glijklank)? Geef een voorbeeld.</p>",
-          "back": "<p>Een transitie tussen twee klanken, bijvoorbeeld in <em>theater</em>, <em>power</em> en <em>januari</em>, met de glijklanken /j/ en /w/.</p>",
+          "back": "<p>Een transitie tussen twee klanken, bijvoorbeeld in <em>th<b>ea</b>ter</em>, <em>po<b>w</b>er</em> en <em>jan<b>ua</b>ri</em>, met de glijklanken /j/ en /w/.</p>",
           "ref": "Zie: week 1, college 1, dia 63",
           "image": null,
           "alt": "",
-          "theory": "<p>Tussen twee klinkers ontstaat vanzelf een overgangsklank: een /j/ in theater en een /w/ in power en januari.</p>"
+          "theory": "<p>Tussen twee klinkers ontstaat vanzelf een overgangsklank: een /j/ in <i>th<b>ea</b>ter</i> en een /w/ in <i>po<b>w</b>er</i> en <i>jan<b>ua</b>ri</i>.</p>"
         }
       ]
     },
@@ -6006,7 +6006,7 @@ const DATA = {
           "image": null,
           "alt": "",
           "num": 7,
-          "theory": "<p>Bij een gesloten klinker is de mond bijna dicht, zoals bij [u] in toekan. Bij een open klinker is de mond ver open, zoals bij [a] in schaap.</p>"
+          "theory": "<p>Bij een gesloten klinker is de mond bijna dicht, zoals bij [u] in <i>t<b>oe</b>kan</i>. Bij een open klinker is de mond ver open, zoals bij [a] in <i>sch<b>aa</b>p</i>.</p>"
         },
         {
           "type": "click",
@@ -6076,7 +6076,7 @@ const DATA = {
           ],
           "show": "e (in de vocalendriehoek: eː)",
           "num": 9,
-          "theory": "<p>Een lange klinker: close-mid, voor, niet gerond. De korte e van bek is [ɛ].</p>"
+          "theory": "<p>Een lange klinker: close-mid, voor, niet gerond. De korte e van <i>b<b>e</b>k</i> is [ɛ].</p>"
         },
         {
           "type": "card",
@@ -6103,7 +6103,7 @@ const DATA = {
             ]
           },
           "num": 10,
-          "theory": "<p>Ronding zegt of de lippen gerond zijn of niet. Zo is de [u] in toekan gerond en de [a] in schaap niet.</p>"
+          "theory": "<p>Ronding zegt of de lippen gerond zijn of niet. Zo is de [u] in <i>t<b>oe</b>kan</i> gerond en de [a] in <i>sch<b>aa</b>p</i> niet.</p>"
         },
         {
           "type": "ipa",
@@ -6200,7 +6200,7 @@ const DATA = {
           ],
           "show": "ɔ",
           "num": 14,
-          "theory": "<p>De korte o: open-mid, achter, gerond. Lang komt [ɔː] alleen in leenwoorden voor, zoals zone.</p>"
+          "theory": "<p>De korte o: open-mid, achter, gerond. Lang komt [ɔː] alleen in leenwoorden voor, zoals <i>z<b>o</b>ne</i>.</p>"
         },
         {
           "type": "ipa",
@@ -6227,7 +6227,7 @@ const DATA = {
           "image": null,
           "alt": "",
           "num": 16,
-          "theory": "<p>De [u] in toekan wordt achterin gemaakt. De [a] in schaap zit voor tot mid.</p>"
+          "theory": "<p>De [u] in <i>t<b>oe</b>kan</i> wordt achterin gemaakt. De [a] in <i>sch<b>aa</b>p</i> zit voor tot mid.</p>"
         },
         {
           "type": "ipa",
@@ -6241,7 +6241,7 @@ const DATA = {
           ],
           "show": "ɛ",
           "num": 17,
-          "theory": "<p>De korte e: open-mid, voor, niet gerond. Lang komt [ɛː] alleen in leenwoorden voor, zoals crème.</p>"
+          "theory": "<p>De korte e: open-mid, voor, niet gerond. Lang komt [ɛː] alleen in leenwoorden voor, zoals <i>cr<b>è</b>me</i>.</p>"
         },
         {
           "type": "ipa",
@@ -6255,7 +6255,7 @@ const DATA = {
           ],
           "show": "u",
           "num": 18,
-          "theory": "<p>Gesloten, achter, gerond (zoals in toekan). De oe is kort; alleen vóór een r wordt hij lang: moer [uː].</p>"
+          "theory": "<p>Gesloten, achter, gerond (zoals in <i>t<b>oe</b>kan</i>). De oe is kort; alleen vóór een r wordt hij lang: <i>m<b>oe</b>r</i> [uː].</p>"
         },
         {
           "type": "click",
@@ -6325,7 +6325,7 @@ const DATA = {
           ],
           "show": "a (in de vocalendriehoek: aː)",
           "num": 20,
-          "theory": "<p>De lange aa. [a] is een open klinker, niet gerond, voor tot mid (zoals in schaap).</p>"
+          "theory": "<p>De lange aa. [a] is een open klinker, niet gerond, voor tot mid (zoals in <i>sch<b>aa</b>p</i>).</p>"
         },
         {
           "type": "ipa",
@@ -6492,7 +6492,7 @@ const DATA = {
           "image": null,
           "alt": "",
           "num": 28,
-          "theory": "<p>Vergelijk [i] in ziek (niet gerond) met [y] in fuut (gerond): de tong doet bijna hetzelfde, alleen de lippen verschillen.</p>"
+          "theory": "<p>Vergelijk [i] in <i>z<b>ie</b>k</i> (niet gerond) met [y] in <i>f<b>uu</b>t</i> (gerond): de tong doet bijna hetzelfde, alleen de lippen verschillen.</p>"
         },
         {
           "type": "ipa",
@@ -6770,7 +6770,7 @@ const DATA = {
               "y": 7.5,
               "w": 3.6,
               "h": 2.3,
-              "example": "ziek"
+              "example": "z**ie**k"
             },
             {
               "text": "<span class=\"ipa\">y(ː)</span>",
@@ -6778,7 +6778,7 @@ const DATA = {
               "y": 7.5,
               "w": 3.6,
               "h": 2.3,
-              "example": "fuut"
+              "example": "f**uu**t"
             },
             {
               "text": "<span class=\"ipa\">ɪ</span>",
@@ -6786,7 +6786,7 @@ const DATA = {
               "y": 20.0,
               "w": 3.6,
               "h": 2.3,
-              "example": "bit"
+              "example": "b**i**t"
             },
             {
               "text": "<span class=\"ipa\">ʏ</span>",
@@ -6794,7 +6794,7 @@ const DATA = {
               "y": 20.0,
               "w": 3.6,
               "h": 2.3,
-              "example": "bus"
+              "example": "b**u**s"
             },
             {
               "text": "<span class=\"ipa\">u(ː)</span>",
@@ -6802,7 +6802,7 @@ const DATA = {
               "y": 32.5,
               "w": 3.6,
               "h": 2.3,
-              "example": "boek"
+              "example": "b**oe**k"
             },
             {
               "text": "<span class=\"ipa\">eː</span>",
@@ -6810,7 +6810,7 @@ const DATA = {
               "y": 32.5,
               "w": 3.6,
               "h": 2.3,
-              "example": "beek"
+              "example": "b**ee**k"
             },
             {
               "text": "<span class=\"ipa\">øː</span>",
@@ -6818,7 +6818,7 @@ const DATA = {
               "y": 45.0,
               "w": 3.6,
               "h": 2.3,
-              "example": "deuk"
+              "example": "d**eu**k"
             },
             {
               "text": "<span class=\"ipa\">ə</span>",
@@ -6826,7 +6826,7 @@ const DATA = {
               "y": 45.0,
               "w": 3.6,
               "h": 2.3,
-              "example": "baken"
+              "example": "bak**e**n"
             },
             {
               "text": "<span class=\"ipa\">oː</span>",
@@ -6834,7 +6834,7 @@ const DATA = {
               "y": 57.5,
               "w": 3.6,
               "h": 2.3,
-              "example": "boot"
+              "example": "b**oo**t"
             },
             {
               "text": "<span class=\"ipa\">ɛ(ː)</span>",
@@ -6842,7 +6842,7 @@ const DATA = {
               "y": 57.5,
               "w": 3.6,
               "h": 2.3,
-              "example": "bek"
+              "example": "b**e**k"
             },
             {
               "text": "<span class=\"ipa\">ɔ(ː)</span>",
@@ -6850,7 +6850,7 @@ const DATA = {
               "y": 70.0,
               "w": 3.6,
               "h": 2.3,
-              "example": "bot"
+              "example": "b**o**t"
             },
             {
               "text": "<span class=\"ipa\">aː</span>",
@@ -6858,7 +6858,7 @@ const DATA = {
               "y": 70.0,
               "w": 3.6,
               "h": 2.3,
-              "example": "kaak"
+              "example": "k**aa**k"
             },
             {
               "text": "<span class=\"ipa\">ɑ</span>",
@@ -6866,7 +6866,7 @@ const DATA = {
               "y": 82.5,
               "w": 3.6,
               "h": 2.3,
-              "example": "bak"
+              "example": "b**a**k"
             }
           ],
           "num": 34,
@@ -6883,7 +6883,7 @@ const DATA = {
           "image": null,
           "alt": "",
           "num": 35,
-          "theory": "<p>Voorbeelden: mier [iː], muur [yː], moer [uː]. Dia 22 noemt ook analyse, centrifuge en zoom; dia 51 zegt: voor /r/ en in leenwoorden.</p>"
+          "theory": "<p>Voorbeelden: <i>m<b>ie</b>r</i> [iː], <i>m<b>uu</b>r</i> [yː], <i>m<b>oe</b>r</i> [uː]. Dia 22 noemt ook <i>anal<b>y</b>se</i>, <i>centrif<b>u</b>ge</i> en <i>z<b>oo</b>m</i>; dia 51 zegt: voor /r/ en in leenwoorden.</p>"
         },
         {
           "type": "card",
@@ -6950,7 +6950,7 @@ const DATA = {
           "image": null,
           "alt": "",
           "num": 39,
-          "theory": "<p>Voorbeelden: crème [ɛː], œuvre [œː] en zone [ɔː]. In Nederlandse woorden zijn [ɛ] en [ɔ] kort.</p>"
+          "theory": "<p>Voorbeelden: <i>cr<b>è</b>me</i> [ɛː], <i><b>œu</b>vre</i> [œː] en <i>z<b>o</b>ne</i> [ɔː]. In Nederlandse woorden zijn [ɛ] en [ɔ] kort.</p>"
         },
         {
           "type": "drag",
@@ -7169,7 +7169,7 @@ const DATA = {
               "y": 3.25,
               "w": 4,
               "h": 3,
-              "example": "crème"
+              "example": "cr**è**me"
             },
             {
               "text": "<span class=\"ipa\">œː</span>",
@@ -7177,7 +7177,7 @@ const DATA = {
               "y": 3.25,
               "w": 4,
               "h": 3,
-              "example": "freule"
+              "example": "fr**eu**le"
             },
             {
               "text": "<span class=\"ipa\">ʒ</span>",
@@ -7185,7 +7185,7 @@ const DATA = {
               "y": 3.25,
               "w": 4,
               "h": 3,
-              "example": "bagage"
+              "example": "baga**g**e"
             },
             {
               "text": "<span class=\"ipa\">uː</span>",
@@ -7193,7 +7193,7 @@ const DATA = {
               "y": 3.25,
               "w": 4,
               "h": 3,
-              "example": "boer"
+              "example": "b**oe**r"
             },
             {
               "text": "<span class=\"ipa\">ɟ</span>",
@@ -7201,7 +7201,7 @@ const DATA = {
               "y": 3.25,
               "w": 4,
               "h": 3,
-              "example": "adieu (d + j tussen klinkers)"
+              "example": "a**di**eu (d + j tussen klinkers)"
             },
             {
               "text": "<span class=\"ipa\">ɱ</span>",
@@ -7209,7 +7209,7 @@ const DATA = {
               "y": 3.25,
               "w": 4,
               "h": 3,
-              "example": "onweer"
+              "example": "o**n**weer"
             },
             {
               "text": "<span class=\"ipa\">c</span>",
@@ -7217,7 +7217,7 @@ const DATA = {
               "y": 3.25,
               "w": 4,
               "h": 3,
-              "example": "potje"
+              "example": "po**tj**e"
             },
             {
               "text": "<span class=\"ipa\">yː</span>",
@@ -7225,7 +7225,7 @@ const DATA = {
               "y": 3.25,
               "w": 4,
               "h": 3,
-              "example": "muur"
+              "example": "m**uu**r"
             },
             {
               "text": "<span class=\"ipa\">ʃ</span>",
@@ -7233,7 +7233,7 @@ const DATA = {
               "y": 12.99,
               "w": 4,
               "h": 3,
-              "example": "douche"
+              "example": "dou**ch**e"
             },
             {
               "text": "<span class=\"ipa\">ɹ</span>",
@@ -7241,7 +7241,7 @@ const DATA = {
               "y": 12.99,
               "w": 4,
               "h": 3,
-              "example": "maar"
+              "example": "maa**r** (Gooise r)"
             },
             {
               "text": "<span class=\"ipa\">ɔː</span>",
@@ -7249,7 +7249,7 @@ const DATA = {
               "y": 12.99,
               "w": 4,
               "h": 3,
-              "example": "zone"
+              "example": "z**o**ne"
             },
             {
               "text": "<span class=\"ipa\">ɲ</span>",
@@ -7257,7 +7257,7 @@ const DATA = {
               "y": 12.99,
               "w": 4,
               "h": 3,
-              "example": "oranje"
+              "example": "ora**nj**e"
             },
             {
               "text": "<span class=\"ipa\">ɡ</span>",
@@ -7265,7 +7265,7 @@ const DATA = {
               "y": 12.99,
               "w": 4,
               "h": 3,
-              "example": "goal"
+              "example": "**g**oal"
             },
             {
               "text": "<span class=\"ipa\">ʔ</span>",
@@ -7273,7 +7273,7 @@ const DATA = {
               "y": 12.99,
               "w": 4,
               "h": 3,
-              "example": "be_amen"
+              "example": "be**_**amen"
             },
             {
               "text": "<span class=\"ipa\">iː</span>",
@@ -7281,7 +7281,7 @@ const DATA = {
               "y": 12.99,
               "w": 4,
               "h": 3,
-              "example": "mier"
+              "example": "m**ie**r"
             }
           ],
           "num": 43,
@@ -7342,7 +7342,7 @@ const DATA = {
               "y": 88.44,
               "w": 5,
               "h": 3,
-              "example": "koud"
+              "example": "k**ou**d"
             },
             {
               "text": "<span class=\"ipa\">œy̑</span>",
@@ -7350,7 +7350,7 @@ const DATA = {
               "y": 88.44,
               "w": 5,
               "h": 3,
-              "example": "kuiken"
+              "example": "k**ui**ken"
             },
             {
               "text": "<span class=\"ipa\">ɛi̯</span>",
@@ -7358,7 +7358,7 @@ const DATA = {
               "y": 88.44,
               "w": 5,
               "h": 3,
-              "example": "dijk"
+              "example": "d**ij**k"
             }
           ],
           "num": 44,
@@ -7418,11 +7418,11 @@ const DATA = {
           "cat": "Processen",
           "ref": "Zie: week 1, college 2, dia 59",
           "front": "<p>Wat wordt bedoeld met assimilatie van stem?</p>",
-          "back": "<p>Een klank past zich in stem aan aan de klank ernaast: hij wordt stemhebbend of stemloos, net als die buurklank.</p><p>Bijvoorbeeld <i>ijsbeer</i>: de stemloze [s] wordt een stemhebbende [z] voor de stemhebbende [b].</p>",
+          "back": "<p>Een klank past zich in stem aan aan de klank ernaast: hij wordt stemhebbend of stemloos, net als die buurklank.</p><p>Bijvoorbeeld <i>ij<b>s</b>beer</i>: de stemloze [s] wordt een stemhebbende [z] voor de stemhebbende [b].</p>",
           "image": null,
           "alt": "",
           "num": 47,
-          "theory": "<p>Voorbeelden: opzet, afzien, ijsbeer, zakdoek, op zee, lees dat. In ijsbeer wordt de stemloze [s] een stemhebbende [z] voor de [b].</p>"
+          "theory": "<p>Voorbeelden: <i>op<b>z</b>et</i>, <i>af<b>z</b>ien</i>, <i>ij<b>s</b>beer</i>, <i>za<b>k</b>doek</i>, <i>op <b>z</b>ee</i>, <i>lee<b>s</b> dat</i>. In <i>ij<b>s</b>beer</i> wordt de stemloze [s] een stemhebbende [z] voor de [b].</p>"
         },
         {
           "type": "card",
@@ -7455,11 +7455,11 @@ const DATA = {
           "cat": "Processen",
           "ref": "Zie: week 1, college 2, dia 63",
           "front": "<p>Wat wordt bedoeld met assimilatie van plaats?</p>",
-          "back": "<p>Een klank past zich aan aan de plaats van articulatie van de klank ernaast.</p><p>Bijvoorbeeld <i>inpakken</i>: de alveolaire [n] wordt een bilabiale [m] voor de bilabiale [p].</p>",
+          "back": "<p>Een klank past zich aan aan de plaats van articulatie van de klank ernaast.</p><p>Bijvoorbeeld <i>i<b>n</b>pakken</i>: de alveolaire [n] wordt een bilabiale [m] voor de bilabiale [p].</p>",
           "image": null,
           "alt": "",
           "num": 49,
-          "theory": "<p>Voorbeelden: inpakken, onweer, aanjagen, inkopen, in Parijs. In inpakken wordt de alveolaire [n] een bilabiale [m] voor de [p].</p>"
+          "theory": "<p>Voorbeelden: <i>i<b>n</b>pakken</i>, <i>o<b>n</b>weer</i>, <i>aa<b>n</b>jagen</i>, <i>i<b>n</b>kopen</i>, <i>i<b>n</b> Parijs</i>. In <i>i<b>n</b>pakken</i> wordt de alveolaire [n] een bilabiale [m] voor de [p].</p>"
         },
         {
           "type": "mc",
@@ -7467,7 +7467,7 @@ const DATA = {
           "title": "Processen – stem of plaats",
           "cat": "Processen",
           "ref": "Zie: week 1, college 2, dia 59",
-          "question": "<p>Bij <i>ijsbeer</i> wordt [ʔɛi<u>s</u>beːɹ] uitgesproken als [ʔɛi<u>z</u>beːɹ]. Hier spreek je van assimilatie van …</p>",
+          "question": "<p>Bij <i>ij<b>s</b>beer</i> wordt [ʔɛi<u>s</u>beːɹ] uitgesproken als [ʔɛi<u>z</u>beːɹ]. Hier spreek je van assimilatie van …</p>",
           "answers": [
             {
               "text": "stem",
@@ -7500,7 +7500,7 @@ const DATA = {
           "title": "Processen – stem of plaats",
           "cat": "Processen",
           "ref": "Zie: week 1, college 2, dia 66",
-          "question": "<p>Bij <i>onweer</i> wordt [ʔɔ<u>n</u>ʋeːɾ] uitgesproken als [ʔɔ<u>ɱ</u>ʋeːɾ]. Hier spreek je van assimilatie van …</p>",
+          "question": "<p>Bij <i>o<b>n</b>weer</i> wordt [ʔɔ<u>n</u>ʋeːɾ] uitgesproken als [ʔɔ<u>ɱ</u>ʋeːɾ]. Hier spreek je van assimilatie van …</p>",
           "answers": [
             {
               "text": "stem",
@@ -7564,7 +7564,7 @@ const DATA = {
           "title": "Processen – stem of plaats",
           "cat": "Processen",
           "ref": "Zie: week 1, college 2, dia 61",
-          "question": "<p>Bij <i>op zee</i> wordt [ʔɔp<u>z</u>eː] uitgesproken als [ʔɔp<u>s</u>eː]. Hier spreek je van assimilatie van …</p>",
+          "question": "<p>Bij <i>op <b>z</b>ee</i> wordt [ʔɔp<u>z</u>eː] uitgesproken als [ʔɔp<u>s</u>eː]. Hier spreek je van assimilatie van …</p>",
           "answers": [
             {
               "text": "stem",
@@ -7595,9 +7595,9 @@ const DATA = {
               "correct": true
             }
           ],
-          "note": "Assimilatie gaat ook over een woordgrens heen: <i>inpakken</i> [ʔɪmpɑkə] en <i>in Parijs</i> [ʔɪmpaɾɛis] krijgen allebei een [m].",
+          "note": "Assimilatie gaat ook over een woordgrens heen: <i>i<b>n</b>pakken</i> [ʔɪmpɑkə] en <i>i<b>n</b> Parijs</i> [ʔɪmpaɾɛis] krijgen allebei een [m].",
           "num": 56,
-          "theory": "<p>Assimilatie gaat ook over een woordgrens heen: inpakken en in Parijs krijgen allebei een [m] voor de [p]. (Deze vraag heeft al een toelichting op de site.)</p>"
+          "theory": "<p>Assimilatie gaat ook over een woordgrens heen: <i>i<b>n</b>pakken</i> en <i>i<b>n</b> Parijs</i> krijgen allebei een [m] voor de [p]. (Deze vraag heeft al een toelichting op de site.)</p>"
         },
         {
           "type": "mc",
@@ -7605,7 +7605,7 @@ const DATA = {
           "title": "Processen – stem of plaats",
           "cat": "Processen",
           "ref": "Zie: week 1, college 2, dia 68",
-          "question": "<p>Bij <i>aanjagen</i> wordt [ʔaː<u>n</u>jaːxə] uitgesproken als [ʔaː<u>ɲ</u>jaːxə]. Hier spreek je van assimilatie van …</p>",
+          "question": "<p>Bij <i>aa<b>n</b>jagen</i> wordt [ʔaː<u>n</u>jaːxə] uitgesproken als [ʔaː<u>ɲ</u>jaːxə]. Hier spreek je van assimilatie van …</p>",
           "answers": [
             {
               "text": "stem",
@@ -7646,11 +7646,11 @@ const DATA = {
           "cat": "Processen",
           "ref": "Zie: week 1, college 2, dia 70",
           "front": "<p>Wat is progressieve assimilatie?</p>",
-          "back": "<p>Een klank past zich aan aan de klank ervóór. Bijvoorbeeld <i>opzet</i>: de [z] wordt [s] na de stemloze [p].</p>",
+          "back": "<p>Een klank past zich aan aan de klank ervóór. Bijvoorbeeld <i>op<b>z</b>et</i>: de [z] wordt [s] na de stemloze [p].</p>",
           "image": null,
           "alt": "",
           "num": 59,
-          "theory": "<p>Voorbeelden: opzet, afzien, afval. De eerste klank blijft gelijk en verandert de tweede: in opzet wordt de [z] een [s] na de stemloze [p].</p>"
+          "theory": "<p>Voorbeelden: <i>op<b>z</b>et</i>, <i>af<b>z</b>ien</i>, <i>af<b>v</b>al</i>. De eerste klank blijft gelijk en verandert de tweede: in <i>op<b>z</b>et</i> wordt de [z] een [s] na de stemloze [p].</p>"
         },
         {
           "type": "card",
@@ -7659,11 +7659,11 @@ const DATA = {
           "cat": "Processen",
           "ref": "Zie: week 1, college 2, dia 74",
           "front": "<p>Wat is interne assimilatie?</p>",
-          "back": "<p>Assimilatie binnen een woord. Bijvoorbeeld <i>ijsbeer</i>, <i>onweer</i>.</p>",
+          "back": "<p>Assimilatie binnen een woord. Bijvoorbeeld <i>ij<b>s</b>beer</i>, <i>o<b>n</b>weer</i>.</p>",
           "image": null,
           "alt": "",
           "num": 60,
-          "theory": "<p>Voorbeelden: ijsbeer en onweer. De twee klanken staan in hetzelfde woord.</p>"
+          "theory": "<p>Voorbeelden: <i>ij<b>s</b>beer</i> en <i>o<b>n</b>weer</i>. De twee klanken staan in hetzelfde woord.</p>"
         },
         {
           "type": "card",
@@ -7672,11 +7672,11 @@ const DATA = {
           "cat": "Processen",
           "ref": "Zie: week 1, college 2, dia 71",
           "front": "<p>Wat is regressieve assimilatie?</p>",
-          "back": "<p>Een klank past zich aan aan de klank erna. Bijvoorbeeld <i>asbak</i>: de [s] wordt [z] voor de stemhebbende [b].</p>",
+          "back": "<p>Een klank past zich aan aan de klank erna. Bijvoorbeeld <i>a<b>s</b>bak</i>: de [s] wordt [z] voor de stemhebbende [b].</p>",
           "image": null,
           "alt": "",
           "num": 61,
-          "theory": "<p>Voorbeelden: asbak, bruikbaar, inpakken. De tweede klank blijft gelijk en verandert de eerste: in asbak wordt de [s] een [z] voor de stemhebbende [b].</p>"
+          "theory": "<p>Voorbeelden: <i>a<b>s</b>bak</i>, <i>brui<b>k</b>baar</i>, <i>i<b>n</b>pakken</i>. De tweede klank blijft gelijk en verandert de eerste: in <i>a<b>s</b>bak</i> wordt de [s] een [z] voor de stemhebbende [b].</p>"
         },
         {
           "type": "card",
@@ -7685,11 +7685,11 @@ const DATA = {
           "cat": "Processen",
           "ref": "Zie: week 1, college 2, dia 75",
           "front": "<p>Wat is externe assimilatie?</p>",
-          "back": "<p>Assimilatie over een woordgrens heen. Bijvoorbeeld <i>in Parijs</i>, <i>op zee</i>.</p>",
+          "back": "<p>Assimilatie over een woordgrens heen. Bijvoorbeeld <i>i<b>n</b> Parijs</i>, <i>op <b>z</b>ee</i>.</p>",
           "image": null,
           "alt": "",
           "num": 62,
-          "theory": "<p>Voorbeelden: in Parijs en op zee. De twee klanken staan in verschillende woorden. Woordgrenzen houden assimilatie niet tegen.</p>"
+          "theory": "<p>Voorbeelden: <i>i<b>n</b> Parijs</i> en <i>op <b>z</b>ee</i>. De twee klanken staan in verschillende woorden. Woordgrenzen houden assimilatie niet tegen.</p>"
         },
         {
           "type": "card",
@@ -7698,11 +7698,11 @@ const DATA = {
           "cat": "Processen",
           "ref": "Zie: week 1, college 2, dia 72",
           "front": "<p>Wat is partiële assimilatie?</p>",
-          "back": "<p>Een klank neemt één of enkele kenmerken van de buurklank over, maar wordt niet helemaal gelijk. Bijvoorbeeld <i>ijsbeer</i>: [s] wordt [z], alleen de stem verandert.</p>",
+          "back": "<p>Een klank neemt één of enkele kenmerken van de buurklank over, maar wordt niet helemaal gelijk. Bijvoorbeeld <i>ij<b>s</b>beer</i>: [s] wordt [z], alleen de stem verandert.</p>",
           "image": null,
           "alt": "",
           "num": 63,
-          "theory": "<p>Voorbeelden: ijsbeer, inpakken, op zee. In ijsbeer wordt [s] een [z]: alleen de stem verandert, het blijft een andere klank dan [b].</p>"
+          "theory": "<p>Voorbeelden: <i>ij<b>s</b>beer</i>, <i>i<b>n</b>pakken</i>, <i>op <b>z</b>ee</i>. In <i>ij<b>s</b>beer</i> wordt [s] een [z]: alleen de stem verandert, het blijft een andere klank dan [b].</p>"
         },
         {
           "type": "card",
@@ -7711,11 +7711,11 @@ const DATA = {
           "cat": "Processen",
           "ref": "Zie: week 1, college 2, dia 73",
           "front": "<p>Wat is totale assimilatie?</p>",
-          "back": "<p>Een klank wordt helemaal gelijk aan de buurklank. Bijvoorbeeld <i>opbod</i>: de [p] wordt [b].</p>",
+          "back": "<p>Een klank wordt helemaal gelijk aan de buurklank. Bijvoorbeeld <i>o<b>p</b>bod</i>: de [p] wordt [b].</p>",
           "image": null,
           "alt": "",
           "num": 64,
-          "theory": "<p>Voorbeelden: inmaken en opbod. In opbod wordt de [p] een [b] voor de [b]; in inmaken wordt de [n] een [m] voor de [m].</p>"
+          "theory": "<p>Voorbeelden: <i>i<b>n</b>maken</i> en <i>o<b>p</b>bod</i>. In <i>o<b>p</b>bod</i> wordt de [p] een [b] voor de [b]; in <i>i<b>n</b>maken</i> wordt de [n] een [m] voor de [m].</p>"
         },
         {
           "type": "drag",
@@ -10214,7 +10214,7 @@ const DATA = {
           "cat": "Plofklanken",
           "ref": "Zie: week 3, college 5, dia 22",
           "theory": "<p>Voice onset time (VOT) = de tijd vanaf het loslaten van de constrictie van een plofklank tot het moment dat de stemvorming begint.</p>",
-          "question": "<p>Bij een plofklank zoals [p] in pa gaat de mond open (de plof) en daarna begint de stem voor de [a]. De tijd tussen die twee momenten heeft een naam. Welke?</p>",
+          "question": "<p>Bij een plofklank zoals [p] in <i><b>p</b>a</i> gaat de mond open (de plof) en daarna begint de stem voor de [a]. De tijd tussen die twee momenten heeft een naam. Welke?</p>",
           "answers": [
             {
               "text": "Voice onset time (VOT)",
@@ -11676,7 +11676,7 @@ const DATA = {
           "title": "Betekenisonderscheid – distributie",
           "cat": "Betekenisonderscheid",
           "ref": "Zie: week 4, college 6, dia 21",
-          "theory": "<p>Complementaire distributie: de allofonen verdelen de omgevingen. Bijvoorbeeld [l] aan het begin van een syllabe (laatst) en [ɫ] aan het eind (lepel [lepəɫ], balk [bɑɫk]).</p>",
+          "theory": "<p>Complementaire distributie: de allofonen verdelen de omgevingen. Bijvoorbeeld [l] aan het begin van een syllabe (<i><b>l</b>aatst</i>) en [ɫ] aan het eind (<i>lepe<b>l</b></i> [lepəɫ], <i>ba<b>l</b>k</i> [bɑɫk]).</p>",
           "question": "<p>Vul het ontbrekende woord in.</p>",
           "segs": [
             {
@@ -12129,8 +12129,8 @@ const DATA = {
           "title": "Processen – inkopen",
           "cat": "Processen",
           "ref": "Zie: week 4, college 6, dia 45",
-          "theory": "<p>Assimilatie: aangrenzende klanken nemen (een deel van) elkaars kenmerken over. In inpakken [ɪmpɑkə], aanjagen [aːɲjaːxə] en inkopen [ɪŋkoːpə] assimileert de nasaal met de medeklinker erna.</p>",
-          "question": "<p>Herhaling: bij assimilatie gaan buurklanken meer op elkaar lijken. In inkopen hoor je [ɪŋkoːpə] in plaats van [ɪnkoːpə]. Wat gebeurt er met de nasaal?</p>",
+          "theory": "<p>Assimilatie: aangrenzende klanken nemen (een deel van) elkaars kenmerken over. In <i>i<b>n</b>pakken</i> [ɪmpɑkə], <i>aa<b>n</b>jagen</i> [aːɲjaːxə] en <i>i<b>n</b>kopen</i> [ɪŋkoːpə] assimileert de nasaal met de medeklinker erna.</p>",
+          "question": "<p>Herhaling: bij assimilatie gaan buurklanken meer op elkaar lijken. In <i>i<b>n</b>kopen</i> hoor je [ɪŋkoːpə] in plaats van [ɪnkoːpə]. Wat gebeurt er met de nasaal?</p>",
           "answers": [
             {
               "text": "Hij neemt de plaats van articulatie (velair) van de [k] over.",
@@ -14226,7 +14226,7 @@ const DATA = {
           "title": "Syllaben – eerste taalverwerving",
           "cat": "Syllaben",
           "ref": "Zie: week 4, college 7, dia 60",
-          "theory": "<p>In de onset blijkt de margin core het belangrijkst. De satellite (de meer sonore klank, zoals de [r] in kraag) valt vaak weg. Bij /sx/ zijn meerdere analyses mogelijk, dus kinderen zeggen [xaːp] of [saːp].</p>",
+          "theory": "<p>In de onset blijkt de margin core het belangrijkst. De satellite (de meer sonore klank, zoals de [r] in <i>k<b>r</b>aag</i>) valt vaak weg. Bij /sx/ zijn meerdere analyses mogelijk, dus kinderen zeggen [xaːp] of [saːp].</p>",
           "question": "<p>Kinderen zeggen [xaːp] of [saːp] voor schaap /sxaːp/, [tɛp] voor step en [kaːx] voor kraag. Welk deel van de onset houden ze vooral?</p>",
           "answers": [
             {
@@ -19379,7 +19379,7 @@ const DATA = {
           "title": "Assimilatie – kenmerken",
           "cat": "Assimilatie",
           "ref": "Zie: week 3, college 4, dia 12",
-          "theory": "<p>Voorbeelden: inpakken → [ɪmpɑkə] (plaats), asbak → [ɑzbɑk] (stem).</p>",
+          "theory": "<p>Voorbeelden: <i>i<b>n</b>pakken</i> → [ɪmpɑkə] (plaats), <i>a<b>s</b>bak</i> → [ɑzbɑk] (stem).</p>",
           "front": "<p>3.3 Noem een aantal klankkenmerken die in veel talen vatbaar zijn voor assimilatie.</p>",
           "back": "<p>Plaats van articulatie</p><p>Stemhebbendheid</p>",
           "image": null,
@@ -19572,7 +19572,7 @@ const DATA = {
           "ref": "Zie: week 4, college 7, dia 60",
           "theory": "<p>Op de dia: step /stɛp/ → [tɛp], kraag /kraːx/ → [kaːx], schaap /sxaːp/ → [xaːp] of [saːp].</p>",
           "front": "<p>1.4 Een kind van twee jaar oud kan moeilijk clusters van medeklinkers realiseren. Hoe denk je dat zo’n kind de woorden broek en step zal realiseren? Licht toe.</p>",
-          "back": "<p>Modelantwoord (zelf opgesteld, niet van de docent):</p><p>broek /bruk/ → <span class=\"ipa\">[buk]</span> en step /stɛp/ → <span class=\"ipa\">[tɛp]</span>. Het kind houdt van de onset alleen de ‘margin core’ over: de klank die het minst sonorant is (de plosief). De [r] in broek en de [s] in step vallen weg.</p>",
+          "back": "<p>Modelantwoord (zelf opgesteld, niet van de docent):</p><p>broek /bruk/ → <span class=\"ipa\">[buk]</span> en step /stɛp/ → <span class=\"ipa\">[tɛp]</span>. Het kind houdt van de onset alleen de ‘margin core’ over: de klank die het minst sonorant is (de plosief). De [r] in <i>b<b>r</b>oek</i> en de [s] in <i><b>s</b>tep</i> vallen weg.</p>",
           "image": null,
           "alt": "",
           "num": 4
