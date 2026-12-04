@@ -29,10 +29,15 @@
  *          view                  alleen bekijken, niet beantwoorden:
  *                                'solved' = met de oplossing erbij, 'locked' = zonder oplossing
  *          given                 bij 'locked': je eigen antwoord van toen, dat weer in de vraag komt
+ *          keepRight             je vorige antwoord op deze vraag (bij een herhaling in Oefenen).
+ *                                Bij vragen met meer onderdelen (invulvelden, sleepkaartjes) staan
+ *                                de onderdelen die toen al goed waren er meteen in, op slot;
+ *                                je hoeft alleen de rest nog te doen. Ze tellen mee als goed.
+ *                                null = de hele vraag opnieuw (zo gaat het bij Review).
  */
 function renderQuestion(
   item,
-  { onAnswer = () => {}, onOverride = null, view = null, given = null } = {},
+  { onAnswer = () => {}, onOverride = null, view = null, given = null, keepRight = null } = {},
 ) {
   const card = h('div', { class: view ? 'card viewonly' : 'card' });
   const feedback = h('div', { class: 'feedback' });
@@ -102,7 +107,19 @@ function renderQuestion(
   }
 
   // Alles wat een tekenfunctie nodig heeft, in één pakketje.
-  const parts = { item, view, given, card, feedback, makeRef, figure, onAnswer, finish, remember };
+  const parts = {
+    item,
+    view,
+    given,
+    keepRight,
+    card,
+    feedback,
+    makeRef,
+    figure,
+    onAnswer,
+    finish,
+    remember,
+  };
   drawQuestion(parts);
   return card;
 }
@@ -134,6 +151,16 @@ function drawQuestion(parts) {
 /** De kop van de uitslag bij een vraag die helemaal goed of helemaal onjuist is. */
 function verdict(correct) {
   return correct ? 'Goed!' : 'Helaas, dat is onjuist.';
+}
+
+/** De regel onder een herhaling waarin onderdelen van je vorige poging al goed staan. */
+function keptHint() {
+  return h(
+    'p',
+    { class: 'hint kepthint' },
+    'De onderdelen die je de vorige keer al goed had, staan er al in (met een slotje). ' +
+      'Je hoeft alleen de rest nog te doen.',
+  );
 }
 
 /**

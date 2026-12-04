@@ -29,7 +29,7 @@
 'use strict';
 
 /** Vult de kaart met een sleepvraag. Wat er in 'parts' zit, staat in question.js. */
-function drawDrag({ item, view, given, card, feedback, finish, remember }) {
+function drawDrag({ item, view, given, keepRight, card, feedback, finish, remember }) {
   const UNITS_PER_EM = 16;
   const DRAG_THRESHOLD = 6; // pas na zoveel pixels bewegen telt het als slepen in plaats van tikken
   const fieldWidth = item.size.width;
@@ -166,9 +166,15 @@ function drawDrag({ item, view, given, card, feedback, finish, remember }) {
   let locked = false; // op slot na het nakijken, of als je de vraag alleen bekijkt
   let selected = null; // het kaartje dat gekozen is door tikken of met het toetsenbord
   const zoneOfChip = new Map(); // nummer van het kaartje -> nummer van het vak waar het in ligt
+  const keptChips = new Set(); // kaartjes die bij een herhaling al goed lagen: die liggen vast
 
   function chipIndexOf(chip) {
     return Number(chip.dataset.e);
+  }
+
+  /** Ligt dit kaartje vast (al goed bij de vorige poging)? Dan kun je het niet verplaatsen. */
+  function isKept(chip) {
+    return keptChips.has(chipIndexOf(chip));
   }
 
   /** Legt een kaartje terug op zijn startplek. */
@@ -183,7 +189,13 @@ function drawDrag({ item, view, given, card, feedback, finish, remember }) {
   function place(chip, zoneIndex) {
     const chipIndex = chipIndexOf(chip);
     if (item.zones[zoneIndex].single) {
-      for (const other of [...holderOf(zoneIndex).querySelectorAll('.chip')]) {
+      const others = [...holderOf(zoneIndex).querySelectorAll('.chip')];
+      if (others.some((other) => other !== chip && isKept(other))) {
+        // In dit vak ligt al een vastgezet (goed) kaartje: het nieuwe kaartje gaat terug.
+        sendHome(chip);
+        return;
+      }
+      for (const other of others) {
         if (other !== chip) {
           sendHome(other);
         }
@@ -212,7 +224,8 @@ function drawDrag({ item, view, given, card, feedback, finish, remember }) {
     selected = chip;
     for (const other of chips) {
       other.classList.toggle('sel', other === chip);
-      other.tabIndex = chip && zoneOfChip.has(chipIndexOf(other)) ? -1 : 0;
+      const unavailable = isKept(other) || (chip && zoneOfChip.has(chipIndexOf(other)));
+      other.tabIndex = unavailable ? -1 : 0;
     }
     for (const zone of zones) {
       zone.classList.toggle('target', Boolean(chip));
@@ -295,7 +308,7 @@ function drawDrag({ item, view, given, card, feedback, finish, remember }) {
     }
 
     chip.addEventListener('pointerdown', (event) => {
-      if (locked || event.button > 0) {
+      if (locked || isKept(chip) || event.button > 0) {
         return; // alleen de linkermuisknop, een vinger of een pen
       }
       event.preventDefault();
@@ -307,7 +320,7 @@ function drawDrag({ item, view, given, card, feedback, finish, remember }) {
     });
 
     chip.addEventListener('keydown', (event) => {
-      if (isActivateKey(event) && !locked) {
+      if (isActivateKey(event) && !locked && !isKept(chip)) {
         event.preventDefault();
         select(selected === chip ? null : chip);
         if (selected) {
@@ -438,6 +451,29 @@ function drawDrag({ item, view, given, card, feedback, finish, remember }) {
       });
     }
     return;
+  }
+
+  // Bij een herhaling: de kaartjes die je de vorige keer al in het goede vak had, liggen er
+  // meteen weer in, en vast. keepRight = { nummer kaartje: nummer vak } van je vorige poging.
+  if (keepRight && typeof keepRight === 'object') {
+    const keepable = chips
+      .map((chip, chipIndex) => chipIndex)
+      .filter((chipIndex) => {
+        const zone = item.zones[keepRight[chipIndex]];
+        return Boolean(zone) && zone.correct.includes(chipIndex);
+      });
+    // Lagen ze toen allemaal al goed (kan eigenlijk niet bij een herhaling), dan gewoon opnieuw.
+    if (keepable.length > 0 && keepable.length < chips.length) {
+      for (const chipIndex of keepable) {
+        const chip = chips[chipIndex];
+        place(chip, keepRight[chipIndex]);
+        keptChips.add(chipIndex);
+        chip.classList.add('good', 'kept');
+        chip.tabIndex = -1;
+        chip.setAttribute('aria-disabled', 'true');
+      }
+      add(card, keptHint()); // zie question.js
+    }
   }
 
   const defaultHint =
