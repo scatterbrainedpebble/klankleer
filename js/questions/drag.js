@@ -155,10 +155,21 @@ function drawDrag({ item, view, given, keepRight, card, feedback, finish, rememb
     const el = chip ? item.els[chipIndexOf(chip)] : null;
     if (el && el.example) {
       const sound = el.text.replace(/<[^>]+>|[[\]]|\(ː\)/g, '').trim();
-      exampleLine.replaceChildren('[' + sound + '] als in ', h('b', {}, el.example));
+      exampleLine.replaceChildren('[' + sound + '] als in ', exampleWord(el.example));
     } else {
       exampleLine.textContent = EXAMPLE_PROMPT;
     }
+  }
+
+  /**
+   * Het voorbeeldwoord, met de letters die de klank maken vet. In de data staan die letters
+   * tussen dubbele sterretjes: 'dou**ch**e' wordt dou<b>ch</b>e.
+   */
+  function exampleWord(text) {
+    const parts = text
+      .split('**')
+      .map((part, partIndex) => (partIndex % 2 ? h('b', {}, part) : part));
+    return h('span', { class: 'dq-word' }, ...parts);
   }
 
   if (compact && exampleLine) {

@@ -1217,7 +1217,8 @@ details.cat[open] .chev {
   color: var(--muted);
 }
 
-.dq-example b {
+/* Het voorbeeldwoord zelf in gewone tekstkleur; de letters die de klank maken vet (dou<b>ch</b>e). */
+.dq-example .dq-word {
   color: var(--ink);
 }
 
@@ -1254,6 +1255,12 @@ details.cat[open] .chev {
   gap: 0.2em;
   padding: 0.15em;
   border-radius: 0.3em;
+}
+
+/* Een vak waar nog niets in ligt, krijgt een gestippelde rand: zo zie je waar nog iets moet. */
+.zone:not(:has(.chip)):not(:focus-visible) {
+  outline: 0.1em dashed rgba(110, 110, 110, 0.7);
+  outline-offset: -0.1em;
 }
 
 .zone.hover {
