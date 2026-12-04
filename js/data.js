@@ -4113,7 +4113,7 @@ const DATA = {
               "y": 71.14,
               "w": 2.125,
               "h": 2.25,
-              "example": "jazz"
+              "example": "Nadja (d + j tussen klinkers)"
             },
             {
               "text": "<p>w</p>",
@@ -4153,7 +4153,7 @@ const DATA = {
               "y": 71.14,
               "w": 2.125,
               "h": 2.25,
-              "example": "dat je"
+              "example": "potje"
             },
             {
               "text": "<p>ʒ</p>",
@@ -7185,7 +7185,7 @@ const DATA = {
               "y": 3.25,
               "w": 4,
               "h": 3,
-              "example": "jazz"
+              "example": "Nadja (d + j tussen klinkers)"
             },
             {
               "text": "<span class=\"ipa\">ɱ</span>",
@@ -7201,7 +7201,7 @@ const DATA = {
               "y": 3.25,
               "w": 4,
               "h": 3,
-              "example": "dat je"
+              "example": "potje"
             },
             {
               "text": "<span class=\"ipa\">yː</span>",
