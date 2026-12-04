@@ -16,6 +16,11 @@ const EXTRA_SECTIONS = [
     text: 'De opdrachten uit de werkcolleges, met de vragen en antwoorden zoals ze in het werkcollege besproken zijn.',
   },
   {
+    group: 'verdieping',
+    title: 'Verdieping werkcolleges',
+    text: 'Extra oefeningen in de stijl van de werkcolleges. Deze vragen komen niet uit de colleges zelf.',
+  },
+  {
     group: 'huiswerk',
     title: 'Huiswerkopdrachten',
     text:
@@ -48,7 +53,8 @@ function renderHome(page) {
   );
 
   // Eerst de hoorcolleges; daarna, elk onder een eigen kop, de oefenopdrachten van de werkcolleges
-  // (group: 'werkcollege' in data.js) en de huiswerkopdrachten (group: 'huiswerk').
+  // (group: 'werkcollege' in data.js), de verdieping (group: 'verdieping') en de huiswerkopdrachten
+  // (group: 'huiswerk').
   const grid = h('div', { class: 'grid' });
   for (const college of COLLEGES.filter((college) => !college.group)) {
     grid.append(collegeCard(college));

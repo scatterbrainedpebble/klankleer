@@ -175,6 +175,7 @@ function ipaNorm(text) {
  * Ruimer nakijken voor transcripties van hele woorden (werkcollege 1). In het werkcollege
  * werd gezegd dat transcripties variabel zijn; deze verschillen tellen daarom niet:
  *   - welke r je gebruikt: [r], [ʀ], [ɾ] of [ɹ] (wees wel consequent), en [l] of [ɫ];
+ *   - de harde g als velaire [x] of als uvulaire [χ] (zoals veel mensen in het noorden hem zeggen);
  *   - de glottisslag [ʔ], het lengteteken ː en het boogje onder een tweeklank;
  *   - de n na een sjwa (lopen = [lopə] of [lopən]);
  *   - streepjes tussen woorden en g of ɡ.
@@ -184,6 +185,7 @@ function ipaLoose(text) {
     .normalize('NFD')
     .replace(/[ʀɾɹ]/g, 'r')
     .replace(/ɫ/g, 'l')
+    .replace(/χ/g, 'x')
     .replace(/[ʔː̯ˈ]/g, '')
     .replace(/[-–—]/g, '')
     .replace(/g/g, 'ɡ')
