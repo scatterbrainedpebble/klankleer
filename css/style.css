@@ -417,6 +417,12 @@ main {
   font-weight: 600;
 }
 
+/* Een voorbeeldwoord met vetgedrukte klankletters (<i>dou<b>ch</b>e</i>) staat rechtop: in schuine
+   letters valt het verschil tussen vet en gewoon nauwelijks op. */
+i:has(> b) {
+  font-style: normal;
+}
+
 /* Het stukje theorie na het antwoorden (staat boven de verwijzing naar de dia). */
 .theory {
   margin-top: var(--s2);
