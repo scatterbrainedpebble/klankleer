@@ -14,7 +14,7 @@
 'use strict';
 
 /** Vult de kaart met een invulvraag. Wat er in 'parts' zit, staat in question.js. */
-function drawBlanks({ item, view, given, card, feedback, figure, finish, remember }) {
+function drawBlanks({ item, view, given, keepRight, card, feedback, figure, finish, remember }) {
   // Per invulveld de antwoorden die goed zijn. Het eerste is 'het' antwoord dat we laten zien.
   const answers = item.segs.filter((segment) => segment.blank).map((segment) => segment.blank);
 
@@ -24,6 +24,27 @@ function drawBlanks({ item, view, given, card, feedback, figure, finish, remembe
   const lineHtml = item.segs.map((segment) => (segment.blank ? INPUT_HTML : segment.text)).join('');
   const line = h('div', { class: 'blankline', html: lineHtml });
   const fields = [...line.querySelectorAll('input')];
+
+  // Bij een herhaling: de velden die je de vorige keer al goed had, staan er al in, op slot.
+  // Dat gebeurt alleen als er meer dan één veld is; één veld vraag je gewoon opnieuw.
+  let keptCount = 0;
+  if (!view && Array.isArray(keepRight) && fields.length > 1) {
+    const keepable = fields
+      .map((field, index) => index)
+      .filter((index) => keepRight[index] != null && blankOK(keepRight[index], answers[index]));
+    // Waren ze toen allemaal al goed (kan eigenlijk niet bij een herhaling), dan gewoon opnieuw.
+    if (keepable.length < fields.length) {
+      for (const index of keepable) {
+        const field = fields[index];
+        field.value = keepRight[index];
+        field.disabled = true;
+        field.classList.add('good', 'kept');
+        keptCount++;
+      }
+    }
+  }
+  // De velden die je nu nog moet invullen.
+  const openFields = fields.filter((field) => !field.classList.contains('kept'));
 
   const checkButton = h('button', { class: 'btn primary', onclick: check }, 'Nakijken');
 
@@ -53,8 +74,11 @@ function drawBlanks({ item, view, given, card, feedback, figure, finish, remembe
     finish(score, fields.length, headline, solution);
   }
 
-  fields.forEach((field) => onEnter(field, check));
+  openFields.forEach((field) => onEnter(field, check));
   add(card, h('h2', { html: item.question }), figure, line);
+  if (keptCount > 0) {
+    add(card, keptHint()); // zie question.js
+  }
 
   if (view) {
     // Alleen bekijken: velden op slot. Bij 'solved' het juiste antwoord erin,
@@ -74,10 +98,10 @@ function drawBlanks({ item, view, given, card, feedback, figure, finish, remembe
 
   add(card, h('div', { class: 'btns' }, checkButton), feedback);
 
-  // Zet de cursor alvast in het eerste veld (even wachten tot de kaart op de pagina staat).
+  // Zet de cursor alvast in het eerste open veld (even wachten tot de kaart op de pagina staat).
   setTimeout(() => {
-    if (fields[0]) {
-      fields[0].focus({ preventScroll: true });
+    if (openFields[0]) {
+      openFields[0].focus({ preventScroll: true });
     }
   }, 0);
 }

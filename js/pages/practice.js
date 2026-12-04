@@ -2,9 +2,10 @@
  * practice.js – de pagina Oefenen van één college (adres: #/c1/oefenen).
  *
  * Je krijgt één vraag per keer, in een vaste volgorde. Of een vraag goed of onjuist staat,
- * hangt af van je laatste poging (zie results.js). Een onjuiste vraag komt een paar vragen later terug als
- * 'Herhaling', en blijft terugkomen tot je hem goed hebt. Aan het eind van de ronde
- * komen alle vragen die nog onjuist staan achter elkaar.
+ * hangt af van je laatste poging (zie results.js). Een onjuiste vraag komt een paar vragen
+ * later terug als 'Herhaling', en blijft terugkomen tot je hem goed hebt. Bij een herhaling
+ * staan de onderdelen die je de vorige keer al goed had er meteen in; je doet alleen de rest.
+ * Aan het eind van de ronde komen alle vragen die nog onjuist staan achter elkaar.
  */
 
 'use strict';
@@ -153,7 +154,11 @@ function renderPractice(page, college) {
       { disabled: true, 'data-next': 1 },
     );
 
+    // De onderdelen die je bij je vorige poging al goed had, hoef je niet nog eens te doen
+    // (alleen bij vragen met meer invulvelden of sleepkaartjes; zie keepRight in question.js).
+    const lastAnswer = state.book[item.code] ? state.book[item.code].given : null;
     const question = renderQuestion(item, {
+      keepRight: lastAnswer,
       onAnswer: (score, max, given) => {
         if (correct !== null) {
           return;
