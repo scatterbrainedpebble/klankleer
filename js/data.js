@@ -3775,11 +3775,11 @@ const DATA = {
           "cat": "Wijze",
           "type": "card",
           "front": "<p>Zijn nasalen in het Nederlands stemhebbend of stemloos?</p>",
-          "back": "<p>In het Nederlands altijd stemhebbend. (Zeldzaam: in het Faeröers kunnen nasalen ook stemloos zijn: <em>einki</em>.)</p>",
+          "back": "<p>In het Nederlands altijd stemhebbend.</p>",
           "ref": "Zie: week 1, college 1, dia 58",
           "image": null,
           "alt": "",
-          "theory": "<p>Zeldzaam: in het Faeröers kunnen nasalen ook stemloos zijn, zoals in einki.</p>"
+          "theory": "<p>Stemloze nasalen zijn zeldzaam, maar komen bijvoorbeeld voor in het Faeröers (<em>einki</em>).</p>"
         },
         {
           "code": "KLC1D47V35",
