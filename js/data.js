@@ -14755,11 +14755,11 @@ const DATA = {
         {
           "type": "ipa",
           "code": "KLC3D37V1",
-          "title": "Zoek de fout – regel",
-          "cat": "Zoek de fout",
+          "title": "Verbeter de transcriptie – regel",
+          "cat": "Verbeter de transcriptie",
           "ref": "Zie: week 2, college 3, dia 37",
-          "theory": "<p>Fout: [reːɡəl]. Goed: [reːxəl]. De g in regel is een [x] (of [ɣ]), geen [ɡ].</p>",
-          "question": "Zoek de fout: <b>regel</b> is getranscribeerd als <span class=\"ipa\">[reːɡəl]</span>. Typ de goede transcriptie.",
+          "theory": "<p>Onjuist: [reːɡəl]. Goed: [reːxəl]. De g in regel is een [x] (of [ɣ]), geen [ɡ].</p>",
+          "question": "Verbeter de transcriptie: <b>regel</b> is getranscribeerd als <span class=\"ipa\">[reːɡəl]</span>. Typ de goede transcriptie.",
           "answers": [
             "reːxəl"
           ],
@@ -14820,11 +14820,11 @@ const DATA = {
         {
           "type": "ipa",
           "code": "KLC3D37V2",
-          "title": "Zoek de fout – hengst",
-          "cat": "Zoek de fout",
+          "title": "Verbeter de transcriptie – hengst",
+          "cat": "Verbeter de transcriptie",
           "ref": "Zie: week 2, college 3, dia 37",
-          "theory": "<p>Fout: [hɛnɡst]. Goed: [hɛŋst]. De n vóór een velaire klank wordt [ŋ]; de g in -ngst hoor je niet als [ɡ].</p>",
-          "question": "Zoek de fout: <b>hengst</b> is getranscribeerd als <span class=\"ipa\">[hɛnɡst]</span>. Typ de goede transcriptie.",
+          "theory": "<p>Onjuist: [hɛnɡst]. Goed: [hɛŋst]. De n vóór een velaire klank wordt [ŋ]; de g in -ngst hoor je niet als [ɡ].</p>",
+          "question": "Verbeter de transcriptie: <b>hengst</b> is getranscribeerd als <span class=\"ipa\">[hɛnɡst]</span>. Typ de goede transcriptie.",
           "answers": [
             "hɛŋst"
           ],
@@ -14885,11 +14885,11 @@ const DATA = {
         {
           "type": "ipa",
           "code": "KLC3D37V3",
-          "title": "Zoek de fout – cent",
-          "cat": "Zoek de fout",
+          "title": "Verbeter de transcriptie – cent",
+          "cat": "Verbeter de transcriptie",
           "ref": "Zie: week 2, college 3, dia 37",
-          "theory": "<p>Fout: [cɛnt]. Goed: [sɛnt]. De c klinkt hier als [s]; [c] is een palatale plosief.</p>",
-          "question": "Zoek de fout: <b>cent</b> is getranscribeerd als <span class=\"ipa\">[cɛnt]</span>. Typ de goede transcriptie.",
+          "theory": "<p>Onjuist: [cɛnt]. Goed: [sɛnt]. De c klinkt hier als [s]; [c] is een palatale plosief.</p>",
+          "question": "Verbeter de transcriptie: <b>cent</b> is getranscribeerd als <span class=\"ipa\">[cɛnt]</span>. Typ de goede transcriptie.",
           "answers": [
             "sɛnt"
           ],
@@ -14950,11 +14950,11 @@ const DATA = {
         {
           "type": "ipa",
           "code": "KLC3D37V4",
-          "title": "Zoek de fout – schipper",
-          "cat": "Zoek de fout",
+          "title": "Verbeter de transcriptie – schipper",
+          "cat": "Verbeter de transcriptie",
           "ref": "Zie: week 2, college 3, dia 37",
-          "theory": "<p>Fout: [sxɪppər]. Goed: [sxɪpər]. Dubbele letters zijn maar één klank.</p>",
-          "question": "Zoek de fout: <b>schipper</b> is getranscribeerd als <span class=\"ipa\">[sxɪppər]</span>. Typ de goede transcriptie.",
+          "theory": "<p>Onjuist: [sxɪppər]. Goed: [sxɪpər]. Dubbele letters zijn maar één klank.</p>",
+          "question": "Verbeter de transcriptie: <b>schipper</b> is getranscribeerd als <span class=\"ipa\">[sxɪppər]</span>. Typ de goede transcriptie.",
           "answers": [
             "sxɪpər"
           ],
@@ -15015,11 +15015,11 @@ const DATA = {
         {
           "type": "ipa",
           "code": "KLC3D37V5",
-          "title": "Zoek de fout – strand",
-          "cat": "Zoek de fout",
+          "title": "Verbeter de transcriptie – strand",
+          "cat": "Verbeter de transcriptie",
           "ref": "Zie: week 2, college 3, dia 37",
-          "theory": "<p>Fout: [strɑnd]. Goed: [strɑnt]. Aan het eind van een woord is de d stemloos: [t] (final devoicing).</p>",
-          "question": "Zoek de fout: <b>strand</b> is getranscribeerd als <span class=\"ipa\">[strɑnd]</span>. Typ de goede transcriptie.",
+          "theory": "<p>Onjuist: [strɑnd]. Goed: [strɑnt]. Aan het eind van een woord is de d stemloos: [t] (final devoicing).</p>",
+          "question": "Verbeter de transcriptie: <b>strand</b> is getranscribeerd als <span class=\"ipa\">[strɑnd]</span>. Typ de goede transcriptie.",
           "answers": [
             "strɑnt"
           ],
@@ -15080,11 +15080,11 @@ const DATA = {
         {
           "type": "ipa",
           "code": "KLC3D37V6",
-          "title": "Zoek de fout – examen",
-          "cat": "Zoek de fout",
+          "title": "Verbeter de transcriptie – examen",
+          "cat": "Verbeter de transcriptie",
           "ref": "Zie: week 2, college 3, dia 37",
-          "theory": "<p>Fout: [ʔɛxaːmən]. Goed: [ʔɛksaːmən]. De x is twee klanken: [ks].</p>",
-          "question": "Zoek de fout: <b>examen</b> is getranscribeerd als <span class=\"ipa\">[ʔɛxaːmən]</span>. Typ de goede transcriptie.",
+          "theory": "<p>Onjuist: [ʔɛxaːmən]. Goed: [ʔɛksaːmən]. De x is twee klanken: [ks].</p>",
+          "question": "Verbeter de transcriptie: <b>examen</b> is getranscribeerd als <span class=\"ipa\">[ʔɛxaːmən]</span>. Typ de goede transcriptie.",
           "answers": [
             "ʔɛksaːmən"
           ],
@@ -15145,11 +15145,11 @@ const DATA = {
         {
           "type": "ipa",
           "code": "KLC3D37V7",
-          "title": "Zoek de fout – enkel",
-          "cat": "Zoek de fout",
+          "title": "Verbeter de transcriptie – enkel",
+          "cat": "Verbeter de transcriptie",
           "ref": "Zie: week 2, college 3, dia 37",
-          "theory": "<p>Fout: [ʔɛnkəl]. Goed: [ʔɛŋkəl]. De n vóór [k] wordt [ŋ] (assimilatie van plaats).</p>",
-          "question": "Zoek de fout: <b>enkel</b> is getranscribeerd als <span class=\"ipa\">[ʔɛnkəl]</span>. Typ de goede transcriptie.",
+          "theory": "<p>Onjuist: [ʔɛnkəl]. Goed: [ʔɛŋkəl]. De n vóór [k] wordt [ŋ] (assimilatie van plaats).</p>",
+          "question": "Verbeter de transcriptie: <b>enkel</b> is getranscribeerd als <span class=\"ipa\">[ʔɛnkəl]</span>. Typ de goede transcriptie.",
           "answers": [
             "ʔɛŋkəl"
           ],
@@ -15210,11 +15210,11 @@ const DATA = {
         {
           "type": "ipa",
           "code": "KLC3D37V8",
-          "title": "Zoek de fout – schacht",
-          "cat": "Zoek de fout",
+          "title": "Verbeter de transcriptie – schacht",
+          "cat": "Verbeter de transcriptie",
           "ref": "Zie: week 2, college 3, dia 37",
-          "theory": "<p>Fout: [schɑxt]. Goed: [sxɑxt]. sch = [sx]; [c] en [h] zijn andere klanken.</p>",
-          "question": "Zoek de fout: <b>schacht</b> is getranscribeerd als <span class=\"ipa\">[schɑxt]</span>. Typ de goede transcriptie.",
+          "theory": "<p>Onjuist: [schɑxt]. Goed: [sxɑxt]. sch = [sx]; [c] en [h] zijn andere klanken.</p>",
+          "question": "Verbeter de transcriptie: <b>schacht</b> is getranscribeerd als <span class=\"ipa\">[schɑxt]</span>. Typ de goede transcriptie.",
           "answers": [
             "sxɑxt"
           ],
@@ -15275,11 +15275,11 @@ const DATA = {
         {
           "type": "ipa",
           "code": "KLC3D37V9",
-          "title": "Zoek de fout – theebusje",
-          "cat": "Zoek de fout",
+          "title": "Verbeter de transcriptie – theebusje",
+          "cat": "Verbeter de transcriptie",
           "ref": "Zie: week 2, college 3, dia 37",
-          "theory": "<p>Fout: [theːbʏʃə]. Goed: [teːbʏʃə]. th = gewoon [t]; [tʰ] (aspiratie) heeft het Nederlands niet.</p>",
-          "question": "Zoek de fout: <b>theebusje</b> is getranscribeerd als <span class=\"ipa\">[theːbʏʃə]</span>. Typ de goede transcriptie.",
+          "theory": "<p>Onjuist: [theːbʏʃə]. Goed: [teːbʏʃə]. th = gewoon [t]; [tʰ] (aspiratie) heeft het Nederlands niet.</p>",
+          "question": "Verbeter de transcriptie: <b>theebusje</b> is getranscribeerd als <span class=\"ipa\">[theːbʏʃə]</span>. Typ de goede transcriptie.",
           "answers": [
             "teːbʏʃə"
           ],
