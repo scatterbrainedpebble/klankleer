@@ -10,7 +10,7 @@
  *   show      het juiste antwoord zoals het in de uitslag staat
  *   keys      (mag ontbreken) eigen tekens voor het toetsenbordje, bijvoorbeeld ook medeklinkers
  *   loose     (mag ontbreken) true bij transcripties van hele woorden: dan tellen kleine
- *             varianten niet als fout (zie ipaLoose in checking.js)
+ *             varianten niet als onjuist (zie ipaLoose in checking.js)
  */
 
 'use strict';

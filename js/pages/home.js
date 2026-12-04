@@ -8,6 +8,22 @@
 
 'use strict';
 
+/** De extra koppen op Home, onder de hoorcolleges: welke groep uit data.js en welke uitleg. */
+const EXTRA_SECTIONS = [
+  {
+    group: 'werkcollege',
+    title: 'Oefenopdrachten werkcolleges',
+    text: 'De opdrachten uit de werkcolleges, met de vragen en antwoorden zoals ze in het werkcollege besproken zijn.',
+  },
+  {
+    group: 'huiswerk',
+    title: 'Huiswerkopdrachten',
+    text:
+      'De vragen uit de huiswerkopdrachten, met de antwoorden zoals ze in de colleges besproken zijn. ' +
+      'Opdracht 4 is nog niet besproken: daar staan modelantwoorden die niet van de docent komen.',
+  },
+];
+
 /** Tekent de pagina Home. */
 function renderHome(page) {
   const total = counts(ALL);
@@ -31,28 +47,27 @@ function renderHome(page) {
     IN_APP ? sessionCard() : null, // alleen in de Android-app
   );
 
-  // Eerst de hoorcolleges; daarna, onder een eigen kop, de oefenopdrachten van de werkcolleges
-  // (colleges met group: 'werkcollege' in data.js).
+  // Eerst de hoorcolleges; daarna, elk onder een eigen kop, de oefenopdrachten van de werkcolleges
+  // (group: 'werkcollege' in data.js) en de huiswerkopdrachten (group: 'huiswerk').
   const grid = h('div', { class: 'grid' });
-  for (const college of COLLEGES.filter((college) => college.group !== 'werkcollege')) {
+  for (const college of COLLEGES.filter((college) => !college.group)) {
     grid.append(collegeCard(college));
   }
   add(page, grid);
-  const practicals = COLLEGES.filter((college) => college.group === 'werkcollege');
-  if (practicals.length) {
-    const practicalGrid = h('div', { class: 'grid' });
-    for (const college of practicals) {
-      practicalGrid.append(collegeCard(college));
+  for (const section of EXTRA_SECTIONS) {
+    const colleges = COLLEGES.filter((college) => college.group === section.group);
+    if (!colleges.length) {
+      continue;
+    }
+    const sectionGrid = h('div', { class: 'grid' });
+    for (const college of colleges) {
+      sectionGrid.append(collegeCard(college));
     }
     add(
       page,
-      h('h2', { class: 'section-head' }, 'Oefenopdrachten werkcolleges'),
-      h(
-        'p',
-        { class: 'muted' },
-        'De opdrachten uit de werkcolleges, met de vragen en antwoorden zoals ze in het werkcollege besproken zijn.',
-      ),
-      practicalGrid,
+      h('h2', { class: 'section-head' }, section.title),
+      h('p', { class: 'muted' }, section.text),
+      sectionGrid,
     );
   }
   add(page, backupCard());

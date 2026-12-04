@@ -1052,7 +1052,7 @@ const DATA = {
             }
           ],
           "ref": "Zie: week 1, college 1, dia 28",
-          "theory": "<p>Het spraakkanaal loopt van de stemplooien tot de lippen. Het is het filter van spraak: hier krijgt het geluid zijn klankkleur (dia 30).</p>"
+          "theory": "<p>Het spraakkanaal loopt van de stemplooien tot de lippen. Het is het filter van spraak: hier krijgt het geluid zijn klankkleur (dia 30).</p><p>Op het plaatje: het ovaal (het rondje) zijn de stemplooien zelf, van bovenaf gezien; de opening binnen het ovaal is de glottis. De dikke zwarte stukjes naast het ovaal zijn de wand van het strottenhoofd in doorsnede, dus het kraakbeen: voorin (aan de kant van de tong) het schildkraakbeen, achterin de bekerkraakbeentjes en het ringkraakbeen. Dat staat niet op de dia zelf; het kraakbeen komt aan bod in college 5, dia 9–10.</p>"
         },
         {
           "code": "KLC1D30V2",
@@ -1359,18 +1359,21 @@ const DATA = {
             },
             {
               "blank": [
-                "stemplooien"
+                "stemplooien",
+                "stemplooi",
+                "stembanden",
+                "stemband"
               ]
             },
             {
               "text": "</p>"
             }
           ],
-          "correct": "stemplooien",
+          "correct": "stemplooien (stemplooi)",
           "ref": "Zie: week 1, college 1, dia 28",
           "image": "images/KLC1D28.webp",
           "alt": "Doorsnede van het spraakkanaal, labels vervangen door letters A tot en met I",
-          "theory": "<p>Stemplooien is een ander woord voor stembanden. Als ze trillen is een klank stemhebbend (dia 43). De opening ertussen is de glottis.</p>"
+          "theory": "<p>Stemplooien is een ander woord voor stembanden. Als ze trillen is een klank stemhebbend (dia 43). De opening ertussen is de glottis.</p><p>Op het plaatje: het ovaal (het rondje) zijn de stemplooien zelf, van bovenaf gezien; de opening binnen het ovaal is de glottis. De dikke zwarte stukjes naast het ovaal zijn de wand van het strottenhoofd in doorsnede, dus het kraakbeen: voorin (aan de kant van de tong) het schildkraakbeen, achterin de bekerkraakbeentjes en het ringkraakbeen. Dat staat niet op de dia zelf; het kraakbeen komt aan bod in college 5, dia 9–10.</p>"
         },
         {
           "code": "KLC1D27V26",
@@ -2874,7 +2877,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 27",
           "image": "images/KLC1D27a.webp",
           "alt": "Doorsnede van het hoofd met de spraakorganen, labels vervangen door letters A tot en met M",
-          "theory": "<p>Hierin zitten de stembanden (stemplooien). Het strottenhoofd hoort bij het glottale systeem, de geluidsbron van spraak (dia 29).</p>"
+          "theory": "<p>Hierin zitten de stembanden (stemplooien). Het strottenhoofd hoort bij het glottale systeem, de geluidsbron van spraak (dia 29).</p><p>Op het plaatje zet de grote cirkel het strottenhoofd extra in de verf. Daarin: het ovaal (het rondje) zijn de stemplooien zelf, van bovenaf gezien; de opening binnen het ovaal is de glottis. De dikke zwarte stukjes naast het ovaal zijn de wand van het strottenhoofd in doorsnede, dus het kraakbeen: voorin (aan de kant van de tong) het schildkraakbeen, achterin de bekerkraakbeentjes en het ringkraakbeen. Dat staat niet op de dia zelf; het kraakbeen komt aan bod in college 5, dia 9–10.</p>"
         },
         {
           "code": "KLC1D28V11",
@@ -3173,7 +3176,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 27",
           "image": "images/KLC1D27a.webp",
           "alt": "Doorsnede van het hoofd met de spraakorganen, labels vervangen door letters A tot en met M",
-          "theory": "<p>De glottis is de opening tussen de stembanden (dia 29). De drie systemen zijn ernaar genoemd: sub-, supra- en glottaal. Samen met het strottenhoofd en de stembanden vormt de glottis het glottale systeem.</p>"
+          "theory": "<p>De glottis is de opening tussen de stembanden (dia 29). De drie systemen zijn ernaar genoemd: sub-, supra- en glottaal. Samen met het strottenhoofd en de stembanden vormt de glottis het glottale systeem.</p><p>Op het plaatje wijst K naar de opening binnen het kleine ovaal: dat is de glottis. De rand van het ovaal zijn de stemplooien (stembanden), van bovenaf gezien. De dikke zwarte stukjes naast het ovaal zijn de wand van het strottenhoofd in doorsnede, dus het kraakbeen: voorin (aan de kant van de tong) het schildkraakbeen, achterin de bekerkraakbeentjes en het ringkraakbeen. Dat staat niet op de dia zelf; het kraakbeen komt aan bod in college 5, dia 9–10.</p>"
         },
         {
           "code": "KLC1D51V6",
@@ -18550,6 +18553,1359 @@ const DATA = {
             }
           ],
           "num": 17
+        }
+      ]
+    },
+    {
+      "id": "h1",
+      "title": "Huiswerk opdracht 1",
+      "week": "Huiswerk · opdracht 1",
+      "sub": "Classificatie, IPA-symbolen en plaats van articulatie",
+      "group": "huiswerk",
+      "items": [
+        {
+          "type": "card",
+          "code": "KLH1D14V1",
+          "title": "Classificatie – luchtstroom",
+          "cat": "Classificatie",
+          "ref": "Zie: week 2, college 3, dia 14",
+          "theory": "<p>Bijna alle spraakklanken (ook alle Nederlandse) zijn egressief: de lucht gaat naar buiten.</p>",
+          "front": "<p>1.1 Wat is het verschil tussen ingressieve en egressieve spraakklanken?</p>",
+          "back": "<p>Bij ingressieve spraakklanken is de luchtstroom naar binnen gericht.</p><p>Bij egressieve spraakklanken is de luchtstroom naar buiten gericht.</p>",
+          "image": null,
+          "alt": "",
+          "num": 1
+        },
+        {
+          "type": "card",
+          "code": "KLH1D15V1",
+          "title": "Classificatie – medeklinkers",
+          "cat": "Classificatie",
+          "ref": "Zie: week 2, college 3, dia 15",
+          "theory": "<p>Bijvoorbeeld [m] = stemhebbende bilabiale nasaal: stem, plaats, wijze.</p>",
+          "front": "<p>1.2 Wat zijn de drie belangrijkste dimensies waardoor medeklinkers kunnen worden beschreven?</p>",
+          "back": "<p>Stemhebbendheid – plaats – wijze</p>",
+          "image": null,
+          "alt": "",
+          "num": 2
+        },
+        {
+          "type": "card",
+          "code": "KLH1D16V1",
+          "title": "Classificatie – wijze",
+          "cat": "Classificatie",
+          "ref": "Zie: week 2, college 3, dia 16",
+          "theory": "<p>Plosief: [p], [t], [k]. Fricatief: [f], [s], [x].</p>",
+          "front": "<p>1.3 Wat is het verschil tussen een fricatief (wrijfklank) en een plosief (plofklank)?</p>",
+          "back": "<p>Bij een plosief is de mondholte geheel afgesloten.</p><p>Bij een fricatief is maar een gedeelte van de mondholte afgesloten.</p>",
+          "image": null,
+          "alt": "",
+          "num": 3
+        },
+        {
+          "type": "ipa",
+          "code": "KLH1D17V1",
+          "title": "IPA-symbolen – symbool",
+          "cat": "IPA-symbolen",
+          "ref": "Zie: week 2, college 3, dia 17",
+          "theory": "<p>Stemhebbende bilabiale nasaal = [m].</p>",
+          "question": "2.1 Geef het IPA-symbool van een <b>stemhebbende bilabiale nasaal</b>.",
+          "answers": [
+            "m"
+          ],
+          "show": "[m]",
+          "keys": [
+            "a",
+            "e",
+            "i",
+            "o",
+            "u",
+            "y",
+            "ɑ",
+            "ɛ",
+            "ə",
+            "ɪ",
+            "ɔ",
+            "ʏ",
+            "ø",
+            "œ",
+            "ː",
+            "̯",
+            "p",
+            "b",
+            "t",
+            "d",
+            "k",
+            "ɡ",
+            "ʔ",
+            "m",
+            "ɱ",
+            "n",
+            "ɲ",
+            "ŋ",
+            "f",
+            "v",
+            "s",
+            "z",
+            "ʃ",
+            "ʒ",
+            "x",
+            "ɣ",
+            "χ",
+            "h",
+            "ʋ",
+            "j",
+            "l",
+            "ɫ",
+            "r",
+            "ʀ",
+            "ɾ",
+            "ɹ",
+            "w",
+            "c"
+          ],
+          "num": 4
+        },
+        {
+          "type": "ipa",
+          "code": "KLH1D17V2",
+          "title": "IPA-symbolen – symbool",
+          "cat": "IPA-symbolen",
+          "ref": "Zie: week 2, college 3, dia 17",
+          "theory": "<p>Stemloze uvulaire fricatief = [χ].</p>",
+          "question": "2.2 Geef het IPA-symbool van een <b>stemloze uvulaire fricatief</b>.",
+          "answers": [
+            "χ"
+          ],
+          "show": "[χ]",
+          "keys": [
+            "a",
+            "e",
+            "i",
+            "o",
+            "u",
+            "y",
+            "ɑ",
+            "ɛ",
+            "ə",
+            "ɪ",
+            "ɔ",
+            "ʏ",
+            "ø",
+            "œ",
+            "ː",
+            "̯",
+            "p",
+            "b",
+            "t",
+            "d",
+            "k",
+            "ɡ",
+            "ʔ",
+            "m",
+            "ɱ",
+            "n",
+            "ɲ",
+            "ŋ",
+            "f",
+            "v",
+            "s",
+            "z",
+            "ʃ",
+            "ʒ",
+            "x",
+            "ɣ",
+            "χ",
+            "h",
+            "ʋ",
+            "j",
+            "l",
+            "ɫ",
+            "r",
+            "ʀ",
+            "ɾ",
+            "ɹ",
+            "w",
+            "c"
+          ],
+          "num": 5
+        },
+        {
+          "type": "ipa",
+          "code": "KLH1D17V3",
+          "title": "IPA-symbolen – symbool",
+          "cat": "IPA-symbolen",
+          "ref": "Zie: week 2, college 3, dia 17",
+          "theory": "<p>Stemhebbende alveolaire lateraal = [l].</p>",
+          "question": "2.3 Geef het IPA-symbool van een <b>stemhebbende alveolaire lateraal</b>.",
+          "answers": [
+            "l"
+          ],
+          "show": "[l]",
+          "keys": [
+            "a",
+            "e",
+            "i",
+            "o",
+            "u",
+            "y",
+            "ɑ",
+            "ɛ",
+            "ə",
+            "ɪ",
+            "ɔ",
+            "ʏ",
+            "ø",
+            "œ",
+            "ː",
+            "̯",
+            "p",
+            "b",
+            "t",
+            "d",
+            "k",
+            "ɡ",
+            "ʔ",
+            "m",
+            "ɱ",
+            "n",
+            "ɲ",
+            "ŋ",
+            "f",
+            "v",
+            "s",
+            "z",
+            "ʃ",
+            "ʒ",
+            "x",
+            "ɣ",
+            "χ",
+            "h",
+            "ʋ",
+            "j",
+            "l",
+            "ɫ",
+            "r",
+            "ʀ",
+            "ɾ",
+            "ɹ",
+            "w",
+            "c"
+          ],
+          "num": 6
+        },
+        {
+          "type": "ipa",
+          "code": "KLH1D17V4",
+          "title": "IPA-symbolen – symbool",
+          "cat": "IPA-symbolen",
+          "ref": "Zie: week 2, college 3, dia 17",
+          "theory": "<p>Centrale vocaal = [ə].</p>",
+          "question": "2.4 Geef het IPA-symbool van een <b>centrale vocaal</b>.",
+          "answers": [
+            "ə"
+          ],
+          "show": "[ə]",
+          "keys": [
+            "a",
+            "e",
+            "i",
+            "o",
+            "u",
+            "y",
+            "ɑ",
+            "ɛ",
+            "ə",
+            "ɪ",
+            "ɔ",
+            "ʏ",
+            "ø",
+            "œ",
+            "ː",
+            "̯",
+            "p",
+            "b",
+            "t",
+            "d",
+            "k",
+            "ɡ",
+            "ʔ",
+            "m",
+            "ɱ",
+            "n",
+            "ɲ",
+            "ŋ",
+            "f",
+            "v",
+            "s",
+            "z",
+            "ʃ",
+            "ʒ",
+            "x",
+            "ɣ",
+            "χ",
+            "h",
+            "ʋ",
+            "j",
+            "l",
+            "ɫ",
+            "r",
+            "ʀ",
+            "ɾ",
+            "ɹ",
+            "w",
+            "c"
+          ],
+          "num": 7
+        },
+        {
+          "type": "drag",
+          "code": "KLH1D18V1",
+          "title": "Plaats van articulatie – zelfde of verschillend",
+          "cat": "Plaats van articulatie",
+          "ref": "Zie: week 2, college 3, dia 18",
+          "theory": "<p>Uitwerking: [s] : [l] dezelfde: alveolair; [b] : [f] verschillend: bilabiaal en labiodentaal; [m] : [n] verschillend: bilabiaal en alveolair; [k] : [ŋ] dezelfde: velair; [v] : [ð] verschillend: labiodentaal en dentaal; [p] : [ɡ] verschillend: bilabiaal en velair; [ɡ] : [x] dezelfde: velair; [s] : [v] verschillend: alveolair en labiodentaal.</p>",
+          "question": "3. Hebben deze paren klanken dezelfde of verschillende plaats van articulatie? Sleep elk paar naar de goede groep.",
+          "size": {
+            "width": 900,
+            "height": 460
+          },
+          "bg": "images/KLH1D18V1.webp",
+          "hint": "Sleep de paren naar de vakjes. Op een telefoon kun je ook eerst een paar en dan een vakje aantikken. Met het toetsenbord: Tab naar een paar en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.22,
+              "y": 50.0,
+              "w": 25.94,
+              "h": 13.12,
+              "single": false,
+              "correct": [
+                1,
+                3,
+                6
+              ],
+              "label": ""
+            },
+            {
+              "x": 51.67,
+              "y": 50.0,
+              "w": 25.94,
+              "h": 13.12,
+              "single": false,
+              "correct": [
+                0,
+                2,
+                4,
+                5,
+                7
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "[b] : [f]",
+              "x": 2.22,
+              "y": 5.43,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "[s] : [l]",
+              "x": 18.11,
+              "y": 5.43,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "[m] : [n]",
+              "x": 34.0,
+              "y": 5.43,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "[k] : [ŋ]",
+              "x": 49.89,
+              "y": 5.43,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "[v] : [ð]",
+              "x": 65.78,
+              "y": 5.43,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "[p] : [ɡ]",
+              "x": 81.67,
+              "y": 5.43,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "[ɡ] : [x]",
+              "x": 2.22,
+              "y": 19.57,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "[s] : [v]",
+              "x": 18.11,
+              "y": 19.57,
+              "w": 8,
+              "h": 2.6
+            }
+          ],
+          "num": 8
+        },
+        {
+          "type": "card",
+          "code": "KLH1D18V2",
+          "title": "Plaats van articulatie – welke plaats",
+          "cat": "Plaats van articulatie",
+          "ref": "Zie: week 2, college 3, dia 18",
+          "theory": "<p>In het werkcollege stond hier [g] : [χ] als velair; in de opdracht staat [ɡ] : [x]: allebei velair.</p>",
+          "front": "<p>3. Geef bij elk paar aan wat de plaats(en) van articulatie is/zijn.</p><p>[s] : [l] · [b] : [f] · [m] : [n] · [k] : [ŋ] · [v] : [ð] · [p] : [ɡ] · [ɡ] : [x] · [s] : [v]</p>",
+          "back": "<p>[s] : [l] dezelfde: alveolair</p><p>[b] : [f] verschillend: bilabiaal en labiodentaal</p><p>[m] : [n] verschillend: bilabiaal en alveolair</p><p>[k] : [ŋ] dezelfde: velair</p><p>[v] : [ð] verschillend: labiodentaal en dentaal</p><p>[p] : [ɡ] verschillend: bilabiaal en velair</p><p>[ɡ] : [x] dezelfde: velair</p><p>[s] : [v] verschillend: alveolair en labiodentaal</p>",
+          "image": null,
+          "alt": "",
+          "num": 9
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "title": "Huiswerk opdracht 2",
+      "week": "Huiswerk · opdracht 2",
+      "sub": "Transcriberen, assimilatie en reductie",
+      "group": "huiswerk",
+      "items": [
+        {
+          "type": "card",
+          "code": "KLH2D4V1",
+          "title": "Transcriberen – naam en adres",
+          "cat": "Transcriberen",
+          "ref": "Zie: week 3, college 4, dia 4",
+          "theory": "<p>Voor losse woorden kun je de uitspraak opzoeken op wiktionary.org.</p>",
+          "front": "<p>1. Transcribeer je naam en adres. Schrijf het op papier en controleer het met de tips.</p>",
+          "back": "<p>Dit moet je zelf controleren. Gebruik geen hoofdletters en spaties. Let op assimilatie en kijk nog eens goed naar de klanken die in het IPA anders zijn dan in de spelling.</p><p>Veelvoorkomende woorden in adressen: straat <span class=\"ipa\">[straːt]</span>, weg <span class=\"ipa\">[ʋɛx]</span>, laan <span class=\"ipa\">[laːn]</span>.</p>",
+          "image": null,
+          "alt": "",
+          "num": 1
+        },
+        {
+          "type": "card",
+          "code": "KLH2D5V1",
+          "title": "Transcriberen – zin",
+          "cat": "Transcriberen",
+          "ref": "Zie: week 3, college 4, dia 5",
+          "theory": "<p>Geen hoofdletters en geen spaties, en let op assimilatie over woordgrenzen heen. Getallen schrijf je uit zoals je ze uitspreekt.</p>",
+          "front": "<p>2.1 Transcribeer de zin. Schrijf hem op papier en vergelijk.</p><p><i>Het bestuur van de Rijksuniversiteit Groningen is dit jaar fors meer gaan verdienen.</i></p>",
+          "back": "<p><span class=\"ipa\">[ədbəstyːrvɑndərɛi̯ksynivɛrsitɛi̯txronɪŋəʔɪzdɪcaːrfɔrsmeːrxaɱvərdinə]</span></p>",
+          "image": null,
+          "alt": "",
+          "num": 2
+        },
+        {
+          "type": "card",
+          "code": "KLH2D6V2",
+          "title": "Transcriberen – zin",
+          "cat": "Transcriberen",
+          "ref": "Zie: week 3, college 4, dia 6",
+          "theory": "<p>Geen hoofdletters en geen spaties, en let op assimilatie over woordgrenzen heen. Getallen schrijf je uit zoals je ze uitspreekt.</p>",
+          "front": "<p>2.2 Transcribeer de zin. Schrijf hem op papier en vergelijk.</p><p><i>Minister Ronald Plasterk noemt de verhogingen „ongelooflijk”.</i></p>",
+          "back": "<p><span class=\"ipa\">[minɪstəronɑltplɑstɛrknumtəvərhoxɪŋəʔɔŋxəloflək]</span></p>",
+          "image": null,
+          "alt": "",
+          "num": 3
+        },
+        {
+          "type": "card",
+          "code": "KLH2D6V3",
+          "title": "Transcriberen – zin",
+          "cat": "Transcriberen",
+          "ref": "Zie: week 3, college 4, dia 6",
+          "theory": "<p>Geen hoofdletters en geen spaties, en let op assimilatie over woordgrenzen heen. Getallen schrijf je uit zoals je ze uitspreekt.</p>",
+          "front": "<p>2.3 Transcribeer de zin. Schrijf hem op papier en vergelijk.</p><p><i>Hij kan het zich nauwelijks voorstellen dat zij hierdoor minstens zo veel verdienen als de minister-president.</i></p>",
+          "back": "<p><span class=\"ipa\">[hɛi̯kɑnətsɪxnɔu̯ləksfoːrstɛlədɑtsɛi̯hiːrdoːrmɪnstənsoveːlvərdinəʔɑlsdəminɪstərpresidɛnt]</span></p>",
+          "image": null,
+          "alt": "",
+          "num": 4
+        },
+        {
+          "type": "card",
+          "code": "KLH2D6V4",
+          "title": "Transcriberen – zin",
+          "cat": "Transcriberen",
+          "ref": "Zie: week 3, college 4, dia 6",
+          "theory": "<p>Geen hoofdletters en geen spaties, en let op assimilatie over woordgrenzen heen. Getallen schrijf je uit zoals je ze uitspreekt.</p>",
+          "front": "<p>2.4 Transcribeer de zin. Schrijf hem op papier en vergelijk.</p><p><i>De drie bestuursleden van de universiteit ontvingen tot begin dit jaar elk 128.000 euro per jaar.</i></p>",
+          "back": "<p><span class=\"ipa\">[dedribəstuːrsledəvɑndəʔynivɛrsitɛi̯tʔɔntfɪŋətɔdbəxɪndɪcaːrʔɛlkhɔndərtʔɑxtəntʋɪntəɣdœy̯zəntʔøːropɛrjaːr]</span></p>",
+          "image": null,
+          "alt": "",
+          "num": 5
+        },
+        {
+          "type": "card",
+          "code": "KLH2D7V5",
+          "title": "Transcriberen – zin",
+          "cat": "Transcriberen",
+          "ref": "Zie: week 3, college 4, dia 7",
+          "theory": "<p>Geen hoofdletters en geen spaties, en let op assimilatie over woordgrenzen heen. Getallen schrijf je uit zoals je ze uitspreekt. Op de dia staat in Magnificus een hoofdletter I; bedoeld is [ɪ].</p>",
+          "front": "<p>2.5 Transcribeer de zin. Schrijf hem op papier en vergelijk.</p><p><i>De voorzitter heeft er sinds 1 januari 43.000 euro bijgekregen, de Rector Magnificus 35.000, en het andere lid is er 32.000 euro op vooruit gegaan.</i></p>",
+          "back": "<p><span class=\"ipa\">[dəvoːrztərheftərsɪntseɲjɑnywaridrijəɱveːrtəɣdœy̯zəntʔøːrobɛi̯xəkrexədərɛktɔrmɑxnifɪkʏzvɛi̯vəndɛrtəɣdœy̯zəntʔɛnətɑndərəlɪtɪsərtʋeʔəndɛrtəɣdœy̯zəntøːroʔɔpfoːrœy̯txəxan]</span></p>",
+          "image": null,
+          "alt": "",
+          "num": 6
+        },
+        {
+          "type": "card",
+          "code": "KLH2D7V6",
+          "title": "Transcriberen – zin",
+          "cat": "Transcriberen",
+          "ref": "Zie: week 3, college 4, dia 7",
+          "theory": "<p>Geen hoofdletters en geen spaties, en let op assimilatie over woordgrenzen heen. Getallen schrijf je uit zoals je ze uitspreekt.</p>",
+          "front": "<p>2.6 Transcribeer de zin. Schrijf hem op papier en vergelijk.</p><p><i>De salarissen van de bestuurders liggen volgens de raad nog altijd lager dan elders.</i></p>",
+          "back": "<p><span class=\"ipa\">[dəsalarəsəvɑndəbəstyːrdərslɪxəvɔlxənzdəratnɔxɑltɛi̯tlaxərdɑnɛldərs]</span></p>",
+          "image": null,
+          "alt": "",
+          "num": 7
+        },
+        {
+          "type": "card",
+          "code": "KLH2D8V1",
+          "title": "Assimilatie – soorten",
+          "cat": "Assimilatie",
+          "ref": "Zie: week 3, college 4, dia 8",
+          "theory": "<p>Regressief = een klank past zich aan aan de klank erna; progressief = aan de klank ervoor. Volledig = de klank wordt gelijk aan de andere; partieel = alleen één kenmerk verandert. Intern = binnen een woord; extern = over een woordgrens heen.</p>",
+          "front": "<p>3.1 Welke soorten (contact)assimilatie kunnen worden onderscheiden? Geef bij elke soort een voorbeeld.</p>",
+          "back": "<p>Regressieve assimilatie van plaats: inpakken → <span class=\"ipa\">[ɪmpɑkə]</span></p><p>Regressieve assimilatie van stem: asbak → <span class=\"ipa\">[ɑzbɑk]</span></p><p>Progressieve assimilatie van plaats: Gronings lop’n → <span class=\"ipa\">[lopm̩]</span> (zeldzaam)</p><p>Progressieve assimilatie van stem: afzien → <span class=\"ipa\">[ɑfsin]</span></p><p>Volledige assimilatie: inmaken → <span class=\"ipa\">[ɪmakə]</span></p><p>Partiële assimilatie: ijsbeer → <span class=\"ipa\">[ɛi̯zber]</span></p><p>Interne assimilatie: ijsbeer → <span class=\"ipa\">[ɛi̯zber]</span></p><p>Externe assimilatie: in Parijs → <span class=\"ipa\">[ɪmparɛi̯s]</span></p>",
+          "image": null,
+          "alt": "",
+          "num": 8
+        },
+        {
+          "type": "drag",
+          "code": "KLH2D8V2",
+          "title": "Assimilatie – voorbeelden",
+          "cat": "Assimilatie",
+          "ref": "Zie: week 3, college 4, dia 8",
+          "theory": "<p>Regressief: de klank past zich aan aan de klank erna (inpakken, asbak). Progressief: aan de klank ervoor (lop’n, afzien). Volledig: de [n] wordt helemaal [m] (inmaken). Extern: over de woordgrens heen (in Parijs).</p>",
+          "question": "3.1 Sleep bij elke soort assimilatie het voorbeeld uit de uitwerking.",
+          "size": {
+            "width": 900,
+            "height": 591
+          },
+          "bg": "images/KLH2D8V2.webp",
+          "hint": "Sleep de voorbeelden naar de vakjes. Op een telefoon kun je ook eerst een voorbeeld en dan een vakje aantikken. Met het toetsenbord: Tab naar een voorbeeld en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 31.11,
+              "y": 31.3,
+              "w": 16.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 31.11,
+              "y": 42.47,
+              "w": 16.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                5
+              ],
+              "label": ""
+            },
+            {
+              "x": 31.11,
+              "y": 53.64,
+              "w": 16.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 31.11,
+              "y": 64.81,
+              "w": 16.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 31.11,
+              "y": 75.97,
+              "w": 16.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 31.11,
+              "y": 87.14,
+              "w": 16.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                4
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "inmaken → [ɪmakə]",
+              "x": 2.22,
+              "y": 4.23,
+              "w": 15,
+              "h": 2.6
+            },
+            {
+              "text": "inpakken → [ɪmpɑkə]",
+              "x": 30.56,
+              "y": 4.23,
+              "w": 15,
+              "h": 2.6
+            },
+            {
+              "text": "afzien → [ɑfsin]",
+              "x": 58.89,
+              "y": 4.23,
+              "w": 15,
+              "h": 2.6
+            },
+            {
+              "text": "lop’n → [lopm̩]",
+              "x": 2.22,
+              "y": 14.38,
+              "w": 15,
+              "h": 2.6
+            },
+            {
+              "text": "in Parijs → [ɪmparɛi̯s]",
+              "x": 30.56,
+              "y": 14.38,
+              "w": 15,
+              "h": 2.6
+            },
+            {
+              "text": "asbak → [ɑzbɑk]",
+              "x": 58.89,
+              "y": 14.38,
+              "w": 15,
+              "h": 2.6
+            }
+          ],
+          "num": 9
+        },
+        {
+          "type": "card",
+          "code": "KLH2D9V1",
+          "title": "Assimilatie – in de zin",
+          "cat": "Assimilatie",
+          "ref": "Zie: week 3, college 4, dia 9",
+          "theory": "<p>Dit zijn de plekken die in de uitwerking rood gemaakt zijn. Let vooral op stem ([t] → [d], [s] → [z], [v] → [f]) en plaats ([n] → [m], [ɱ], [ŋ] of [ɲ]). Twee klanken samen kunnen ook één nieuwe klank worden: [t] + [j] → [c].</p>",
+          "front": "<p>3.2 Zoek in deze zin zoveel mogelijk voorbeelden van assimilatie.</p><p><i>Het bestuur van de Rijksuniversiteit Groningen is dit jaar fors meer gaan verdienen.</i></p><p><span class=\"ipa\">[ədbəstyːrvɑndərɛi̯ksynivɛrsitɛi̯txronɪŋəʔɪzdɪcaːrfɔrsmeːrxaɱvərdinə]</span></p>",
+          "back": "<p>het bestuur: [db]</p><p>is dit: [zd]</p><p>dit jaar: [c]</p><p>gaan verdienen: [aɱv]</p>",
+          "image": null,
+          "alt": "",
+          "num": 10
+        },
+        {
+          "type": "card",
+          "code": "KLH2D9V2",
+          "title": "Assimilatie – in de zin",
+          "cat": "Assimilatie",
+          "ref": "Zie: week 3, college 4, dia 9",
+          "theory": "<p>Dit zijn de plekken die in de uitwerking rood gemaakt zijn. Let vooral op stem ([t] → [d], [s] → [z], [v] → [f]) en plaats ([n] → [m], [ɱ], [ŋ] of [ɲ]). Twee klanken samen kunnen ook één nieuwe klank worden: [t] + [j] → [c].</p>",
+          "front": "<p>3.2 Zoek in deze zin zoveel mogelijk voorbeelden van assimilatie.</p><p><i>Minister Ronald Plasterk noemt de verhogingen „ongelooflijk”.</i></p><p><span class=\"ipa\">[minɪstəronɑltplɑstɛrknumtəvərhoxɪŋəʔɔŋxəloflək]</span></p>",
+          "back": "<p>noemt de: [t]</p><p>ongelooflijk: [ŋx]</p>",
+          "image": null,
+          "alt": "",
+          "num": 11
+        },
+        {
+          "type": "card",
+          "code": "KLH2D10V3",
+          "title": "Assimilatie – in de zin",
+          "cat": "Assimilatie",
+          "ref": "Zie: week 3, college 4, dia 10",
+          "theory": "<p>Dit zijn de plekken die in de uitwerking rood gemaakt zijn. Let vooral op stem ([t] → [d], [s] → [z], [v] → [f]) en plaats ([n] → [m], [ɱ], [ŋ] of [ɲ]). Twee klanken samen kunnen ook één nieuwe klank worden: [t] + [j] → [c].</p>",
+          "front": "<p>3.2 Zoek in deze zin zoveel mogelijk voorbeelden van assimilatie.</p><p><i>Hij kan het zich nauwelijks voorstellen dat zij hierdoor minstens zo veel verdienen als de minister-president.</i></p><p><span class=\"ipa\">[hɛi̯kɑnətsɪxnɔu̯ləksfoːrstɛlədɑtsɛi̯hiːrdoːrmɪnstənsoveːlvərdinəʔɑlsdəminɪstərpresidɛnt]</span></p>",
+          "back": "<p>het zich: [ts]</p><p>nauwelijks voorstellen: [sf]</p><p>dat zij: [ts]</p><p>minstens zo: [s]</p>",
+          "image": null,
+          "alt": "",
+          "num": 12
+        },
+        {
+          "type": "card",
+          "code": "KLH2D10V4",
+          "title": "Assimilatie – in de zin",
+          "cat": "Assimilatie",
+          "ref": "Zie: week 3, college 4, dia 10",
+          "theory": "<p>Dit zijn de plekken die in de uitwerking rood gemaakt zijn. Let vooral op stem ([t] → [d], [s] → [z], [v] → [f]) en plaats ([n] → [m], [ɱ], [ŋ] of [ɲ]). Twee klanken samen kunnen ook één nieuwe klank worden: [t] + [j] → [c].</p>",
+          "front": "<p>3.2 Zoek in deze zin zoveel mogelijk voorbeelden van assimilatie.</p><p><i>De drie bestuursleden van de universiteit ontvingen tot begin dit jaar elk 128.000 euro per jaar.</i></p><p><span class=\"ipa\">[dedribəstuːrsledəvɑndəʔynivɛrsitɛi̯tʔɔntfɪŋətɔdbəxɪndɪcaːrʔɛlkhɔndərtʔɑxtəntʋɪntəɣdœy̯zəntʔøːropɛrjaːr]</span></p>",
+          "back": "<p>ontvingen: [tf]</p><p>tot begin: [db]</p><p>dit jaar: [c]</p><p>achtentwintig duizend: [ɣd]</p>",
+          "image": null,
+          "alt": "",
+          "num": 13
+        },
+        {
+          "type": "card",
+          "code": "KLH2D11V5",
+          "title": "Assimilatie – in de zin",
+          "cat": "Assimilatie",
+          "ref": "Zie: week 3, college 4, dia 11",
+          "theory": "<p>Dit zijn de plekken die in de uitwerking rood gemaakt zijn. Let vooral op stem ([t] → [d], [s] → [z], [v] → [f]) en plaats ([n] → [m], [ɱ], [ŋ] of [ɲ]). Twee klanken samen kunnen ook één nieuwe klank worden: [t] + [j] → [c].</p>",
+          "front": "<p>3.2 Zoek in deze zin zoveel mogelijk voorbeelden van assimilatie.</p><p><i>De voorzitter heeft er sinds 1 januari 43.000 euro bijgekregen, de Rector Magnificus 35.000, en het andere lid is er 32.000 euro op vooruit gegaan.</i></p><p><span class=\"ipa\">[dəvoːrztərheftərsɪntseɲjɑnywaridrijəɱveːrtəɣdœy̯zəntʔøːrobɛi̯xəkrexədərɛktɔrmɑxnifɪkʏzvɛi̯vəndɛrtəɣdœy̯zəntʔɛnətɑndərəlɪtɪsərtʋeʔəndɛrtəɣdœy̯zəntøːroʔɔpfoːrœy̯txəxan]</span></p>",
+          "back": "<p>sinds een januari: [ɲ]</p><p>drieënveertig: [ɱv]</p><p>veertig duizend: [ɣd] (drie keer)</p><p>Magnificus vijf: [zv]</p><p>op vooruit: [pf]</p>",
+          "image": null,
+          "alt": "",
+          "num": 14
+        },
+        {
+          "type": "card",
+          "code": "KLH2D11V6",
+          "title": "Assimilatie – in de zin",
+          "cat": "Assimilatie",
+          "ref": "Zie: week 3, college 4, dia 11",
+          "theory": "<p>Dit zijn de plekken die in de uitwerking rood gemaakt zijn. Let vooral op stem ([t] → [d], [s] → [z], [v] → [f]) en plaats ([n] → [m], [ɱ], [ŋ] of [ɲ]). Twee klanken samen kunnen ook één nieuwe klank worden: [t] + [j] → [c].</p>",
+          "front": "<p>3.2 Zoek in deze zin zoveel mogelijk voorbeelden van assimilatie.</p><p><i>De salarissen van de bestuurders liggen volgens de raad nog altijd lager dan elders.</i></p><p><span class=\"ipa\">[dəsalarəsəvɑndəbəstyːrdərslɪxəvɔlxənzdəratnɔxɑltɛi̯tlaxərdɑnɛldərs]</span></p>",
+          "back": "<p>volgens de: [zd]</p>",
+          "image": null,
+          "alt": "",
+          "num": 15
+        },
+        {
+          "type": "card",
+          "code": "KLH2D12V1",
+          "title": "Assimilatie – kenmerken",
+          "cat": "Assimilatie",
+          "ref": "Zie: week 3, college 4, dia 12",
+          "theory": "<p>Voorbeelden: inpakken → [ɪmpɑkə] (plaats), asbak → [ɑzbɑk] (stem).</p>",
+          "front": "<p>3.3 Noem een aantal klankkenmerken die in veel talen vatbaar zijn voor assimilatie.</p>",
+          "back": "<p>Plaats van articulatie</p><p>Stemhebbendheid</p>",
+          "image": null,
+          "alt": "",
+          "num": 16
+        },
+        {
+          "type": "card",
+          "code": "KLH2D13V1",
+          "title": "Reductie – begrip",
+          "cat": "Reductie",
+          "ref": "Zie: week 3, college 4, dia 13",
+          "theory": "<p>Bijvoorbeeld: de ‘e’ in het wordt [ə], en de [h] valt vaak weg: [ət].</p>",
+          "front": "<p>4.1 Wat verstaan we precies onder het begrip reductie?</p>",
+          "back": "<p>Klanken worden korter, minder groot en minder krachtig gearticuleerd, en zijn dus minder duidelijk aanwezig. Vaak worden vocalen gereduceerd tot sjwa. Ze kunnen ook helemaal wegvallen.</p>",
+          "image": null,
+          "alt": "",
+          "num": 17
+        },
+        {
+          "type": "card",
+          "code": "KLH2D13V2",
+          "title": "Reductie – wanneer",
+          "cat": "Reductie",
+          "ref": "Zie: week 3, college 4, dia 13",
+          "theory": "<p>Kortom: waar de spreker minder moeite doet en de luisteraar het toch wel begrijpt.</p>",
+          "front": "<p>4.2 In welke contexten/onder welke condities verwacht je reductie vooral?</p>",
+          "back": "<p>In onbeklemtoonde lettergrepen, in snelle spraak, in informele spraak, in functiewoorden, in woorden die door de context al bekend waren, etc.</p>",
+          "image": null,
+          "alt": "",
+          "num": 18
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "title": "Huiswerk opdracht 3",
+      "week": "Huiswerk · opdracht 3",
+      "sub": "Vragen over fonologische processen",
+      "group": "huiswerk",
+      "items": [
+        {
+          "type": "card",
+          "code": "KLH3D3V1",
+          "title": "Fonologische processen – Italiaan",
+          "cat": "Fonologische processen",
+          "ref": "Zie: week 5, college 8, dia 3",
+          "theory": "<p>Allofonische variatie tegenover fonemen: wat in de ene taal een foneem is, is in de andere een allofoon.</p>",
+          "front": "<p>1. Stel dat een Italiaan die Nederlands leert het woord ik uitspreekt als iek [ik] in plaats van [ɪk]. Hoe verklaar je dat?</p>",
+          "back": "<p>Het Italiaans onderscheidt minder klinkers dan het Nederlands, dus de [ɪ] wordt als [i] uitgesproken. De [ɪ] is in het Italiaans een allofoon van [i].</p>",
+          "image": null,
+          "alt": "",
+          "num": 1
+        },
+        {
+          "type": "mc",
+          "code": "KLH3D4V1",
+          "title": "Fonologische processen – inpakken",
+          "cat": "Fonologische processen",
+          "ref": "Zie: week 5, college 8, dia 4",
+          "theory": "<p>Makkelijker voor de spreker: het verschil tussen [m] en [p] is kleiner dan tussen [n] en [p] (assimilatie). Voor de luisteraar kan het moeilijker zijn, omdat het contrast tussen de klanken kleiner wordt.</p>",
+          "question": "<p>2. Is de uitspraak [ɪmpɑkə] in plaats van [ɪnpɑkə] voor inpakken makkelijker voor de luisteraar of voor de spreker? Leg uit.</p>",
+          "answers": [
+            {
+              "text": "Voor de spreker",
+              "correct": true
+            },
+            {
+              "text": "Voor de luisteraar",
+              "correct": false
+            },
+            {
+              "text": "Voor allebei evenveel",
+              "correct": false
+            },
+            {
+              "text": "Voor geen van beiden",
+              "correct": false
+            }
+          ],
+          "num": 2
+        },
+        {
+          "type": "card",
+          "code": "KLH3D5V1",
+          "title": "Fonologische processen – bongerd",
+          "cat": "Fonologische processen",
+          "ref": "Zie: week 5, college 8, dia 5",
+          "theory": "<p>Er zitten dus twee processen in één woord.</p>",
+          "front": "<p>3. Wat voor een soort proces herken je in de vorm bongerd (oorspronkelijk boomgaard)?</p>",
+          "back": "<p>Reductie: [oː] → [ɔ] en [aː] → [ə].</p><p>Fusie: [mx] → [ŋ].</p>",
+          "image": null,
+          "alt": "",
+          "num": 3
+        },
+        {
+          "type": "mc",
+          "code": "KLH3D6V1",
+          "title": "Fonologische processen – -al en -ar",
+          "cat": "Fonologische processen",
+          "ref": "Zie: week 5, college 8, dia 6",
+          "theory": "<p>Dissimilatie: de klanken gaan minder op elkaar lijken (geen twee l'en vlak na elkaar). Dat maakt het makkelijker om de klanken te onderscheiden.</p>",
+          "question": "<p>4. In het Engels kun je door toevoeging van -al aan woorden als nation en electric nieuwe woorden maken: national, electrical. Soms wordt bij dit proces -al vervangen door -ar, bijvoorbeeld in single-singular, circle-circular. Om wat voor een soort proces gaat het hier?</p>",
+          "answers": [
+            {
+              "text": "Dissimilatie",
+              "correct": true
+            },
+            {
+              "text": "Assimilatie",
+              "correct": false
+            },
+            {
+              "text": "Epenthese",
+              "correct": false
+            },
+            {
+              "text": "Metathese",
+              "correct": false
+            }
+          ],
+          "num": 4
+        },
+        {
+          "type": "card",
+          "code": "KLH3D7V1",
+          "title": "Fonologische processen – beknopte regels",
+          "cat": "Fonologische processen",
+          "ref": "Zie: week 5, college 8, dia 7",
+          "theory": "<p>Dit is het principe van parsimonie uit college 7.</p>",
+          "front": "<p>5. Noem een argument van generatief fonologen om een voorkeur te hebben voor een beknopte regel om fonologische processen te beschrijven.</p>",
+          "back": "<p>Beknoptere regels zijn breder toepasbaar, waardoor meerdere klankveranderingen met één regel beschreven kunnen worden. Zo'n regel geeft daardoor meer (voorspellend) inzicht in de fonologische veranderingen.</p>",
+          "image": null,
+          "alt": "",
+          "num": 5
+        }
+      ]
+    },
+    {
+      "id": "h4",
+      "title": "Huiswerk opdracht 4",
+      "week": "Huiswerk · opdracht 4",
+      "sub": "Features en lettergrepen · modelantwoorden",
+      "group": "huiswerk",
+      "items": [
+        {
+          "type": "card",
+          "code": "KLH4D26V1",
+          "title": "Open vragen – features",
+          "cat": "Open vragen",
+          "ref": "Zie: week 4, college 7, dia 26",
+          "theory": "<p>Fonemen zijn bundels van onderscheidende kenmerken (features). Vergelijk de regel voor eindklankverscherping: [+obstruent] → [−voice] / __ $ geldt voor alle obstruenten tegelijk.</p>",
+          "front": "<p>1.1 Waarom gebruikt een fonoloog features om klanken te representeren?</p>",
+          "back": "<p>Modelantwoord (zelf opgesteld, niet van de docent):</p><p>Met features kun je laten zien wat klanken gemeen hebben. Klanken die een feature delen vormen een natuurlijke klasse, bijvoorbeeld [+nasal] = [m, n, ŋ]. Fonologische regels gelden vaak voor zo’n hele klasse tegelijk, dus met features kun je een regel één keer en beknopt opschrijven in plaats van voor elke klank apart.</p>",
+          "image": null,
+          "alt": "",
+          "num": 1
+        },
+        {
+          "type": "card",
+          "code": "KLH4D28V1",
+          "title": "Open vragen – high, low en back",
+          "cat": "Open vragen",
+          "ref": "Zie: week 4, college 7, dia 28",
+          "theory": "<p>Features zijn binair (+ of −). Twee features geven samen vier combinaties; [+high, +low] kan niet, dus blijven er precies drie hoogtes over.</p>",
+          "front": "<p>1.2 Waarom is er zowel een feature [high] als een feature [low], terwijl er alleen een feature [back] is en geen feature [front]?</p>",
+          "back": "<p>Modelantwoord (zelf opgesteld, niet van de docent):</p><p>Voor de hoogte van klinkers zijn er drie stappen: hoog, midden en laag. Met één binair feature kun je maar twee groepen maken, dus heb je er twee nodig: /i/ = [+high, −low], /e/ = [−high, −low], /a/ = [−high, +low]. Voor voor/achter is één feature genoeg: [−back] is voor, [+back] is achter. Een feature [front] zou niets toevoegen.</p>",
+          "image": null,
+          "alt": "",
+          "num": 2
+        },
+        {
+          "type": "card",
+          "code": "KLH4D31V1",
+          "title": "Open vragen – anterior en coronal",
+          "cat": "Open vragen",
+          "ref": "Zie: week 4, college 7, dia 31",
+          "theory": "<p>[±anterior]: vóór of achter in de mond (/t/ tegenover /k/). [±coronal]: met of zonder heffing van de tongpunt/het tongblad (/s/ tegenover /f/).</p>",
+          "front": "<p>1.3 De klank [p] is bilabiaal en de klank [f] is labiodentaal. Voor de fonoloog zijn ze echter allebei [+anterior] en [−coronal]. Waarom maakt de fonoloog deze abstractie?</p>",
+          "back": "<p>Modelantwoord (zelf opgesteld, niet van de docent):</p><p>Het verschil tussen bilabiaal en labiodentaal is in het Nederlands niet betekenisonderscheidend: er is geen woordpaar dat alleen daarin verschilt. Voor de fonoloog telt alleen wat onderscheidt en wat klanken samen in regels doen. [p] en [f] gedragen zich als één groep (labialen: vóór in de mond, zonder de tongpunt), dus geef je ze dezelfde features. Zo blijft het systeem klein en kun je regels voor de hele groep tegelijk opschrijven.</p>",
+          "image": null,
+          "alt": "",
+          "num": 3
+        },
+        {
+          "type": "card",
+          "code": "KLH4D60V1",
+          "title": "Open vragen – kind en clusters",
+          "cat": "Open vragen",
+          "ref": "Zie: week 4, college 7, dia 60",
+          "theory": "<p>Op de dia: step /stɛp/ → [tɛp], kraag /kraːx/ → [kaːx], schaap /sxaːp/ → [xaːp] of [saːp].</p>",
+          "front": "<p>1.4 Een kind van twee jaar oud kan moeilijk clusters van medeklinkers realiseren. Hoe denk je dat zo’n kind de woorden broek en step zal realiseren? Licht toe.</p>",
+          "back": "<p>Modelantwoord (zelf opgesteld, niet van de docent):</p><p>broek /bruk/ → <span class=\"ipa\">[buk]</span> en step /stɛp/ → <span class=\"ipa\">[tɛp]</span>. Het kind houdt van de onset alleen de ‘margin core’ over: de klank die het minst sonorant is (de plosief). De [r] in broek en de [s] in step vallen weg.</p>",
+          "image": null,
+          "alt": "",
+          "num": 4
+        },
+        {
+          "type": "card",
+          "code": "KLH4D60V2",
+          "title": "Open vragen – schep",
+          "cat": "Open vragen",
+          "ref": "Zie: week 4, college 7, dia 60",
+          "theory": "<p>Vergelijk schaap /sxaːp/ → [xaːp] of [saːp] (dia 60) en de optimale syllabe CV (dia 62).</p>",
+          "front": "<p>1.5 Waarom verwachten we niet dat een kind het woord schep als [ɛp] zal realiseren?</p>",
+          "back": "<p>Modelantwoord (zelf opgesteld, niet van de docent):</p><p>Het kind laat niet de hele onset weg: het houdt de margin core over, dus <span class=\"ipa\">[xɛp]</span> of <span class=\"ipa\">[sɛp]</span>. Een syllabe met een onset (CV) is de optimale syllabe; die komt in alle talen voor. Een kind maakt de syllabe dus eenvoudiger, maar haalt de onset niet helemaal weg.</p>",
+          "image": null,
+          "alt": "",
+          "num": 5
+        },
+        {
+          "type": "card",
+          "code": "KLH4D56V1",
+          "title": "Open vragen – opscheppen",
+          "cat": "Open vragen",
+          "ref": "Zie: week 4, college 7, dia 56",
+          "theory": "<p>Maximum onset principle: in consonantclusters tussen klinkers maak je de onset zo groot mogelijk (waszeep [ʋa.sep]). Dit is een modelantwoord: vraag in het werkcollege na of de docent dit ook bedoelt.</p>",
+          "front": "<p>1.6 Wat is er problematisch voor het lettergreepmodel aan de realisatie [ɛp] voor de tweede lettergreep in het woord opscheppen?</p>",
+          "back": "<p>Modelantwoord (zelf opgesteld, niet van de docent):</p><p>Als het kind de [sx] weglaat, krijg je [ɔp] + [ɛp] + [ə]. Volgens het lettergreepmodel (het maximum onset principle: liever een onset dan een coda) zou de [p] van op dan de onset van de tweede lettergreep moeten worden: <span class=\"ipa\">[ɔ.pɛ.pə]</span>. Een onsetloze tweede lettergreep [ɛp] past daar niet bij, want het model kijkt alleen naar klanken en niet naar de woordgrens tussen op en scheppen.</p>",
+          "image": null,
+          "alt": "",
+          "num": 6
+        },
+        {
+          "type": "drag",
+          "code": "KLH4D54V1",
+          "title": "Lettergrepen – syllabestructuur",
+          "cat": "Lettergrepen",
+          "ref": "Zie: week 4, college 7, dia 54",
+          "theory": "<p>Modelantwoord: boom = onset [b], nucleus [oː], coda [m]. In de driedelige boom hangen onset en rijm onder de syllabe (σ), en nucleus en coda onder het rijm. Alleen de nucleus is verplicht.</p>",
+          "question": "2.1 De syllabestructuur van <b>boom</b> <span class=\"ipa\">[boːm]</span>: sleep elke klank naar onset, nucleus of coda. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 385
+          },
+          "bg": "images/KLH4D54V1.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.22,
+              "y": 42.86,
+              "w": 16.69,
+              "h": 12.5,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 35.22,
+              "y": 42.86,
+              "w": 16.69,
+              "h": 12.5,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 68.11,
+              "y": 42.86,
+              "w": 16.69,
+              "h": 12.5,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "1. b",
+              "x": 2.22,
+              "y": 6.49,
+              "w": 5,
+              "h": 2.6
+            },
+            {
+              "text": "3. m",
+              "x": 12.78,
+              "y": 6.49,
+              "w": 5,
+              "h": 2.6
+            },
+            {
+              "text": "2. oː",
+              "x": 23.33,
+              "y": 6.49,
+              "w": 5,
+              "h": 2.6
+            }
+          ],
+          "num": 7
+        },
+        {
+          "type": "drag",
+          "code": "KLH4D54V2",
+          "title": "Lettergrepen – syllabestructuur",
+          "cat": "Lettergrepen",
+          "ref": "Zie: week 4, college 7, dia 54",
+          "theory": "<p>Modelantwoord: wij = onset [ʋ], nucleus [ɛi̯], coda [–]. In de driedelige boom hangen onset en rijm onder de syllabe (σ), en nucleus en coda onder het rijm. Alleen de nucleus is verplicht. Een tweeklank zoals [ɛi̯] is samen de nucleus.</p>",
+          "question": "2.2 De syllabestructuur van <b>wij</b> <span class=\"ipa\">[ʋɛi̯]</span>: sleep elke klank naar onset, nucleus of coda. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 385
+          },
+          "bg": "images/KLH4D54V2.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.22,
+              "y": 42.86,
+              "w": 16.69,
+              "h": 12.5,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 35.22,
+              "y": 42.86,
+              "w": 16.69,
+              "h": 12.5,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 68.11,
+              "y": 42.86,
+              "w": 16.69,
+              "h": 12.5,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "1. ʋ",
+              "x": 2.22,
+              "y": 6.49,
+              "w": 5,
+              "h": 2.6
+            },
+            {
+              "text": "2. ɛi̯",
+              "x": 12.78,
+              "y": 6.49,
+              "w": 5,
+              "h": 2.6
+            }
+          ],
+          "num": 8
+        },
+        {
+          "type": "drag",
+          "code": "KLH4D54V3",
+          "title": "Lettergrepen – syllabestructuur",
+          "cat": "Lettergrepen",
+          "ref": "Zie: week 4, college 7, dia 54",
+          "theory": "<p>Modelantwoord: oog = onset [–], nucleus [oː], coda [x]. In de driedelige boom hangen onset en rijm onder de syllabe (σ), en nucleus en coda onder het rijm. Alleen de nucleus is verplicht.</p>",
+          "question": "2.3 De syllabestructuur van <b>oog</b> <span class=\"ipa\">[oːx]</span>: sleep elke klank naar onset, nucleus of coda. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 385
+          },
+          "bg": "images/KLH4D54V3.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.22,
+              "y": 42.86,
+              "w": 16.69,
+              "h": 12.5,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 35.22,
+              "y": 42.86,
+              "w": 16.69,
+              "h": 12.5,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 68.11,
+              "y": 42.86,
+              "w": 16.69,
+              "h": 12.5,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "2. x",
+              "x": 2.22,
+              "y": 6.49,
+              "w": 5,
+              "h": 2.6
+            },
+            {
+              "text": "1. oː",
+              "x": 12.78,
+              "y": 6.49,
+              "w": 5,
+              "h": 2.6
+            }
+          ],
+          "num": 9
+        },
+        {
+          "type": "drag",
+          "code": "KLH4D54V4",
+          "title": "Lettergrepen – syllabestructuur",
+          "cat": "Lettergrepen",
+          "ref": "Zie: week 4, college 7, dia 54",
+          "theory": "<p>Modelantwoord: straat = onset [str], nucleus [aː], coda [t]. In de driedelige boom hangen onset en rijm onder de syllabe (σ), en nucleus en coda onder het rijm. Alleen de nucleus is verplicht. Vergelijk de dia met [st ɛ m]: een complexe onset.</p>",
+          "question": "2.4 De syllabestructuur van <b>straat</b> <span class=\"ipa\">[straːt]</span>: sleep elke klank naar onset, nucleus of coda. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 455
+          },
+          "bg": "images/KLH4D54V4.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.22,
+              "y": 36.26,
+              "w": 16.69,
+              "h": 16.88,
+              "single": false,
+              "correct": [
+                4,
+                2,
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 35.22,
+              "y": 36.26,
+              "w": 16.69,
+              "h": 16.88,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 68.11,
+              "y": 36.26,
+              "w": 16.69,
+              "h": 16.88,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "3. r",
+              "x": 2.22,
+              "y": 5.49,
+              "w": 5,
+              "h": 2.6
+            },
+            {
+              "text": "4. aː",
+              "x": 12.78,
+              "y": 5.49,
+              "w": 5,
+              "h": 2.6
+            },
+            {
+              "text": "2. t",
+              "x": 23.33,
+              "y": 5.49,
+              "w": 5,
+              "h": 2.6
+            },
+            {
+              "text": "5. t",
+              "x": 33.89,
+              "y": 5.49,
+              "w": 5,
+              "h": 2.6
+            },
+            {
+              "text": "1. s",
+              "x": 44.44,
+              "y": 5.49,
+              "w": 5,
+              "h": 2.6
+            }
+          ],
+          "num": 10
+        },
+        {
+          "type": "drag",
+          "code": "KLH4D54V5",
+          "title": "Lettergrepen – syllabestructuur",
+          "cat": "Lettergrepen",
+          "ref": "Zie: week 4, college 7, dia 54",
+          "theory": "<p>Modelantwoord: ergst = onset [–], nucleus [ɛ], coda [rxst]. In de driedelige boom hangen onset en rijm onder de syllabe (σ), en nucleus en coda onder het rijm. Alleen de nucleus is verplicht. Vier medeklinkers in de coda; in het uitgebreide model (dia 65) zou de [t] in een appendix staan.</p>",
+          "question": "2.5 De syllabestructuur van <b>ergst</b> <span class=\"ipa\">[ɛrxst]</span>: sleep elke klank naar onset, nucleus of coda. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 515
+          },
+          "bg": "images/KLH4D54V5.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.22,
+              "y": 32.04,
+              "w": 16.69,
+              "h": 20.62,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 35.22,
+              "y": 32.04,
+              "w": 16.69,
+              "h": 20.62,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 68.11,
+              "y": 32.04,
+              "w": 16.69,
+              "h": 20.62,
+              "single": false,
+              "correct": [
+                0,
+                3,
+                1,
+                2
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "2. r",
+              "x": 2.22,
+              "y": 4.85,
+              "w": 5,
+              "h": 2.6
+            },
+            {
+              "text": "4. s",
+              "x": 12.78,
+              "y": 4.85,
+              "w": 5,
+              "h": 2.6
+            },
+            {
+              "text": "5. t",
+              "x": 23.33,
+              "y": 4.85,
+              "w": 5,
+              "h": 2.6
+            },
+            {
+              "text": "3. x",
+              "x": 33.89,
+              "y": 4.85,
+              "w": 5,
+              "h": 2.6
+            },
+            {
+              "text": "1. ɛ",
+              "x": 44.44,
+              "y": 4.85,
+              "w": 5,
+              "h": 2.6
+            }
+          ],
+          "num": 11
         }
       ]
     }
