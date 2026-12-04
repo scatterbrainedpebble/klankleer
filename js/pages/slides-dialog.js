@@ -1,8 +1,8 @@
 /*
  * slides-dialog.js – de pop-up 'Dia's toevoegen' van een college.
  *
- * Op Home heeft elk college de knop 'Dia's toevoegen'. Die opent deze pop-up, waarin je
- * de PDF van de diavoorstelling kiest. Daarna opent de verwijzing bij een vraag
+ * Op Home heeft elk onderdeel de knop 'Dia's toevoegen (C1)', met erachter het college van de dia's.
+ * Die opent deze pop-up, waarin je de PDF van de diavoorstelling kiest. Daarna opent de verwijzing bij een vraag
  * ('Zie: ... dia 21') die PDF op de juiste dia.
  * Het bewaren en openen zelf staat in js/slides.js.
  *
@@ -12,17 +12,34 @@
 
 'use strict';
 
-/** De knop op de kaart van een college. Is er al een PDF toegevoegd, dan staat er een vinkje achter. */
+/**
+ * Bij welk college horen de dia's van een onderdeel? Dat is het college waar de verwijzingen
+ * ('Zie: week 2, college 3, dia 14') het vaakst naar wijzen. Bij een hoorcollege is dat het
+ * college zelf; bij huiswerk en verdieping een ander college (huiswerk opdracht 1 → college 3).
+ */
+function slidesCollege(college) {
+  const counts = {};
+  for (const item of college.items) {
+    for (const match of (item.ref || '').matchAll(/college (\d+)/g)) {
+      const id = 'c' + match[1];
+      counts[id] = (counts[id] || 0) + 1;
+    }
+  }
+  const mostUsed = Object.keys(counts).sort((a, b) => counts[b] - counts[a])[0];
+  return colById[mostUsed] || college;
+}
+
+/**
+ * De knop op de kaart van een onderdeel, met erachter welke dia's je toevoegt: 'Dia's toevoegen (C3)'.
+ * Is die PDF er al, dan staat er een vinkje achter.
+ */
 function slidesButton(college) {
-  const linked = slides[college.id];
-  return button(
-    linked ? "Dia's toevoegen ✓" : "Dia's toevoegen",
-    () => openSlidesDialog(college),
-    '',
-    {
-      title: linked ? `Toegevoegd: ${linked.name}` : 'De diavoorstelling van dit college toevoegen',
-    },
-  );
+  const target = slidesCollege(college);
+  const linked = slides[target.id];
+  const label = `Dia's toevoegen (${target.id.toUpperCase()})`;
+  return button(linked ? label + ' ✓' : label, () => openSlidesDialog(target), '', {
+    title: linked ? `Toegevoegd: ${linked.name}` : `De dia's van ${target.title} toevoegen`,
+  });
 }
 
 /** Opent de pop-up voor één college. */
@@ -102,7 +119,11 @@ function openSlidesDialog(college) {
 
   add(
     dialog,
-    h('h3', { id: 'slides-title' }, `Dia's toevoegen · ${college.title}`),
+    h(
+      'h3',
+      { id: 'slides-title' },
+      `Dia's toevoegen (${college.id.toUpperCase()}) · ${college.title}`,
+    ),
     h(
       'p',
       {},
