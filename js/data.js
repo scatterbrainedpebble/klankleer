@@ -2258,7 +2258,7 @@ const DATA = {
             }
           ],
           "ref": "Zie: week 1, college 1, dia 51",
-          "theory": "<p>De passieve articulator is de plek waar de actieve articulator naartoe beweegt (college 2, dia 3). De plaatsen lopen van de lippen (bilabiaal) tot de stembanden (glottaal).</p><p>Uvula = huig. Velum = zacht gehemelte.</p>"
+          "theory": "<p>De passieve articulator is de plek waar de actieve articulator naartoe beweegt (college 2, dia 3). De plaatsen lopen van de lippen (bilabiaal) tot de stembanden (glottaal).</p>"
         },
         {
           "code": "KLC1D45V3",
@@ -3569,7 +3569,7 @@ const DATA = {
           "cat": "Wijze",
           "type": "card",
           "front": "<p>Noem de zeven wijzen van articulatie.</p>",
-          "back": "<p>Plosieven, fricatieven, nasalen, lateralen, trilklanken (ratelaars), taps, approximanten<br>Engels (mag ook): plosive, fricative, nasal, lateral, trill, tap/flap, approximant</p>",
+          "back": "<p>Plosieven, fricatieven, nasalen, lateralen, trilklanken (ratelaars), taps, approximanten<br>Engels: plosive, fricative, nasal, lateral, trill, tap/flap, approximant</p>",
           "ref": "Zie: week 1, college 1, dia 64",
           "image": null,
           "alt": "",
@@ -3601,7 +3601,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 51",
           "image": "images/KLC1D51.webp",
           "alt": "Doorsnede van het hoofd met de passieve articulatoren, labels vervangen door letters A tot en met J",
-          "theory": "<p>Uvula = huig.</p><p>Bij de huig (uvula), het uiteinde van het zachte gehemelte.</p>"
+          "theory": "<p>Bij de huig (uvula), het uiteinde van het zachte gehemelte.</p>"
         },
         {
           "code": "KLC1D47V5",
@@ -3862,7 +3862,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 47 en 51",
           "image": null,
           "alt": "",
-          "theory": "<p>Uvula = huig.</p><p>Genoemd naar de uvula, de huig. De huig-r [ʀ] is uvulair, net als [χ] in gans.</p>"
+          "theory": "<p>Genoemd naar de uvula, de huig. De huig-r [ʀ] is uvulair, net als [χ] in gans.</p>"
         },
         {
           "code": "KLC1D47V33",
@@ -3962,7 +3962,7 @@ const DATA = {
             }
           ],
           "ref": "Zie: week 1, college 1, dia 56–62",
-          "theory": "<ul><li><b>[r]</b> trilklank: gerolde tongpunt-r, meerdere tikjes (Spaans <i>perro</i>, of een rollende r in <i>rood</i>).</li><li><b>[ɾ]</b> tap: één tikje van de tongpunt (Spaans <i>pero</i>, Amerikaans-Engels <i>better</i>).</li><li><b>[l]</b> lateraal: lucht langs de zijkanten van de tong.</li></ul>"
+          "theory": "<ul><li><b>[r]</b> trilklank: rollende tongpunt-r, zoals in <i>rood</i>.</li><li><b>[ɾ]</b> tap: één tikje van de tongpunt, zoals de r in <i>bureau</i>.</li><li><b>[l]</b> lateraal: lucht langs de zijkanten van de tong.</li></ul>"
         },
         {
           "code": "KLC1D47V16",
@@ -5082,7 +5082,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 47",
           "image": "images/KLC1D47V31.webp",
           "alt": "IPA-tabel van de pulmonische consonanten met één kop vervangen door een rood vraagteken",
-          "theory": "<p>Uvula = huig.</p><p>De huig. Hier staat de huig-r [ʀ].</p>"
+          "theory": "<p>De huig. Hier staat de huig-r [ʀ].</p>"
         },
         {
           "code": "KLC1D66V1",
@@ -5291,11 +5291,11 @@ const DATA = {
           "cat": "Wijze",
           "type": "card",
           "front": "<p>Wat is het verschil tussen een tap en een trilklank?</p>",
-          "back": "<p>Een trilklank is een serie van zeer korte afsluitingen; een tap heeft één enkele afsluiting. Bij een tap bouwt er geen spanning op en is er dus geen release burst. Voorbeeld: [ɾ] in Amerikaans-Engels <em>better</em>.</p>",
+          "back": "<p>Een trilklank is een serie van zeer korte afsluitingen; een tap heeft één enkele afsluiting. Bij een tap bouwt er geen spanning op en is er dus geen release burst.</p>",
           "ref": "Zie: week 1, college 1, dia 61",
           "image": null,
           "alt": "",
-          "theory": "<p>Bij een tap bouwt er geen spanning op, dus er is ook geen release burst. Voorbeeld: [ɾ] = één tikje van de tongpunt, zoals de tt in Amerikaans-Engels <i>be<b>tt</b>er</i> of de r in Spaans <i>pe<b>r</b>o</i>.</p>"
+          "theory": "<ul><li><b>[r]</b> trilklank: rollende tongpunt-r, zoals in <i>rood</i>.</li><li><b>[ɾ]</b> tap: één tikje van de tongpunt, zoals de r in <i>bureau</i>.</li><li>Op de dia: de tt in Amerikaans-Engels <i>better</i> is ook een [ɾ].</li></ul>"
         },
         {
           "code": "KLC1D47V36",
@@ -5541,7 +5541,7 @@ const DATA = {
             }
           ],
           "ref": "Zie: week 1, college 1, dia 47",
-          "theory": "<p>De kolommen van de IPA-tabel zijn de plaatsen van articulatie. Ze lopen van voor in de mond (de lippen) naar achter (de glottis).</p><p>Uvula = huig. Velum = zacht gehemelte.</p>"
+          "theory": "<p>De kolommen van de IPA-tabel zijn de plaatsen van articulatie. Ze lopen van voor in de mond (de lippen) naar achter (de glottis).</p>"
         },
         {
           "code": "KLC1D66V2",
