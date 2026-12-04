@@ -94,7 +94,10 @@ function render() {
     }
   } else {
     // Buiten de colleges: Home, Review en Overzicht.
-    nav.append(
+    // add() slaat de lege plek (null) over als de knop Sessie er niet is (buiten de app);
+    // nav.append() zou daar het woord 'null' neerzetten.
+    add(
+      nav,
       tab('Home', '#/', !first),
       tab('Review', '#/review', first === 'review'),
       tab('Overzicht', '#/overzicht', first === 'overzicht'),
