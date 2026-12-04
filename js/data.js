@@ -411,7 +411,7 @@ const DATA = {
           "cat": "Systemen",
           "type": "card",
           "front": "<p>Uit welke onderdelen bestaat het subglottale systeem?</p>",
-          "back": "<p>Longen (en bijbehorende spieren), trachea (luchtpijp), luchtwegen onder de larynx</p>",
+          "back": "<p>Longen (en bijbehorende spieren), trachea (luchtpijp), luchtwegen onder de larynx (strottenhoofd)</p>",
           "ref": "Zie: week 1, college 1, dia 25",
           "image": null,
           "alt": "",
