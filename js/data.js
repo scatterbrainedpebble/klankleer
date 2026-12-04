@@ -7876,6 +7876,6475 @@ const DATA = {
           "theory": "<p>Kijk of de twee klanken na de assimilatie precies gelijk zijn. In inmaken ([mm]) en opbod ([bb]) is dat zo: totaal. In inpakken ([mp]) blijven het twee verschillende klanken: partieel.</p>"
         }
       ]
+    },
+    {
+      "id": "c4",
+      "title": "College 4",
+      "week": "Week 3 · hoorcollege 3",
+      "sub": "Geluid en de akoestiek van spraak",
+      "items": [
+        {
+          "type": "mc",
+          "code": "KLC4D20V1",
+          "title": "Geluid – wat is geluid",
+          "cat": "Geluid",
+          "ref": "Zie: week 3, college 4, dia 20",
+          "theory": "<p>Geluid = trillingen die zich in een golfbeweging verplaatsen (meestal door lucht) en die het menselijk oor kan waarnemen. Trillende lucht zorgt voor variatie in luchtdruk: verhoogde en verlaagde luchtdruk wisselen elkaar af.</p>",
+          "question": "<p>Als je praat, laat je de lucht trillen. Die trillingen verplaatsen zich als een golf door de lucht naar het oor van de luisteraar. Wat verandert er in de lucht waardoor we geluid horen?</p>",
+          "answers": [
+            {
+              "text": "De luchtdruk: die wordt afwisselend hoger en lager.",
+              "correct": true
+            },
+            {
+              "text": "De temperatuur van de lucht.",
+              "correct": false
+            },
+            {
+              "text": "De kleur van de lucht.",
+              "correct": false
+            },
+            {
+              "text": "De hoeveelheid zuurstof in de lucht.",
+              "correct": false
+            }
+          ],
+          "num": 1
+        },
+        {
+          "type": "blanks",
+          "code": "KLC4D20V2",
+          "title": "Geluid – wat is geluid",
+          "cat": "Geluid",
+          "ref": "Zie: week 3, college 4, dia 20",
+          "theory": "<p>Wat we horen als geluid, is variatie in luchtdruk: de lucht wordt afwisselend samengedrukt (hogere druk) en verdund (lagere druk).</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "Geluid zijn trillingen die zich in een golfbeweging verplaatsen. Trillende lucht zorgt voor variatie in "
+            },
+            {
+              "blank": [
+                "luchtdruk",
+                "druk"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ],
+          "correct": "luchtdruk",
+          "image": null,
+          "alt": "",
+          "num": 2
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D21V1",
+          "title": "Geluid – pure toon",
+          "cat": "Geluid",
+          "ref": "Zie: week 3, college 4, dia 21",
+          "theory": "<p>Een pure toon is periodiek: na T seconde is de luchtdruk terug op het beginpunt en volgt een identieke trilling. Die tijd T heet de periode.</p>",
+          "question": "<p>De eenvoudigste soort geluid is een pure toon (sinustoon). Die is periodiek: na een vaste tijd T is de luchtdruk weer terug bij het beginpunt. Wat gebeurt er daarna?</p>",
+          "answers": [
+            {
+              "text": "Er volgt een precies dezelfde trilling.",
+              "correct": true
+            },
+            {
+              "text": "De toon stopt.",
+              "correct": false
+            },
+            {
+              "text": "Er volgt een trilling die twee keer zo snel is.",
+              "correct": false
+            },
+            {
+              "text": "De luchtdruk blijft vanaf dan gelijk.",
+              "correct": false
+            }
+          ],
+          "num": 3
+        },
+        {
+          "type": "drag",
+          "code": "KLC4D23V1",
+          "title": "Geluid – meten en horen",
+          "cat": "Geluid",
+          "ref": "Zie: week 3, college 4, dia 23",
+          "theory": "<p>Frequentie (aantal trillingen per seconde) hoor je als toonhoogte, amplitude (hoe groot de drukverschillen zijn) als luidheid, en de tijd als duur.</p>",
+          "question": "Een geluidsgolf kun je meten (fysische grootheid). Wat je meet, hoor je op een bepaalde manier (perceptie). Sleep bij elke grootheid wat je ervan hoort.",
+          "size": {
+            "width": 900,
+            "height": 333
+          },
+          "bg": "images/KLC4D23V1.webp",
+          "hint": "Sleep de woorden naar de vakjes. Op een telefoon kun je ook eerst een woord en dan een vakje aantikken. Met het toetsenbord: Tab naar een woord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 38.89,
+              "y": 37.54,
+              "w": 15.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 38.89,
+              "y": 57.36,
+              "w": 15.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 38.89,
+              "y": 77.18,
+              "w": 15.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "toonhoogte",
+              "x": 2.22,
+              "y": 7.51,
+              "w": 14,
+              "h": 2.6
+            },
+            {
+              "text": "duur",
+              "x": 28.78,
+              "y": 7.51,
+              "w": 14,
+              "h": 2.6
+            },
+            {
+              "text": "luidheid",
+              "x": 55.33,
+              "y": 7.51,
+              "w": 14,
+              "h": 2.6
+            }
+          ],
+          "num": 4
+        },
+        {
+          "type": "card",
+          "code": "KLC4D23V2",
+          "title": "Geluid – periode",
+          "cat": "Geluid",
+          "ref": "Zie: week 3, college 4, dia 23",
+          "theory": "<p>Hoe korter de periode, hoe meer trillingen er in één seconde passen, en hoe hoger dus de frequentie.</p>",
+          "front": "<p>Wat is de periode van een geluidsgolf?</p>",
+          "back": "<p>De tijd waarin één cyclus (één volledige trilling) zich afspeelt, in seconden.</p>",
+          "image": null,
+          "alt": "",
+          "num": 5
+        },
+        {
+          "type": "blanks",
+          "code": "KLC4D27V1",
+          "title": "Geluid – frequentie",
+          "cat": "Geluid",
+          "ref": "Zie: week 3, college 4, dia 27",
+          "theory": "<p>Hertz = het aantal cycli (trillingen) per seconde. Een toon van 100 Hz trilt 100 keer per seconde.</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "Frequentie meet je in hertz (Hz). 1 Hz = 1 "
+            },
+            {
+              "blank": [
+                "trilling",
+                "cyclus",
+                "trillingen"
+              ]
+            },
+            {
+              "text": " per seconde."
+            }
+          ],
+          "correct": "trilling",
+          "image": null,
+          "alt": "",
+          "num": 6
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D27V2",
+          "title": "Geluid – frequentie",
+          "cat": "Geluid",
+          "ref": "Zie: week 3, college 4, dia 27",
+          "theory": "<p>Frequentie = aantal trillingen per seconde, in Hz. 300 trillingen per seconde = 300 Hz. Hoe meer trillingen per seconde, hoe hoger de toon klinkt.</p>",
+          "question": "<p>Een pure toon trilt 300 keer per seconde. Wat is de frequentie van die toon?</p>",
+          "answers": [
+            {
+              "text": "300 Hz",
+              "correct": true
+            },
+            {
+              "text": "3 Hz",
+              "correct": false
+            },
+            {
+              "text": "300 dB",
+              "correct": false
+            },
+            {
+              "text": "30 Hz",
+              "correct": false
+            }
+          ],
+          "num": 7
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D25V1",
+          "title": "Geluid – oscillogram",
+          "cat": "Geluid",
+          "ref": "Zie: week 3, college 4, dia 25",
+          "theory": "<p>Een oscillogram registreert de trilling van de luchtdeeltjes. Je ziet de amplitude (wat we horen als luidheid), het type golfvorm en de duur van geluiden.</p>",
+          "question": "<p>Een oscillogram is een plaatje van de trilling van de luchtdeeltjes door de tijd: van links naar rechts loopt de tijd, en hoe hoger de uitslag omhoog en omlaag, hoe groter de amplitude. Wat kun je dus aflezen aan een oscillogram?</p>",
+          "answers": [
+            {
+              "text": "De amplitude (luidheid), de vorm van de golf en de duur van een geluid.",
+              "correct": true
+            },
+            {
+              "text": "Alleen de toonhoogte.",
+              "correct": false
+            },
+            {
+              "text": "Waar de tong in de mond staat.",
+              "correct": false
+            },
+            {
+              "text": "Welke taal er gesproken wordt.",
+              "correct": false
+            }
+          ],
+          "num": 8
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D28V1",
+          "title": "Geluid – gehoor",
+          "cat": "Geluid",
+          "ref": "Zie: week 3, college 4, dia 28",
+          "theory": "<p>Het menselijk gehoor neemt frequenties waar tussen 20 Hz en 20.000 Hz (= 20 kHz). Als je ouder wordt, neemt dat af, tot ongeveer 40 Hz – 15.000 Hz.</p>",
+          "question": "<p>Niet elke frequentie kunnen we horen. Een jong mens hoort van heel lage tonen tot heel hoge (fluit)tonen. Tussen welke frequenties ligt het menselijk gehoor?</p>",
+          "answers": [
+            {
+              "text": "20 Hz – 20.000 Hz",
+              "correct": true
+            },
+            {
+              "text": "1 Hz – 100 Hz",
+              "correct": false
+            },
+            {
+              "text": "100 Hz – 500 Hz",
+              "correct": false
+            },
+            {
+              "text": "20.000 Hz – 100.000 Hz",
+              "correct": false
+            }
+          ],
+          "num": 9
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D29V1",
+          "title": "Geluid – frequenties in spraak",
+          "cat": "Geluid",
+          "ref": "Zie: week 3, college 4, dia 29",
+          "theory": "<p>De belangrijkste frequenties in spraak liggen ongeveer tussen 100 en 5000 Hz. Onder 100 Hz noemen we laag, boven 5000 Hz hoog.</p>",
+          "question": "<p>We horen van 20 tot 20.000 Hz, maar spraak gebruikt maar een deel daarvan. Tussen welke frequenties liggen de belangrijkste frequenties in spraak?</p>",
+          "answers": [
+            {
+              "text": "Ongeveer 100 – 5000 Hz",
+              "correct": true
+            },
+            {
+              "text": "Ongeveer 20 – 50 Hz",
+              "correct": false
+            },
+            {
+              "text": "Ongeveer 10.000 – 20.000 Hz",
+              "correct": false
+            },
+            {
+              "text": "Ongeveer 5000 – 15.000 Hz",
+              "correct": false
+            }
+          ],
+          "num": 10
+        },
+        {
+          "type": "blanks",
+          "code": "KLC4D30V1",
+          "title": "Geluid – luidheid",
+          "cat": "Geluid",
+          "ref": "Zie: week 3, college 4, dia 30",
+          "theory": "<p>Decibel (dB) is een logaritmische eenheid voor de intensiteit van een geluid ten opzichte van een referentie. Bij dB SPL is die referentie de grens van het menselijk gehoor (20 micropascal).</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "De amplitude (wat we horen als luidheid) druk je uit in "
+            },
+            {
+              "blank": [
+                "decibel",
+                "dB"
+              ]
+            },
+            {
+              "text": " (dB)."
+            }
+          ],
+          "correct": "decibel",
+          "image": null,
+          "alt": "",
+          "num": 11
+        },
+        {
+          "type": "drag",
+          "code": "KLC4D30V2",
+          "title": "Geluid – decibelschaal",
+          "cat": "Geluid",
+          "ref": "Zie: week 3, college 4, dia 30",
+          "theory": "<p>0 dB SPL = de grens van wat we kunnen horen; de meeste spraak ligt tussen 65 en 70 dB SPL; 130 dB SPL is de pijngrens.</p>",
+          "question": "Op de decibelschaal (dB SPL) is 0 dB de zachtste toon die we nog kunnen horen. Sleep bij elk getal wat erbij hoort.",
+          "size": {
+            "width": 900,
+            "height": 333
+          },
+          "bg": "images/KLC4D30V2.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 38.89,
+              "y": 37.54,
+              "w": 17.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 38.89,
+              "y": 57.36,
+              "w": 17.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 38.89,
+              "y": 77.18,
+              "w": 17.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "pijngrens",
+              "x": 2.22,
+              "y": 7.51,
+              "w": 16,
+              "h": 2.6
+            },
+            {
+              "text": "grens van wat we horen",
+              "x": 32.33,
+              "y": 7.51,
+              "w": 16,
+              "h": 2.6
+            },
+            {
+              "text": "de meeste spraak",
+              "x": 62.44,
+              "y": 7.51,
+              "w": 16,
+              "h": 2.6
+            }
+          ],
+          "num": 12
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D31V1",
+          "title": "Geluid – decibelschaal",
+          "cat": "Geluid",
+          "ref": "Zie: week 3, college 4, dia 31",
+          "theory": "<p>Een verhoging van 10 dB komt overeen met een verdubbeling van de waargenomen luidheid.</p>",
+          "question": "<p>De decibelschaal is logaritmisch: een stapje erbij is meer dan je denkt. Hoeveel harder klinkt een geluid dat 10 dB luider is?</p>",
+          "answers": [
+            {
+              "text": "Ongeveer twee keer zo hard.",
+              "correct": true
+            },
+            {
+              "text": "Tien keer zo hard.",
+              "correct": false
+            },
+            {
+              "text": "Een klein beetje harder: 10%.",
+              "correct": false
+            },
+            {
+              "text": "Honderd keer zo hard.",
+              "correct": false
+            }
+          ],
+          "num": 13
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D20V3",
+          "title": "Geluid – wat is geluid",
+          "cat": "Geluid",
+          "ref": "Zie: week 3, college 4, dia 20",
+          "theory": "<p>Geluid = trillingen die zich in een golfbeweging verplaatsen (meestal door lucht) en die door het menselijk oor kunnen worden waargenomen.</p>",
+          "question": "<p>Wat is geluid?</p>",
+          "answers": [
+            {
+              "text": "Trillingen die zich in een golfbeweging verplaatsen en die het oor kan waarnemen.",
+              "correct": true
+            },
+            {
+              "text": "Lucht die van de longen naar buiten stroomt.",
+              "correct": false
+            },
+            {
+              "text": "De beweging van de tong in de mond.",
+              "correct": false
+            },
+            {
+              "text": "Een verandering in de temperatuur van de lucht.",
+              "correct": false
+            }
+          ],
+          "num": 14
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D36V1",
+          "title": "Toonhoogte – geluid in spraak",
+          "cat": "Toonhoogte",
+          "ref": "Zie: week 3, college 4, dia 36",
+          "theory": "<p>In spraak trilt de lucht door periodieke variatie van de luchtdruk in het spraakkanaal. Dat komt door het periodiek open en dicht gaan van de glottis.</p>",
+          "question": "<p>In spraak trilt de lucht door het periodiek open en dicht gaan van een opening in het strottenhoofd. Welke opening is dat?</p>",
+          "answers": [
+            {
+              "text": "De glottis (de ruimte tussen de stembanden).",
+              "correct": true
+            },
+            {
+              "text": "De neusholte.",
+              "correct": false
+            },
+            {
+              "text": "De opening tussen de lippen.",
+              "correct": false
+            },
+            {
+              "text": "De luchtpijp.",
+              "correct": false
+            }
+          ],
+          "num": 15
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D37V1",
+          "title": "Toonhoogte – complexe toon",
+          "cat": "Toonhoogte",
+          "ref": "Zie: week 3, college 4, dia 37",
+          "theory": "<p>Spraak bestaat uit complexe tonen. Een complexe toon is een combinatie van pure tonen, bijvoorbeeld 100, 200, 300 en 400 Hz tegelijk.</p>",
+          "question": "<p>Een pure toon heeft één frequentie. Spraak bestaat niet uit pure tonen. Uit wat voor tonen bestaat spraak dan?</p>",
+          "answers": [
+            {
+              "text": "Uit complexe tonen: een combinatie van meerdere frequenties tegelijk.",
+              "correct": true
+            },
+            {
+              "text": "Ook uit pure tonen, maar dan hardere.",
+              "correct": false
+            },
+            {
+              "text": "Uit tonen zonder frequentie.",
+              "correct": false
+            },
+            {
+              "text": "Uit één toon die steeds van frequentie wisselt.",
+              "correct": false
+            }
+          ],
+          "num": 16
+        },
+        {
+          "type": "blanks",
+          "code": "KLC4D37V2",
+          "title": "Toonhoogte – grondtoon",
+          "cat": "Toonhoogte",
+          "ref": "Zie: week 3, college 4, dia 37",
+          "theory": "<p>De grondtoon (f0, fundamental frequency) is de laagste frequentie in een complexe geluidsgolf: de frequentie waarmee de stembanden trillen. We horen hem als de toonhoogte van de stem.</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "De laagste frequentie in een complexe toon heet de "
+            },
+            {
+              "blank": [
+                "grondtoon",
+                "fundamental frequency",
+                "f0"
+              ]
+            },
+            {
+              "text": " (f0). Dat is de frequentie waarmee de stembanden trillen."
+            }
+          ],
+          "correct": "grondtoon",
+          "image": null,
+          "alt": "",
+          "num": 17
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D37V3",
+          "title": "Toonhoogte – grondtoon",
+          "cat": "Toonhoogte",
+          "ref": "Zie: week 3, college 4, dia 37",
+          "theory": "<p>De f0 is de frequentie waarmee de stembanden trillen en wordt waargenomen als de toonhoogte van de stem.</p>",
+          "question": "<p>Hoe snel je stembanden trillen, bepaalt de grondtoon (f0). Hoe nemen we de f0 waar?</p>",
+          "answers": [
+            {
+              "text": "Als de toonhoogte van de stem.",
+              "correct": true
+            },
+            {
+              "text": "Als de luidheid van de stem.",
+              "correct": false
+            },
+            {
+              "text": "Als de duur van een klank.",
+              "correct": false
+            },
+            {
+              "text": "Als de klankkleur van een klinker.",
+              "correct": false
+            }
+          ],
+          "num": 18
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D40V1",
+          "title": "Toonhoogte – boventonen",
+          "cat": "Toonhoogte",
+          "ref": "Zie: week 3, college 4, dia 40",
+          "theory": "<p>Boventonen zijn veelvouden van de f0: f0 × 2, f0 × 3, enzovoort. Bij f0 = 120 Hz: 240, 360, 480 Hz … De amplitude van de boventonen neemt af: de f0 is het luidst.</p>",
+          "question": "<p>Boven de grondtoon klinken boventonen (harmonics). Dat zijn veelvouden van de f0: bij een f0 van 100 Hz is de 2e boventoon 200 Hz en de 3e 300 Hz. Wat is de 3e boventoon bij een f0 van 120 Hz?</p>",
+          "answers": [
+            {
+              "text": "360 Hz",
+              "correct": true
+            },
+            {
+              "text": "240 Hz",
+              "correct": false
+            },
+            {
+              "text": "123 Hz",
+              "correct": false
+            },
+            {
+              "text": "480 Hz",
+              "correct": false
+            }
+          ],
+          "num": 19
+        },
+        {
+          "type": "blanks",
+          "code": "KLC4D37V4",
+          "title": "Toonhoogte – boventonen",
+          "cat": "Toonhoogte",
+          "ref": "Zie: week 3, college 4, dia 37",
+          "theory": "<p>Een complexe toon = grondtoon (f0) + boventonen. De boventonen liggen op 2 × f0, 3 × f0, enzovoort.</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "De "
+            },
+            {
+              "blank": [
+                "boventonen",
+                "harmonics",
+                "boventoon"
+              ]
+            },
+            {
+              "text": " (harmonics) zijn veelvouden van de f0."
+            }
+          ],
+          "correct": "boventonen",
+          "image": null,
+          "alt": "",
+          "num": 20
+        },
+        {
+          "type": "drag",
+          "code": "KLC4D40V2",
+          "title": "Toonhoogte – gemiddelde f0",
+          "cat": "Toonhoogte",
+          "ref": "Zie: week 3, college 4, dia 40",
+          "theory": "<p>Gemiddelde f0: mannen 100–150 Hz, vrouwen 190–220 Hz.</p>",
+          "question": "Mannen hebben gemiddeld langere stembanden dan vrouwen, en langere stembanden trillen langzamer. Sleep bij elke groep de gemiddelde f0.",
+          "size": {
+            "width": 900,
+            "height": 267
+          },
+          "bg": "images/KLC4D40V2.webp",
+          "hint": "Sleep de getallen naar de vakjes. Op een telefoon kun je ook eerst een getal en dan een vakje aantikken. Met het toetsenbord: Tab naar een getal en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 38.89,
+              "y": 46.82,
+              "w": 11.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 38.89,
+              "y": 71.54,
+              "w": 11.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "190 – 220 Hz",
+              "x": 2.22,
+              "y": 9.36,
+              "w": 10,
+              "h": 2.6
+            },
+            {
+              "text": "100 – 150 Hz",
+              "x": 21.67,
+              "y": 9.36,
+              "w": 10,
+              "h": 2.6
+            }
+          ],
+          "num": 21
+        },
+        {
+          "type": "drag",
+          "code": "KLC4D43V1",
+          "title": "Bron en filter – power-source-filter",
+          "cat": "Bron en filter",
+          "ref": "Zie: week 3, college 4, dia 43",
+          "theory": "<p>Power-source-filter-theorie: de longen leveren de luchtstroom (power), de trillende stembanden maken het geluid (source), en het spraakkanaal vormt dat geluid (filter) tot spraak.</p>",
+          "question": "Spraak maken gaat in drie stappen: energie, dan een geluidsbron, dan een filter dat het geluid vormt. Sleep bij elk lichaamsdeel zijn rol.",
+          "size": {
+            "width": 900,
+            "height": 333
+          },
+          "bg": "images/KLC4D43V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 44.44,
+              "y": 37.54,
+              "w": 16.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 44.44,
+              "y": 57.36,
+              "w": 16.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 44.44,
+              "y": 77.18,
+              "w": 16.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "filter",
+              "x": 2.22,
+              "y": 7.51,
+              "w": 15,
+              "h": 2.6
+            },
+            {
+              "text": "source (geluidsbron)",
+              "x": 30.56,
+              "y": 7.51,
+              "w": 15,
+              "h": 2.6
+            },
+            {
+              "text": "power (energiebron)",
+              "x": 58.89,
+              "y": 7.51,
+              "w": 15,
+              "h": 2.6
+            }
+          ],
+          "num": 22
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D42V1",
+          "title": "Bron en filter – subsystemen",
+          "cat": "Bron en filter",
+          "ref": "Zie: week 3, college 4, dia 42",
+          "theory": "<p>Subglottaal = energiebron (spierspanning, luchtaanvoer van de longen); glottaal = geluidsbron (trillende stembanden); supraglottaal = filter (resonantie in de vocal tract).</p>",
+          "question": "<p>Je kent de drie subsystemen van spraak: subglottaal, glottaal en supraglottaal. In welk subsysteem zit het filter: de resonantie in de keel-, mond- en neusholte?</p>",
+          "answers": [
+            {
+              "text": "Supraglottaal",
+              "correct": true
+            },
+            {
+              "text": "Subglottaal",
+              "correct": false
+            },
+            {
+              "text": "Glottaal",
+              "correct": false
+            },
+            {
+              "text": "In geen van de drie",
+              "correct": false
+            }
+          ],
+          "num": 23
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D44V1",
+          "title": "Bron en filter – het filter",
+          "cat": "Bron en filter",
+          "ref": "Zie: week 3, college 4, dia 44",
+          "theory": "<p>Het filter versterkt of dempt specifieke frequenties. Zo ontstaan de klanken die wij herkennen als spraak.</p>",
+          "question": "<p>Het supraglottale (articulatorische) systeem vormt het brongeluid. De stand van tong, kaak en lippen verschilt per klank. Wat doet die stand met het brongeluid?</p>",
+          "answers": [
+            {
+              "text": "Hij versterkt of dempt bepaalde frequenties.",
+              "correct": true
+            },
+            {
+              "text": "Hij maakt het brongeluid alleen harder.",
+              "correct": false
+            },
+            {
+              "text": "Hij laat de stembanden sneller trillen.",
+              "correct": false
+            },
+            {
+              "text": "Niets: het geluid komt ongewijzigd naar buiten.",
+              "correct": false
+            }
+          ],
+          "num": 24
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D45V1",
+          "title": "Bron en filter – het filter",
+          "cat": "Bron en filter",
+          "ref": "Zie: week 3, college 4, dia 45",
+          "theory": "<p>Hetzelfde brongeluid + verschillende filters = verschillende klanken.</p>",
+          "question": "<p>Je zegt [i], [a] en [u] op dezelfde toonhoogte. Het brongeluid uit je stembanden is dan steeds hetzelfde. Waardoor klinken de drie klinkers toch verschillend?</p>",
+          "answers": [
+            {
+              "text": "Door een ander filter: tong, kaak en lippen staan steeds anders.",
+              "correct": true
+            },
+            {
+              "text": "Door een andere grondtoon (f0).",
+              "correct": false
+            },
+            {
+              "text": "Doordat de longen steeds anders blazen.",
+              "correct": false
+            },
+            {
+              "text": "Doordat de stembanden steeds anders trillen.",
+              "correct": false
+            }
+          ],
+          "num": 25
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D46V1",
+          "title": "Formanten – formanten",
+          "cat": "Formanten",
+          "ref": "Zie: week 3, college 4, dia 46",
+          "theory": "<p>Formanten zijn concentraties (pieken) van energie op het spectrum. Ze weerspiegelen de resonantiefrequenties van het spraakkanaal die door het filter worden gemaakt. We nummeren ze van laag naar hoog: F1, F2, F3.</p>",
+          "question": "<p>Het filter versterkt sommige frequenties. Daardoor ontstaan op het spectrum pieken: concentraties van energie. Hoe heten die pieken?</p>",
+          "answers": [
+            {
+              "text": "Formanten",
+              "correct": true
+            },
+            {
+              "text": "Boventonen",
+              "correct": false
+            },
+            {
+              "text": "Grondtonen",
+              "correct": false
+            },
+            {
+              "text": "Decibellen",
+              "correct": false
+            }
+          ],
+          "num": 26
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D47V1",
+          "title": "Formanten – formanten",
+          "cat": "Formanten",
+          "ref": "Zie: week 3, college 4, dia 47",
+          "theory": "<p>Formanten gebruiken we bij het waarnemen van klinkers: ze zijn verantwoordelijk voor de waargenomen klankkleur (vowel quality).</p>",
+          "question": "<p>Formanten zijn de pieken die het filter maakt. Omdat elke stand van tong, kaak en lippen andere formanten geeft, gebruiken we ze bij het waarnemen van een bepaald soort klanken. Welke?</p>",
+          "answers": [
+            {
+              "text": "Klinkers: formanten bepalen de klankkleur van een klinker.",
+              "correct": true
+            },
+            {
+              "text": "Alleen plofklanken.",
+              "correct": false
+            },
+            {
+              "text": "De toonhoogte van een zin.",
+              "correct": false
+            },
+            {
+              "text": "De luidheid van een woord.",
+              "correct": false
+            }
+          ],
+          "num": 27
+        },
+        {
+          "type": "card",
+          "code": "KLC4D46V2",
+          "title": "Formanten – formanten",
+          "cat": "Formanten",
+          "ref": "Zie: week 3, college 4, dia 46",
+          "theory": "<p>Let op het verschil: boventonen komen uit de bron (veelvouden van de f0), formanten komen van het filter.</p>",
+          "front": "<p>Wat zijn formanten?</p>",
+          "back": "<p>Concentraties (pieken) van energie op het spectrum: de resonantiefrequenties van het spraakkanaal, gemaakt door het filter.</p>",
+          "image": null,
+          "alt": "",
+          "num": 28
+        },
+        {
+          "type": "drag",
+          "code": "KLC4D57V1",
+          "title": "Formanten – formanten en articulatie",
+          "cat": "Formanten",
+          "ref": "Zie: week 3, college 4, dia 57",
+          "theory": "<p>F1 = hoogte van tong en kaak (openheid); F2 = hoe ver naar voren de tong staat (voor – midden – achter); F3 = lipronding.</p>",
+          "question": "Elke formant hangt samen met één onderdeel van de articulatie van een klinker. Sleep bij elke formant waarmee hij samenhangt.",
+          "size": {
+            "width": 900,
+            "height": 393
+          },
+          "bg": "images/KLC4D57V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 15.56,
+              "y": 47.07,
+              "w": 23.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 15.56,
+              "y": 63.87,
+              "w": 23.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 15.56,
+              "y": 80.66,
+              "w": 23.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "hoogte van tong en kaak",
+              "x": 2.22,
+              "y": 6.36,
+              "w": 22,
+              "h": 2.6
+            },
+            {
+              "text": "lipronding",
+              "x": 43.0,
+              "y": 6.36,
+              "w": 22,
+              "h": 2.6
+            },
+            {
+              "text": "hoe ver naar voren de tong staat",
+              "x": 2.22,
+              "y": 21.63,
+              "w": 22,
+              "h": 2.6
+            }
+          ],
+          "num": 29
+        },
+        {
+          "type": "blanks",
+          "code": "KLC4D57V2",
+          "title": "Formanten – F1",
+          "cat": "Formanten",
+          "ref": "Zie: week 3, college 4, dia 57",
+          "theory": "<p>F1 hangt omgekeerd samen met de hoogte van tong en kaak: hoe hoger de tong en kaak (hoe geslotener de klinker), hoe lager de F1.</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "Bij [i] staat de tong hoog, bij [a] laag. [i] heeft een F1 van ongeveer 300 Hz, [a] van ongeveer 800 Hz. Dus: hoe hoger de tong, hoe "
+            },
+            {
+              "blank": [
+                "lager",
+                "lage"
+              ]
+            },
+            {
+              "text": " de F1."
+            }
+          ],
+          "correct": "lager",
+          "image": null,
+          "alt": "",
+          "num": 30
+        },
+        {
+          "type": "blanks",
+          "code": "KLC4D57V3",
+          "title": "Formanten – F2",
+          "cat": "Formanten",
+          "ref": "Zie: week 3, college 4, dia 57",
+          "theory": "<p>Hoe verder de tong naar voren staat, hoe hoger de F2. Voorklinkers ([i], [e]) hebben een hoge F2, achterklinkers ([u], [o]) een lage.</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "Bij [i] staat de tong voorin, bij [u] achterin. [i] heeft een F2 van ongeveer 2500 Hz, [u] van ongeveer 900 Hz. Dus: hoe verder naar voren de tong, hoe "
+            },
+            {
+              "blank": [
+                "hoger",
+                "hoge"
+              ]
+            },
+            {
+              "text": " de F2."
+            }
+          ],
+          "correct": "hoger",
+          "image": null,
+          "alt": "",
+          "num": 31
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D57V4",
+          "title": "Formanten – F3",
+          "cat": "Formanten",
+          "ref": "Zie: week 3, college 4, dia 57",
+          "theory": "<p>F3 hangt samen met lipronding: hoe meer lipronding, hoe lager de F3. [i] en [y] verschillen alleen in ronding.</p>",
+          "question": "<p>Hoe meer je je lippen rondt, hoe lager de F3. Welke klinker heeft daarom een lagere F3: [i] (ongerond) of [y] (gerond)?</p>",
+          "answers": [
+            {
+              "text": "<span class=\"ipa\">[y]</span>",
+              "correct": true
+            },
+            {
+              "text": "<span class=\"ipa\">[i]</span>",
+              "correct": false
+            },
+            {
+              "text": "Ze hebben precies dezelfde F3.",
+              "correct": false
+            }
+          ],
+          "num": 32
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D68V1",
+          "title": "Formanten – formantwaarden",
+          "cat": "Formanten",
+          "ref": "Zie: week 3, college 4, dia 68",
+          "theory": "<p>Een hoge F1 betekent een lage tong en kaak: een open klinker zoals [a] (F1 ≈ 800 Hz). Gesloten klinkers zoals [i] en [u] hebben een lage F1 (≈ 300 Hz).</p>",
+          "question": "<p>Een klinker heeft een hoge F1 (ongeveer 800 Hz). Je weet: hoe hoger de tong, hoe lager de F1. Welke klinker is het waarschijnlijk?</p>",
+          "answers": [
+            {
+              "text": "<span class=\"ipa\">[a]</span>",
+              "correct": true
+            },
+            {
+              "text": "<span class=\"ipa\">[i]</span>",
+              "correct": false
+            },
+            {
+              "text": "<span class=\"ipa\">[u]</span>",
+              "correct": false
+            },
+            {
+              "text": "<span class=\"ipa\">[y]</span>",
+              "correct": false
+            }
+          ],
+          "num": 33
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D68V2",
+          "title": "Formanten – formantwaarden",
+          "cat": "Formanten",
+          "ref": "Zie: week 3, college 4, dia 68",
+          "theory": "<p>Lage F1 = hoge tong (gesloten); hoge F2 = tong voorin. Gesloten voorklinker: [i] (F1 ≈ 300, F2 ≈ 2500). [u] heeft ook een lage F1, maar een lage F2 (≈ 900).</p>",
+          "question": "<p>Een klinker heeft een lage F1 (ongeveer 300 Hz) en een hoge F2 (ongeveer 2500 Hz). Welke klinker is het?</p>",
+          "answers": [
+            {
+              "text": "<span class=\"ipa\">[i]</span>",
+              "correct": true
+            },
+            {
+              "text": "<span class=\"ipa\">[u]</span>",
+              "correct": false
+            },
+            {
+              "text": "<span class=\"ipa\">[a]</span>",
+              "correct": false
+            },
+            {
+              "text": "<span class=\"ipa\">[ə]</span>",
+              "correct": false
+            }
+          ],
+          "num": 34
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D58V1",
+          "title": "Formanten – waarom meten",
+          "cat": "Formanten",
+          "ref": "Zie: week 3, college 4, dia 58",
+          "theory": "<p>Ons gehoor is niet objectief (McGurk-effect). Oscillogrammen en spectrogrammen geven een visuele weergave van spraak; je kunt ze aflezen in plaats van keer op keer te luisteren.</p>",
+          "question": "<p>Bij het McGurk-effect hoor je een andere klank als je naar de mond van de spreker kijkt dan als je je ogen dichtdoet, terwijl het geluid precies hetzelfde is. Wat laat dit zien?</p>",
+          "answers": [
+            {
+              "text": "Ons gehoor is niet objectief; daarom zijn metingen zoals oscillogrammen en spectrogrammen nuttig.",
+              "correct": true
+            },
+            {
+              "text": "Dat oscillogrammen onbetrouwbaar zijn.",
+              "correct": false
+            },
+            {
+              "text": "Dat we beter kunnen kijken dan luisteren.",
+              "correct": false
+            },
+            {
+              "text": "Dat formanten niet bestaan.",
+              "correct": false
+            }
+          ],
+          "num": 35
+        },
+        {
+          "type": "drag",
+          "code": "KLC4D51V1",
+          "title": "Spectrogram – spectrogram",
+          "cat": "Spectrogram",
+          "ref": "Zie: week 3, college 4, dia 51",
+          "theory": "<p>Spectrogram: tijd op de x-as, frequentie op de y-as, en de intensiteit (z-as) als donkerheid: hoe donkerder, hoe meer energie in die frequentieband.</p>",
+          "question": "Een spectrogram laat drie dingen tegelijk zien. Sleep bij elk onderdeel wat het weergeeft.",
+          "size": {
+            "width": 900,
+            "height": 333
+          },
+          "bg": "images/KLC4D51V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 38.89,
+              "y": 37.54,
+              "w": 13.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 38.89,
+              "y": 57.36,
+              "w": 13.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 38.89,
+              "y": 77.18,
+              "w": 13.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "frequentie (Hz)",
+              "x": 2.22,
+              "y": 7.51,
+              "w": 12,
+              "h": 2.6
+            },
+            {
+              "text": "intensiteit (dB)",
+              "x": 25.22,
+              "y": 7.51,
+              "w": 12,
+              "h": 2.6
+            },
+            {
+              "text": "tijd (s)",
+              "x": 48.22,
+              "y": 7.51,
+              "w": 12,
+              "h": 2.6
+            }
+          ],
+          "num": 36
+        },
+        {
+          "type": "drag",
+          "code": "KLC4D52V1",
+          "title": "Spectrogram – golfvormen",
+          "cat": "Spectrogram",
+          "ref": "Zie: week 3, college 4, dia 52",
+          "theory": "<p>Periodieke golfvormen herhalen zichzelf over een periode T: stemhebbende klanken (klinkers, glijklanken, nazalen, lateralen). Niet-periodieke golfvormen zijn onregelmatig: fricatieven, ruis.</p>",
+          "question": "Stemhebbende klanken maken een regelmatige (periodieke) golf, omdat de stembanden regelmatig trillen. Ruis is onregelmatig. Sleep elke soort klank naar de juiste golfvorm.",
+          "size": {
+            "width": 900,
+            "height": 385
+          },
+          "bg": "images/KLC4D52V1.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.22,
+              "y": 42.86,
+              "w": 25.94,
+              "h": 12.5,
+              "single": false,
+              "correct": [
+                5,
+                3,
+                1,
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 51.67,
+              "y": 42.86,
+              "w": 25.94,
+              "h": 12.5,
+              "single": false,
+              "correct": [
+                2,
+                4
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "glijklanken",
+              "x": 2.22,
+              "y": 6.49,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "lateralen",
+              "x": 18.11,
+              "y": 6.49,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "fricatieven",
+              "x": 34.0,
+              "y": 6.49,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "nazalen",
+              "x": 49.89,
+              "y": 6.49,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "ruis",
+              "x": 65.78,
+              "y": 6.49,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "klinkers",
+              "x": 81.67,
+              "y": 6.49,
+              "w": 8,
+              "h": 2.6
+            }
+          ],
+          "num": 37
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D53V1",
+          "title": "Spectrogram – klinkers",
+          "cat": "Spectrogram",
+          "ref": "Zie: week 3, college 4, dia 53",
+          "theory": "<p>Klinkers: periodiek (complex) signaal. De duur varieert (onder andere met spreeksnelheid): sjwa ≈ 50 ms, korte klinkers ≈ 100 ms, lange klinkers ≈ 300 ms.</p>",
+          "question": "<p>Een klinker herken je in een oscillogram aan een periodieke golf. De duur verschilt per soort klinker. Welke rij is goed (van kort naar lang)?</p>",
+          "answers": [
+            {
+              "text": "sjwa ≈ 50 ms – korte klinker ≈ 100 ms – lange klinker ≈ 300 ms",
+              "correct": true
+            },
+            {
+              "text": "korte klinker ≈ 50 ms – sjwa ≈ 100 ms – lange klinker ≈ 300 ms",
+              "correct": false
+            },
+            {
+              "text": "sjwa ≈ 5 ms – korte klinker ≈ 10 ms – lange klinker ≈ 30 ms",
+              "correct": false
+            },
+            {
+              "text": "alle klinkers duren even lang: ≈ 100 ms",
+              "correct": false
+            }
+          ],
+          "num": 38
+        },
+        {
+          "type": "card",
+          "code": "KLC4D61V1",
+          "title": "Spectrogram – klinkers",
+          "cat": "Spectrogram",
+          "ref": "Zie: week 3, college 4, dia 61",
+          "theory": "<p>Zo vind je in [sɑkduk] de klinkers: de grote regelmatige golven met duidelijke formanten. De [s] is ruis (niet-periodiek), de [d] een kleine regelmatige golf (stemhebbend).</p>",
+          "front": "<p>Hoe herken je een klinker in een oscillogram, en hoe in een spectrogram?</p>",
+          "back": "<p>Oscillogram: een periodieke geluidsgolf, meestal groter (luider) dan de medeklinkers.</p><p>Spectrogram: aan de formanten (donkere horizontale banden).</p>",
+          "image": null,
+          "alt": "",
+          "num": 39
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D65V1",
+          "title": "Spectrogram – plofklanken",
+          "cat": "Spectrogram",
+          "ref": "Zie: week 3, college 4, dia 65",
+          "theory": "<p>Stemloze plofklank: een periode zonder spectrale energie (de complete luchtafsluiting), gevolgd door het loslaten van de constrictie (de plof).</p>",
+          "question": "<p>Bij een stemloze plofklank, zoals [p] in [apa], is de mond even helemaal dicht en trillen de stembanden niet. Hoe ziet dat eruit in een spectrogram?</p>",
+          "answers": [
+            {
+              "text": "Een stukje zonder energie (wit), gevolgd door de plof als de mond opengaat.",
+              "correct": true
+            },
+            {
+              "text": "Een stuk met heel veel ruis in de hoge frequenties.",
+              "correct": false
+            },
+            {
+              "text": "Duidelijke formanten, net als bij een klinker.",
+              "correct": false
+            },
+            {
+              "text": "Een continue donkere balk onderin.",
+              "correct": false
+            }
+          ],
+          "num": 40
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D65V2",
+          "title": "Spectrogram – plofklanken",
+          "cat": "Spectrogram",
+          "ref": "Zie: week 3, college 4, dia 65",
+          "theory": "<p>Stemhebbende plofklank: tijdens de hele afsluiting is er een continue periodieke component in de lage frequenties (de stembanden trillen).</p>",
+          "question": "<p>Bij [b] in [aba] is de mond ook even dicht, maar de stembanden trillen door. Wat zie je dan tijdens de afsluiting in het spectrogram?</p>",
+          "answers": [
+            {
+              "text": "Een continue periodieke component in de lage frequenties.",
+              "correct": true
+            },
+            {
+              "text": "Helemaal niets: een wit stuk.",
+              "correct": false
+            },
+            {
+              "text": "Ruis in de hoge frequenties rond 5000 Hz.",
+              "correct": false
+            },
+            {
+              "text": "Drie duidelijke formanten.",
+              "correct": false
+            }
+          ],
+          "num": 41
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D66V1",
+          "title": "Spectrogram – fricatieven",
+          "cat": "Spectrogram",
+          "ref": "Zie: week 3, college 4, dia 66",
+          "theory": "<p>[s]: energie rond 5500 Hz. [x]: energie rond 1500 Hz. [f]: ruis redelijk evenredig verdeeld over het hele spectrum.</p>",
+          "question": "<p>Fricatieven zijn ruis. Waar die ruis zit, hangt af van de plaats: hoe verder vooraan de vernauwing (en hoe kleiner de ruimte ervoor), hoe hoger de ruis. Bij welke fricatief zit de energie rond 5500 Hz?</p>",
+          "answers": [
+            {
+              "text": "<span class=\"ipa\">[s]</span>",
+              "correct": true
+            },
+            {
+              "text": "<span class=\"ipa\">[x]</span>",
+              "correct": false
+            },
+            {
+              "text": "<span class=\"ipa\">[f]</span>",
+              "correct": false
+            },
+            {
+              "text": "<span class=\"ipa\">[h]</span>",
+              "correct": false
+            }
+          ],
+          "num": 42
+        },
+        {
+          "type": "drag",
+          "code": "KLC4D66V2",
+          "title": "Spectrogram – fricatieven",
+          "cat": "Spectrogram",
+          "ref": "Zie: week 3, college 4, dia 66",
+          "theory": "<p>[s] ≈ 5500 Hz, [x] ≈ 1500 Hz, [f] redelijk evenredig verdeeld.</p>",
+          "question": "Sleep bij elke stemloze fricatief hoe zijn ruis eruitziet in een spectrogram.",
+          "size": {
+            "width": 900,
+            "height": 393
+          },
+          "bg": "images/KLC4D66V2.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 11.11,
+              "y": 47.07,
+              "w": 18.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 11.11,
+              "y": 63.87,
+              "w": 18.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 11.11,
+              "y": 80.66,
+              "w": 18.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "energie rond 5500 Hz",
+              "x": 2.22,
+              "y": 6.36,
+              "w": 17,
+              "h": 2.6
+            },
+            {
+              "text": "ruis over het hele spectrum",
+              "x": 34.11,
+              "y": 6.36,
+              "w": 17,
+              "h": 2.6
+            },
+            {
+              "text": "energie rond 1500 Hz",
+              "x": 2.22,
+              "y": 21.63,
+              "w": 17,
+              "h": 2.6
+            }
+          ],
+          "num": 43
+        },
+        {
+          "type": "blanks",
+          "code": "KLC4D66V3",
+          "title": "Spectrogram – fricatieven",
+          "cat": "Spectrogram",
+          "ref": "Zie: week 3, college 4, dia 66",
+          "theory": "<p>Stemhebbende fricatieven: in de lage frequenties zie je de voice bar. Bij stemloze fricatieven ontbreekt die.</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "Bij een stemhebbende fricatief zoals [z] trillen de stembanden mee. In het spectrogram zie je dan onderin, in de lage frequenties, een donkere balk: de "
+            },
+            {
+              "blank": [
+                "voice bar",
+                "voicebar",
+                "stembalk"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ],
+          "correct": "voice bar",
+          "image": null,
+          "alt": "",
+          "num": 44
+        },
+        {
+          "type": "mc",
+          "code": "KLC4D64V1",
+          "title": "Spectrogram – klinkerovergangen",
+          "cat": "Spectrogram",
+          "ref": "Zie: week 3, college 4, dia 64",
+          "theory": "<p>De formantovergangen tussen medeklinker en klinker verschillen per plaats van articulatie (bilabiaal /ba/, alveolair /da/, velair /ga/).</p>",
+          "question": "<p>Als een medeklinker overgaat in een klinker, buigen de formanten even af: een klinkerovergang. Die buiging is anders bij een bilabiale, alveolaire en velaire medeklinker. Wat kun je dus uit een klinkerovergang afleiden?</p>",
+          "answers": [
+            {
+              "text": "De plaats van articulatie van de medeklinker ervoor.",
+              "correct": true
+            },
+            {
+              "text": "Of de spreker een man of een vrouw is.",
+              "correct": false
+            },
+            {
+              "text": "Hoe luid de klinker is.",
+              "correct": false
+            },
+            {
+              "text": "Of de klinker lang of kort is.",
+              "correct": false
+            }
+          ],
+          "num": 45
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "College 5",
+      "week": "Week 3 · hoorcollege 4",
+      "sub": "Stemvorming en prosodie",
+      "items": [
+        {
+          "type": "blanks",
+          "code": "KLC5D7V1",
+          "title": "Larynx – namen",
+          "cat": "Larynx",
+          "ref": "Zie: week 3, college 5, dia 7",
+          "theory": "<p>Larynx = strottenhoofd. Daaronder zit de trachea (luchtpijp). De larynx hoort bij het glottale systeem.</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "De stembanden zitten in het strottenhoofd. Het Latijnse woord voor strottenhoofd is "
+            },
+            {
+              "blank": [
+                "larynx"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ],
+          "correct": "larynx",
+          "image": null,
+          "alt": "",
+          "num": 1
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D7V2",
+          "title": "Larynx – namen",
+          "cat": "Larynx",
+          "ref": "Zie: week 3, college 5, dia 7",
+          "theory": "<p>Trachea = luchtpijp. Via de trachea komt de lucht uit de longen bij de larynx.</p>",
+          "question": "<p>De larynx (het strottenhoofd) zit boven op de buis die naar de longen loopt. Hoe heet die buis?</p>",
+          "answers": [
+            {
+              "text": "De trachea (luchtpijp)",
+              "correct": true
+            },
+            {
+              "text": "De farynx (keelholte)",
+              "correct": false
+            },
+            {
+              "text": "De slokdarm",
+              "correct": false
+            },
+            {
+              "text": "De epiglottis",
+              "correct": false
+            }
+          ],
+          "num": 2
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D7V3",
+          "title": "Larynx – subsysteem",
+          "cat": "Larynx",
+          "ref": "Zie: week 3, college 5, dia 7",
+          "theory": "<p>De larynx, met de stembanden en de glottis, hoort bij het glottale systeem.</p>",
+          "question": "<p>Spraak heeft drie subsystemen: subglottaal (onder de stembanden), glottaal (de stembanden) en supraglottaal (erboven). Bij welk subsysteem hoort de larynx?</p>",
+          "answers": [
+            {
+              "text": "Het glottale systeem",
+              "correct": true
+            },
+            {
+              "text": "Het subglottale systeem",
+              "correct": false
+            },
+            {
+              "text": "Het supraglottale systeem",
+              "correct": false
+            },
+            {
+              "text": "Bij geen van de drie",
+              "correct": false
+            }
+          ],
+          "num": 3
+        },
+        {
+          "type": "drag",
+          "code": "KLC5D8V1",
+          "title": "Larynx – functies",
+          "cat": "Larynx",
+          "ref": "Zie: week 3, college 5, dia 8",
+          "theory": "<p>De larynx helpt bij: het reguleren van de ademhaling (de stembanden verwijden), voorkomen dat we ons verslikken (de epiglottis, het strottenklepje, gaat omlaag) en stemvorming.</p>",
+          "question": "De larynx doet meer dan alleen geluid maken. Sleep bij elke functie hoe de larynx dat doet.",
+          "size": {
+            "width": 900,
+            "height": 393
+          },
+          "bg": "images/KLC5D8V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 32.22,
+              "y": 47.07,
+              "w": 18.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 32.22,
+              "y": 63.87,
+              "w": 18.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 32.22,
+              "y": 80.66,
+              "w": 18.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "de epiglottis gaat omlaag",
+              "x": 2.22,
+              "y": 6.36,
+              "w": 17,
+              "h": 2.6
+            },
+            {
+              "text": "de stembanden trillen",
+              "x": 34.11,
+              "y": 6.36,
+              "w": 17,
+              "h": 2.6
+            },
+            {
+              "text": "de stembanden verwijden",
+              "x": 2.22,
+              "y": 21.63,
+              "w": 17,
+              "h": 2.6
+            }
+          ],
+          "num": 4
+        },
+        {
+          "type": "drag",
+          "code": "KLC5D9V1",
+          "title": "Larynx – kraakbeen",
+          "cat": "Larynx",
+          "ref": "Zie: week 3, college 5, dia 9",
+          "theory": "<p>Vooraanzicht: tong(kraak)been bovenaan, schildkraakbeen (thyroid cartilage) groot in het midden, ringkraakbeen (cricoid cartilage) eronder. Achteraanzicht: epiglottis (strotklepje) bovenaan, bekerkraakbeentjes (arytenoid cartilage) achterin.</p>",
+          "question": "Het strottenhoofd bestaat uit kraakbeen, met erboven het tongbeen. Links zie je het strottenhoofd van voren, rechts van achteren. Sleep elke naam naar het juiste vak.",
+          "size": {
+            "width": 900,
+            "height": 628
+          },
+          "bg": "images/KLC5D9V1.webp",
+          "hint": "Sleep de namen naar de vakjes. Op een telefoon kun je ook eerst een naam en dan een vakje aantikken. Met het toetsenbord: Tab naar een naam en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 41.56,
+              "y": 26.91,
+              "w": 9.56,
+              "h": 4.06,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 3.44,
+              "y": 65.92,
+              "w": 10.0,
+              "h": 3.56,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 3.44,
+              "y": 84.24,
+              "w": 10.0,
+              "h": 3.5,
+              "single": true,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 82.78,
+              "y": 39.65,
+              "w": 8.81,
+              "h": 4.0,
+              "single": true,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 79.67,
+              "y": 64.17,
+              "w": 10.75,
+              "h": 4.19,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "tongbeen",
+              "x": 2.22,
+              "y": 3.98,
+              "w": 10.5,
+              "h": 2.6
+            },
+            {
+              "text": "bekerkraakbeentje",
+              "x": 22.56,
+              "y": 3.98,
+              "w": 10.5,
+              "h": 2.6
+            },
+            {
+              "text": "schildkraakbeen",
+              "x": 42.89,
+              "y": 3.98,
+              "w": 10.5,
+              "h": 2.6
+            },
+            {
+              "text": "ringkraakbeen",
+              "x": 63.22,
+              "y": 3.98,
+              "w": 10.5,
+              "h": 2.6
+            },
+            {
+              "text": "epiglottis",
+              "x": 2.22,
+              "y": 13.54,
+              "w": 10.5,
+              "h": 2.6
+            }
+          ],
+          "num": 5
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D10V1",
+          "title": "Larynx – stembanden",
+          "cat": "Larynx",
+          "ref": "Zie: week 3, college 5, dia 10",
+          "theory": "<p>De stembanden lopen tussen het schildkraakbeen (thyroid cartilage) en het bekerkraakbeentje (arytenoid cartilage).</p>",
+          "question": "<p>De stembanden lopen van het schildkraakbeen (voorin) naar de kleine kraakbeentjes achterin, die kunnen draaien en zo de stembanden openen en sluiten. Hoe heten die kraakbeentjes?</p>",
+          "answers": [
+            {
+              "text": "De bekerkraakbeentjes (arytenoid cartilage)",
+              "correct": true
+            },
+            {
+              "text": "De ringkraakbeentjes (cricoid cartilage)",
+              "correct": false
+            },
+            {
+              "text": "De tongbeentjes",
+              "correct": false
+            },
+            {
+              "text": "De epiglottis",
+              "correct": false
+            }
+          ],
+          "num": 6
+        },
+        {
+          "type": "blanks",
+          "code": "KLC5D10V2",
+          "title": "Larynx – stembanden",
+          "cat": "Larynx",
+          "ref": "Zie: week 3, college 5, dia 10",
+          "theory": "<p>Glottis = de ruimte tussen de stembanden (de stemspleet). Daarom heet het subsysteem van de stembanden het glottale systeem.</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "De ruimte tussen de stembanden heet de stemspleet of "
+            },
+            {
+              "blank": [
+                "glottis"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ],
+          "correct": "glottis",
+          "image": null,
+          "alt": "",
+          "num": 7
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D11V1",
+          "title": "Larynx – stembanden",
+          "cat": "Larynx",
+          "ref": "Zie: week 3, college 5, dia 11",
+          "theory": "<p>Boven de stembanden liggen de 'false' vocal folds. Die worden onder andere gebruikt bij keelzang (throat singing) en metal growling en screaming.</p>",
+          "question": "<p>Boven de echte stembanden liggen nog twee plooien. Die trillen bij gewone spraak niet mee. Hoe heten ze?</p>",
+          "answers": [
+            {
+              "text": "De 'false' vocal folds (valse stembanden)",
+              "correct": true
+            },
+            {
+              "text": "De bekerkraakbeentjes",
+              "correct": false
+            },
+            {
+              "text": "De epiglottis",
+              "correct": false
+            },
+            {
+              "text": "De trachea",
+              "correct": false
+            }
+          ],
+          "num": 8
+        },
+        {
+          "type": "drag",
+          "code": "KLC5D15V1",
+          "title": "Stemvorming – standen",
+          "cat": "Stemvorming",
+          "ref": "Zie: week 3, college 5, dia 15",
+          "theory": "<p>Drie standen van de stembanden: A aangespannen = stemvorming (trilling); B ontspannen = normale ademhaling; C verwijd = diepe ademhaling.</p>",
+          "question": "De stembanden kunnen in drie standen staan. Sleep bij elke stand waarvoor hij gebruikt wordt.",
+          "size": {
+            "width": 900,
+            "height": 333
+          },
+          "bg": "images/KLC5D15V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 27.78,
+              "y": 37.54,
+              "w": 16.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 27.78,
+              "y": 57.36,
+              "w": 16.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 27.78,
+              "y": 77.18,
+              "w": 16.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "normale ademhaling",
+              "x": 2.22,
+              "y": 7.51,
+              "w": 15,
+              "h": 2.6
+            },
+            {
+              "text": "diepe ademhaling",
+              "x": 30.56,
+              "y": 7.51,
+              "w": 15,
+              "h": 2.6
+            },
+            {
+              "text": "stemvorming (trilling)",
+              "x": 58.89,
+              "y": 7.51,
+              "w": 15,
+              "h": 2.6
+            }
+          ],
+          "num": 9
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D16V1",
+          "title": "Stemvorming – trilling",
+          "cat": "Stemvorming",
+          "ref": "Zie: week 3, college 5, dia 16",
+          "theory": "<p>Zenuwimpulsen voor elke opening en sluiting gaan niet snel genoeg. Bij aangespannen stembanden + luchtstroom vindt de trilling automatisch plaats.</p>",
+          "question": "<p>De stembanden trillen honderden keren per seconde. Sturen je hersenen voor elke trilling een seintje?</p>",
+          "answers": [
+            {
+              "text": "Nee: bij aangespannen stembanden en een luchtstroom ontstaat de trilling vanzelf.",
+              "correct": true
+            },
+            {
+              "text": "Ja, elke trilling wordt apart door een zenuw aangestuurd.",
+              "correct": false
+            },
+            {
+              "text": "Ja, maar alleen bij hoge tonen.",
+              "correct": false
+            },
+            {
+              "text": "Nee, de stembanden trillen altijd, ook als je niet praat.",
+              "correct": false
+            }
+          ],
+          "num": 10
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D18V1",
+          "title": "Stemvorming – Bernoulli",
+          "cat": "Stemvorming",
+          "ref": "Zie: week 3, college 5, dia 18",
+          "theory": "<p>Bernoulli-principe: de lage luchtdruk tussen de stembanden trekt ze weer naar elkaar toe. Daarna bouwt de subglottale druk weer op tot de stembanden opengaan. Die cyclus herhaalt zich.</p>",
+          "question": "<p>Lucht uit de longen duwt de gesloten stembanden open. Daarna stroomt de lucht snel tussen de stembanden door. Snel stromende lucht geeft een lage druk. Wat doet die lage druk?</p>",
+          "answers": [
+            {
+              "text": "Hij trekt de stembanden weer naar elkaar toe.",
+              "correct": true
+            },
+            {
+              "text": "Hij duwt de stembanden nog verder uit elkaar.",
+              "correct": false
+            },
+            {
+              "text": "Hij laat de longen leeglopen.",
+              "correct": false
+            },
+            {
+              "text": "Niets: de stembanden blijven open.",
+              "correct": false
+            }
+          ],
+          "num": 11
+        },
+        {
+          "type": "blanks",
+          "code": "KLC5D18V2",
+          "title": "Stemvorming – Bernoulli",
+          "cat": "Stemvorming",
+          "ref": "Zie: week 3, college 5, dia 18",
+          "theory": "<p>aDDuctie = sluiting van de stembanden (Denk: Dicht). aBDuctie = opening.</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "Het sluiten van de stembanden heet "
+            },
+            {
+              "blank": [
+                "adductie"
+              ]
+            },
+            {
+              "text": ", het openen heet "
+            },
+            {
+              "blank": [
+                "abductie"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ],
+          "correct": "adductie / abductie",
+          "image": null,
+          "alt": "",
+          "num": 12
+        },
+        {
+          "type": "card",
+          "code": "KLC5D17V1",
+          "title": "Stemvorming – MEAD-theorie",
+          "cat": "Stemvorming",
+          "ref": "Zie: week 3, college 5, dia 17",
+          "theory": "<p>De MEAD-theorie werd beargumenteerd door Van den Berg (1958), aan de RUG. Volgens die theorie hoeven de stembanden niet voor elke trilling rechtstreeks aangestuurd te worden.</p>",
+          "front": "<p>Wat drijft de stemvorming aan volgens de myo-elastisch-aerodynamische theorie (MEAD-theorie)?</p>",
+          "back": "<p>Het luchtdrukverschil onder en boven de stembanden</p><p>de aanspanning van de stembanden</p><p>het Bernoulli-effect.</p>",
+          "image": null,
+          "alt": "",
+          "num": 13
+        },
+        {
+          "type": "drag",
+          "code": "KLC5D20V1",
+          "title": "Stemvorming – fonatietypes",
+          "cat": "Stemvorming",
+          "ref": "Zie: week 3, college 5, dia 20",
+          "theory": "<p>Modaal = volledige sluiting, de standaardsetting tijdens spraak. Stemloos = glottis open. Breathy = stembanden iets van elkaar af, trillen bij veel lucht (Engels ahead [əɦɛd]). Falsetto = incomplete sluiting, alleen het bovenste deel trilt. Creak/vocal fry (gelaryngaliseerd) = volledige sluiting, gesloten segment langer dan open segment.</p>",
+          "question": "Er zijn verschillende manieren van stemgeven (fonatietypes). Sleep bij elk type de beschrijving.",
+          "size": {
+            "width": 900,
+            "height": 585
+          },
+          "bg": "images/KLC5D20V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 27.78,
+              "y": 41.88,
+              "w": 21.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 27.78,
+              "y": 53.16,
+              "w": 21.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 27.78,
+              "y": 64.44,
+              "w": 21.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 27.78,
+              "y": 75.73,
+              "w": 21.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 27.78,
+              "y": 87.01,
+              "w": 21.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "iets uit elkaar, trilt bij veel lucht",
+              "x": 2.22,
+              "y": 4.27,
+              "w": 20,
+              "h": 2.6
+            },
+            {
+              "text": "volledige sluiting, de gewone stem",
+              "x": 39.44,
+              "y": 4.27,
+              "w": 20,
+              "h": 2.6
+            },
+            {
+              "text": "gesloten deel duurt langer dan open",
+              "x": 2.22,
+              "y": 14.53,
+              "w": 20,
+              "h": 2.6
+            },
+            {
+              "text": "glottis open, stembanden ontspannen",
+              "x": 39.44,
+              "y": 14.53,
+              "w": 20,
+              "h": 2.6
+            },
+            {
+              "text": "alleen het bovenste deel trilt",
+              "x": 2.22,
+              "y": 24.79,
+              "w": 20,
+              "h": 2.6
+            }
+          ],
+          "num": 14
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D20V2",
+          "title": "Stemvorming – fonatietypes",
+          "cat": "Stemvorming",
+          "ref": "Zie: week 3, college 5, dia 20",
+          "theory": "<p>Modaal: volledige sluiting, stembanden gespannen. Dit is de gewone stem.</p>",
+          "question": "<p>Welk fonatietype is de standaardsetting van de glottis tijdens spraak?</p>",
+          "answers": [
+            {
+              "text": "Modaal",
+              "correct": true
+            },
+            {
+              "text": "Breathy",
+              "correct": false
+            },
+            {
+              "text": "Falsetto",
+              "correct": false
+            },
+            {
+              "text": "Creak (vocal fry)",
+              "correct": false
+            }
+          ],
+          "num": 15
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D22V1",
+          "title": "VOT – definitie",
+          "cat": "VOT",
+          "ref": "Zie: week 3, college 5, dia 22",
+          "theory": "<p>Voice onset time (VOT) = de tijd vanaf het loslaten van de constrictie van een plofklank tot het moment dat de stemvorming begint.</p>",
+          "question": "<p>Bij een plofklank zoals [p] in pa gaat de mond open (de plof) en daarna begint de stem voor de [a]. De tijd tussen die twee momenten heeft een naam. Welke?</p>",
+          "answers": [
+            {
+              "text": "Voice onset time (VOT)",
+              "correct": true
+            },
+            {
+              "text": "Grondtoon (f0)",
+              "correct": false
+            },
+            {
+              "text": "Formant",
+              "correct": false
+            },
+            {
+              "text": "Periode",
+              "correct": false
+            }
+          ],
+          "num": 16
+        },
+        {
+          "type": "card",
+          "code": "KLC5D22V2",
+          "title": "VOT – definitie",
+          "cat": "VOT",
+          "ref": "Zie: week 3, college 5, dia 22",
+          "theory": "<p>De VOT meet je in milliseconden (ms). Het nulpunt is het loslaten van de plofklank.</p>",
+          "front": "<p>Wat is voice onset time (VOT)?</p>",
+          "back": "<p>De tijd vanaf het loslaten van de constrictie (de plof) van een plofklank tot het moment dat de stemvorming begint.</p>",
+          "image": null,
+          "alt": "",
+          "num": 17
+        },
+        {
+          "type": "drag",
+          "code": "KLC5D23V1",
+          "title": "VOT – soorten",
+          "cat": "VOT",
+          "ref": "Zie: week 3, college 5, dia 23",
+          "theory": "<p>Negatieve VOT: stemvorming begint vóór het loslaten (prevoicing). Korte positieve VOT: 0–35 ms erna. Lange positieve VOT: 35 ms of langer erna.</p>",
+          "question": "Het nulpunt van de VOT is het moment van de plof. Begint de stem al eerder, dan is de VOT negatief. Sleep bij elke soort VOT wanneer de stem begint.",
+          "size": {
+            "width": 900,
+            "height": 393
+          },
+          "bg": "images/KLC5D23V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 32.22,
+              "y": 47.07,
+              "w": 18.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 32.22,
+              "y": 63.87,
+              "w": 18.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 32.22,
+              "y": 80.66,
+              "w": 18.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "0–35 ms na de plof",
+              "x": 2.22,
+              "y": 6.36,
+              "w": 17,
+              "h": 2.6
+            },
+            {
+              "text": "meer dan 35 ms na de plof",
+              "x": 34.11,
+              "y": 6.36,
+              "w": 17,
+              "h": 2.6
+            },
+            {
+              "text": "al vóór de plof (prevoicing)",
+              "x": 2.22,
+              "y": 21.63,
+              "w": 17,
+              "h": 2.6
+            }
+          ],
+          "num": 18
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D23V2",
+          "title": "VOT – aspiratie",
+          "cat": "VOT",
+          "ref": "Zie: week 3, college 5, dia 23",
+          "theory": "<p>Een lange positieve VOT hoor je als aspiratie: een h-achtige luchtstoot na de plofklank, geschreven met ʰ: [pʰ].</p>",
+          "question": "<p>Bij een lange positieve VOT (meer dan 35 ms) komt er tussen de plof en de stem een stukje lucht naar buiten, zoals in Engels pack [pʰæk]. Hoe heet dat?</p>",
+          "answers": [
+            {
+              "text": "Aspiratie",
+              "correct": true
+            },
+            {
+              "text": "Prevoicing",
+              "correct": false
+            },
+            {
+              "text": "Assimilatie",
+              "correct": false
+            },
+            {
+              "text": "Reductie",
+              "correct": false
+            }
+          ],
+          "num": 19
+        },
+        {
+          "type": "drag",
+          "code": "KLC5D31V1",
+          "title": "VOT – talen",
+          "cat": "VOT",
+          "ref": "Zie: week 3, college 5, dia 31",
+          "theory": "<p>Nederlands: bek/dek negatief, pek/thee kort positief. Engels: back kort positief, pack lang positief. Duits: Deck kort positief, Tee lang positief.</p>",
+          "question": "Het Nederlands gebruikt bij b/p een negatieve en een korte positieve VOT; het Engels een korte en een lange positieve VOT. Sleep elk woord naar zijn VOT (kijk naar de eerste klank).",
+          "size": {
+            "width": 900,
+            "height": 580
+          },
+          "bg": "images/KLC5D31V1.webp",
+          "hint": "Sleep de woorden naar de vakjes. Op een telefoon kun je ook eerst een woord en dan een vakje aantikken. Met het toetsenbord: Tab naar een woord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.22,
+              "y": 39.66,
+              "w": 16.69,
+              "h": 20.62,
+              "single": false,
+              "correct": [
+                0,
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 35.22,
+              "y": 39.66,
+              "w": 16.69,
+              "h": 20.62,
+              "single": false,
+              "correct": [
+                1,
+                5,
+                7,
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 68.11,
+              "y": 39.66,
+              "w": 16.69,
+              "h": 20.62,
+              "single": false,
+              "correct": [
+                2,
+                6
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "NL bek",
+              "x": 2.22,
+              "y": 4.31,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "NL pek",
+              "x": 18.11,
+              "y": 4.31,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "Eng. pack",
+              "x": 34.0,
+              "y": 4.31,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "Du. Deck",
+              "x": 49.89,
+              "y": 4.31,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "NL dek",
+              "x": 65.78,
+              "y": 4.31,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "Eng. back",
+              "x": 81.67,
+              "y": 4.31,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "Du. Tee",
+              "x": 2.22,
+              "y": 15.52,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "NL thee",
+              "x": 18.11,
+              "y": 15.52,
+              "w": 8,
+              "h": 2.6
+            }
+          ],
+          "num": 20
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D32V1",
+          "title": "VOT – talen",
+          "cat": "VOT",
+          "ref": "Zie: week 3, college 5, dia 32",
+          "theory": "<p>Nederlands, Engels en Duits maken het onderscheid stemhebbend/stemloos bij plofklanken met verschillende VOT-gebieden. Engels back en Nederlands pek hebben allebei een korte positieve VOT.</p>",
+          "question": "<p>Een Nederlander zegt het Engelse back met een korte positieve VOT. Hoe klinkt de [b] dan voor een Nederlandse luisteraar?</p>",
+          "answers": [
+            {
+              "text": "Als een [p]: in het Nederlands is een korte positieve VOT een p.",
+              "correct": true
+            },
+            {
+              "text": "Als een gewone Nederlandse [b].",
+              "correct": false
+            },
+            {
+              "text": "Als een [m].",
+              "correct": false
+            },
+            {
+              "text": "Als een geaspireerde [pʰ].",
+              "correct": false
+            }
+          ],
+          "num": 21
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D34V1",
+          "title": "Toonhoogte – stemhoogte",
+          "cat": "Toonhoogte",
+          "ref": "Zie: week 3, college 5, dia 34",
+          "theory": "<p>Snellere beweging van de stembanden per seconde = hogere klank = hogere Hz-waarde. Ter vergelijking: de noot A4 = 440 Hz.</p>",
+          "question": "<p>De grondtoon (f0) is hoe vaak de stembanden per seconde trillen. Wat gebeurt er met de toonhoogte als de stembanden sneller trillen?</p>",
+          "answers": [
+            {
+              "text": "De toon wordt hoger (een hogere Hz-waarde).",
+              "correct": true
+            },
+            {
+              "text": "De toon wordt lager.",
+              "correct": false
+            },
+            {
+              "text": "De toon wordt luider maar niet hoger.",
+              "correct": false
+            },
+            {
+              "text": "Er verandert niets.",
+              "correct": false
+            }
+          ],
+          "num": 22
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D37V1",
+          "title": "Toonhoogte – stembanden",
+          "cat": "Toonhoogte",
+          "ref": "Zie: week 3, college 5, dia 37",
+          "theory": "<p>Stembanden: 13–17 mm bij vrouwen, 17–24 mm bij mannen. Langere (en zwaardere) stembanden trillen langzamer: een lagere stem.</p>",
+          "question": "<p>Mannen hebben gemiddeld een lagere stem dan vrouwen. Hoe zit het met de lengte van hun stembanden?</p>",
+          "answers": [
+            {
+              "text": "Langer: ongeveer 17–24 mm, bij vrouwen 13–17 mm.",
+              "correct": true
+            },
+            {
+              "text": "Korter: ongeveer 13–17 mm, bij vrouwen 17–24 mm.",
+              "correct": false
+            },
+            {
+              "text": "Even lang: het verschil zit alleen in de longen.",
+              "correct": false
+            },
+            {
+              "text": "Langer: ongeveer 17–24 cm, bij vrouwen 13–17 cm.",
+              "correct": false
+            }
+          ],
+          "num": 23
+        },
+        {
+          "type": "drag",
+          "code": "KLC5D39V1",
+          "title": "Toonhoogte – stemhoogte",
+          "cat": "Toonhoogte",
+          "ref": "Zie: week 3, college 5, dia 39",
+          "theory": "<p>Anatomisch: langere stembanden = lagere stem, zwaardere stembanden = lagere stem, verstrakking (langer en dunner door spieraanspanning). Sociaal: cultuur, je sociale netwerk, sociale connotaties (gemiddelde f0 van vrouwen: Japan 232 Hz, Nederland 191 Hz).</p>",
+          "question": "Waardoor verschilt de stemhoogte per persoon? Sleep elke oorzaak naar de goede groep.",
+          "size": {
+            "width": 900,
+            "height": 450
+          },
+          "bg": "images/KLC5D39V1.webp",
+          "hint": "Sleep de oorzaken naar de vakjes. Op een telefoon kun je ook eerst een oorzaak en dan een vakje aantikken. Met het toetsenbord: Tab naar een oorzaak en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.22,
+              "y": 51.11,
+              "w": 25.94,
+              "h": 12.5,
+              "single": false,
+              "correct": [
+                1,
+                2,
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 51.67,
+              "y": 51.11,
+              "w": 25.94,
+              "h": 12.5,
+              "single": false,
+              "correct": [
+                5,
+                0,
+                4
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "sociaal netwerk",
+              "x": 2.22,
+              "y": 5.56,
+              "w": 13,
+              "h": 2.6
+            },
+            {
+              "text": "lengte van de stembanden",
+              "x": 27.0,
+              "y": 5.56,
+              "w": 13,
+              "h": 2.6
+            },
+            {
+              "text": "gewicht van de stembanden",
+              "x": 51.78,
+              "y": 5.56,
+              "w": 13,
+              "h": 2.6
+            },
+            {
+              "text": "verstrakking",
+              "x": 2.22,
+              "y": 20.0,
+              "w": 13,
+              "h": 2.6
+            },
+            {
+              "text": "sociale connotaties",
+              "x": 27.0,
+              "y": 20.0,
+              "w": 13,
+              "h": 2.6
+            },
+            {
+              "text": "cultuur",
+              "x": 51.78,
+              "y": 20.0,
+              "w": 13,
+              "h": 2.6
+            }
+          ],
+          "num": 24
+        },
+        {
+          "type": "blanks",
+          "code": "KLC5D39V2",
+          "title": "Toonhoogte – stemhoogte",
+          "cat": "Toonhoogte",
+          "ref": "Zie: week 3, college 5, dia 39",
+          "theory": "<p>Lengte en gewicht: langer of zwaarder = lager. Verstrakking: door spieraanspanning worden de stembanden langer en dunner.</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "Langere en zwaardere stembanden trillen langzamer. Langere stembanden geven dus een "
+            },
+            {
+              "blank": [
+                "lagere",
+                "lager",
+                "lage"
+              ]
+            },
+            {
+              "text": " stem."
+            }
+          ],
+          "correct": "lagere",
+          "image": null,
+          "alt": "",
+          "num": 25
+        },
+        {
+          "type": "card",
+          "code": "KLC5D40V1",
+          "title": "Toonhoogte – samenvatting",
+          "cat": "Toonhoogte",
+          "ref": "Zie: week 3, college 5, dia 40",
+          "theory": "<p>Toonhoogte verschilt per persoon, vanwege anatomische en sociaal-culturele redenen.</p>",
+          "front": "<p>Waardoor wordt onze stem geproduceerd?</p>",
+          "back": "<p>Een egressieve luchtstroom</p><p>wisselende drukwerkingen (MEAD-theorie)</p><p>sluiting en opening van de stembanden.</p>",
+          "image": null,
+          "alt": "",
+          "num": 26
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D45V1",
+          "title": "Prosodie – definitie",
+          "cat": "Prosodie",
+          "ref": "Zie: week 3, college 5, dia 45",
+          "theory": "<p>Prosodie = \"het totaal van temporele en melodische verschijnselen in spraak\" (Rietveld & Van Heuven 1997). Toonhoogte is maar één van de prosodische kenmerken.</p>",
+          "question": "<p>Spraak bestaat niet alleen uit klanken, maar ook uit melodie (hoog en laag) en tijd (lang en kort, snel en langzaam). Hoe heet het geheel van die verschijnselen?</p>",
+          "answers": [
+            {
+              "text": "Prosodie",
+              "correct": true
+            },
+            {
+              "text": "Fonotactiek",
+              "correct": false
+            },
+            {
+              "text": "Assimilatie",
+              "correct": false
+            },
+            {
+              "text": "Articulatie",
+              "correct": false
+            }
+          ],
+          "num": 27
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D48V1",
+          "title": "Prosodie – toon",
+          "cat": "Prosodie",
+          "ref": "Zie: week 3, college 5, dia 48",
+          "theory": "<p>In toontalen maakt toon betekenisonderscheid. In het Limburgs ook: [dɑːx˦˨˧] \"dag\" tegenover [daːx˦˨] \"dagen\".</p>",
+          "question": "<p>In het Mandarijn betekent [má] (hoge toon) \"moeder\", [mǎ] (dalend-stijgend) \"hennep\" en [mà] (dalend) \"paard\". Wat doet de toonhoogte hier?</p>",
+          "answers": [
+            {
+              "text": "Betekenis onderscheiden: het zijn verschillende woorden.",
+              "correct": true
+            },
+            {
+              "text": "Een vraag aangeven.",
+              "correct": false
+            },
+            {
+              "text": "Nadruk leggen.",
+              "correct": false
+            },
+            {
+              "text": "Een woordgrens aangeven.",
+              "correct": false
+            }
+          ],
+          "num": 28
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D54V1",
+          "title": "Prosodie – toon transcriberen",
+          "cat": "Prosodie",
+          "ref": "Zie: week 3, college 5, dia 54",
+          "theory": "<p>Tooncontouren: ˦˦ = vlak hoog, ˧˨˧ = dalend-stijgend, ˥˨ = dalend. Zo werden de vier tonen van het Mandarijn getranscribeerd.</p>",
+          "question": "<p>Toon schrijf je in het IPA met streepjes achter de klank: hoe hoger het streepje, hoe hoger de toon (˥ = hoogst, ˩ = laagst). Wat betekent [ma˥˨]?</p>",
+          "answers": [
+            {
+              "text": "Een toon die hoog begint en daalt.",
+              "correct": true
+            },
+            {
+              "text": "Een toon die laag begint en stijgt.",
+              "correct": false
+            },
+            {
+              "text": "Een vlakke, middelhoge toon.",
+              "correct": false
+            },
+            {
+              "text": "Een toon die daalt en weer stijgt.",
+              "correct": false
+            }
+          ],
+          "num": 29
+        },
+        {
+          "type": "card",
+          "code": "KLC5D46V1",
+          "title": "Prosodie – functies van toonhoogte",
+          "cat": "Prosodie",
+          "ref": "Zie: week 3, college 5, dia 46",
+          "theory": "<p>Toon: betekenisonderscheid. Intonatie: nadruk en vragen. Accent: klemtoon (Tíjger). Markering: een woordgrens aangeven (bijvoorbeeld Welsh, Frans).</p>",
+          "front": "<p>Welke functie van toonhoogte ontbreekt?</p><p>Functies van toonhoogte:<br><b>[…]</b> – intonatie – accent – markering</p>",
+          "back": "<p><b>toon (in toontalen)</b> – intonatie – accent – markering</p>",
+          "image": null,
+          "alt": "",
+          "clz": {
+            "q": "Welke functie van toonhoogte ontbreekt?",
+            "label": "Functies van toonhoogte",
+            "parts": [
+              "toon (in toontalen)",
+              "intonatie",
+              "accent",
+              "markering"
+            ],
+            "hide": 0,
+            "opt": []
+          },
+          "num": 30
+        },
+        {
+          "type": "card",
+          "code": "KLC5D46V2",
+          "title": "Prosodie – functies van toonhoogte",
+          "cat": "Prosodie",
+          "ref": "Zie: week 3, college 5, dia 46",
+          "theory": "<p>Toon: betekenisonderscheid. Intonatie: nadruk en vragen. Accent: klemtoon (Tíjger). Markering: een woordgrens aangeven (bijvoorbeeld Welsh, Frans).</p>",
+          "front": "<p>Welke functie van toonhoogte ontbreekt?</p><p>Functies van toonhoogte:<br>toon (in toontalen) – <b>[…]</b> – accent – markering</p>",
+          "back": "<p>toon (in toontalen) – <b>intonatie</b> – accent – markering</p>",
+          "image": null,
+          "alt": "",
+          "clz": {
+            "q": "Welke functie van toonhoogte ontbreekt?",
+            "label": "Functies van toonhoogte",
+            "parts": [
+              "toon (in toontalen)",
+              "intonatie",
+              "accent",
+              "markering"
+            ],
+            "hide": 1,
+            "opt": []
+          },
+          "num": 31
+        },
+        {
+          "type": "card",
+          "code": "KLC5D46V3",
+          "title": "Prosodie – functies van toonhoogte",
+          "cat": "Prosodie",
+          "ref": "Zie: week 3, college 5, dia 46",
+          "theory": "<p>Toon: betekenisonderscheid. Intonatie: nadruk en vragen. Accent: klemtoon (Tíjger). Markering: een woordgrens aangeven (bijvoorbeeld Welsh, Frans).</p>",
+          "front": "<p>Welke functie van toonhoogte ontbreekt?</p><p>Functies van toonhoogte:<br>toon (in toontalen) – intonatie – <b>[…]</b> – markering</p>",
+          "back": "<p>toon (in toontalen) – intonatie – <b>accent</b> – markering</p>",
+          "image": null,
+          "alt": "",
+          "clz": {
+            "q": "Welke functie van toonhoogte ontbreekt?",
+            "label": "Functies van toonhoogte",
+            "parts": [
+              "toon (in toontalen)",
+              "intonatie",
+              "accent",
+              "markering"
+            ],
+            "hide": 2,
+            "opt": []
+          },
+          "num": 32
+        },
+        {
+          "type": "card",
+          "code": "KLC5D46V4",
+          "title": "Prosodie – functies van toonhoogte",
+          "cat": "Prosodie",
+          "ref": "Zie: week 3, college 5, dia 46",
+          "theory": "<p>Toon: betekenisonderscheid. Intonatie: nadruk en vragen. Accent: klemtoon (Tíjger). Markering: een woordgrens aangeven (bijvoorbeeld Welsh, Frans).</p>",
+          "front": "<p>Welke functie van toonhoogte ontbreekt?</p><p>Functies van toonhoogte:<br>toon (in toontalen) – intonatie – accent – <b>[…]</b></p>",
+          "back": "<p>toon (in toontalen) – intonatie – accent – <b>markering</b></p>",
+          "image": null,
+          "alt": "",
+          "clz": {
+            "q": "Welke functie van toonhoogte ontbreekt?",
+            "label": "Functies van toonhoogte",
+            "parts": [
+              "toon (in toontalen)",
+              "intonatie",
+              "accent",
+              "markering"
+            ],
+            "hide": 3,
+            "opt": []
+          },
+          "num": 33
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D57V1",
+          "title": "Prosodie – intonatie",
+          "cat": "Prosodie",
+          "ref": "Zie: week 3, college 5, dia 57",
+          "theory": "<p>Intonatie voor nadruk: Háns (niet Jan) Veenstra; Hans Véénstra (niet Hans de Boer); is óúd (niet dom).</p>",
+          "question": "<p>Met intonatie kun je nadruk leggen. Iemand zegt: \"Háns Veenstra is oud.\" Wat bedoelt de spreker?</p>",
+          "answers": [
+            {
+              "text": "Hans is oud, niet Jan Veenstra.",
+              "correct": true
+            },
+            {
+              "text": "Hans Veenstra is oud, niet Hans de Boer.",
+              "correct": false
+            },
+            {
+              "text": "Hans Veenstra is oud, niet dom.",
+              "correct": false
+            },
+            {
+              "text": "Hij vraagt óf Hans Veenstra oud is.",
+              "correct": false
+            }
+          ],
+          "num": 34
+        },
+        {
+          "type": "drag",
+          "code": "KLC5D62V1",
+          "title": "Prosodie – functies van toonhoogte",
+          "cat": "Prosodie",
+          "ref": "Zie: week 3, college 5, dia 62",
+          "theory": "<p>Toon = betekenisonderscheid in toontalen; intonatie = nadruk en vragen; accent = klemtoon; markering = in sommige talen geeft een toonhoogte-accent een woordgrens aan (Welsh, Frans).</p>",
+          "question": "Sleep bij elk voorbeeld welke functie van toonhoogte je ziet.",
+          "size": {
+            "width": 900,
+            "height": 399
+          },
+          "bg": "images/KLC5D62V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 48.89,
+              "y": 31.33,
+              "w": 11.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 48.89,
+              "y": 47.87,
+              "w": 11.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 48.89,
+              "y": 64.41,
+              "w": 11.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 48.89,
+              "y": 80.95,
+              "w": 11.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "accent",
+              "x": 2.22,
+              "y": 6.27,
+              "w": 10,
+              "h": 2.6
+            },
+            {
+              "text": "markering",
+              "x": 21.67,
+              "y": 6.27,
+              "w": 10,
+              "h": 2.6
+            },
+            {
+              "text": "toon",
+              "x": 41.11,
+              "y": 6.27,
+              "w": 10,
+              "h": 2.6
+            },
+            {
+              "text": "intonatie",
+              "x": 60.56,
+              "y": 6.27,
+              "w": 10,
+              "h": 2.6
+            }
+          ],
+          "num": 35
+        },
+        {
+          "type": "card",
+          "code": "KLC5D63V1",
+          "title": "Klemtoon – definitie",
+          "cat": "Klemtoon",
+          "ref": "Zie: week 3, college 5, dia 63",
+          "theory": "<p>Bijvoorbeeld tíjger, bóspad, hóning: de eerste lettergreep heeft de klemtoon.</p>",
+          "front": "<p>Wat is klemtoon (stress)?</p>",
+          "back": "<p>Een versterkte nadruk van een lettergreep in vergelijking met een andere lettergreep.</p>",
+          "image": null,
+          "alt": "",
+          "num": 36
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D64V4",
+          "title": "Klemtoon – realisatie",
+          "cat": "Klemtoon",
+          "ref": "Zie: week 3, college 5, dia 64",
+          "theory": "<p>Klemtoon wordt fonetisch gerealiseerd met toonhoogte, toonlengte (duur) en luidheid (en kwaliteit van de klinker, die we hier buiten beschouwing laten).</p>",
+          "question": "<p>Zeg \"pluto\" een paar keer met de klemtoon op de eerste lettergreep. Wat verandert er aan die lettergreep?</p>",
+          "answers": [
+            {
+              "text": "Hij wordt hoger, langer en luider.",
+              "correct": true
+            },
+            {
+              "text": "Hij wordt lager, korter en zachter.",
+              "correct": false
+            },
+            {
+              "text": "Alleen de medeklinker verandert.",
+              "correct": false
+            },
+            {
+              "text": "Er verandert niets hoorbaars.",
+              "correct": false
+            }
+          ],
+          "num": 37
+        },
+        {
+          "type": "card",
+          "code": "KLC5D64V1",
+          "title": "Klemtoon – realisatie",
+          "cat": "Klemtoon",
+          "ref": "Zie: week 3, college 5, dia 64",
+          "theory": "<p>Een beklemtoonde lettergreep is hoger, langer en luider.</p>",
+          "front": "<p>Welk kenmerk van klemtoon ontbreekt?</p><p>Klemtoon wordt gerealiseerd met:<br><b>[…]</b> – toonlengte (duur) – luidheid</p>",
+          "back": "<p><b>toonhoogte</b> – toonlengte (duur) – luidheid</p>",
+          "image": null,
+          "alt": "",
+          "clz": {
+            "q": "Welk kenmerk van klemtoon ontbreekt?",
+            "label": "Klemtoon wordt gerealiseerd met",
+            "parts": [
+              "toonhoogte",
+              "toonlengte (duur)",
+              "luidheid"
+            ],
+            "hide": 0,
+            "opt": []
+          },
+          "num": 38
+        },
+        {
+          "type": "card",
+          "code": "KLC5D64V2",
+          "title": "Klemtoon – realisatie",
+          "cat": "Klemtoon",
+          "ref": "Zie: week 3, college 5, dia 64",
+          "theory": "<p>Een beklemtoonde lettergreep is hoger, langer en luider.</p>",
+          "front": "<p>Welk kenmerk van klemtoon ontbreekt?</p><p>Klemtoon wordt gerealiseerd met:<br>toonhoogte – <b>[…]</b> – luidheid</p>",
+          "back": "<p>toonhoogte – <b>toonlengte (duur)</b> – luidheid</p>",
+          "image": null,
+          "alt": "",
+          "clz": {
+            "q": "Welk kenmerk van klemtoon ontbreekt?",
+            "label": "Klemtoon wordt gerealiseerd met",
+            "parts": [
+              "toonhoogte",
+              "toonlengte (duur)",
+              "luidheid"
+            ],
+            "hide": 1,
+            "opt": []
+          },
+          "num": 39
+        },
+        {
+          "type": "card",
+          "code": "KLC5D64V3",
+          "title": "Klemtoon – realisatie",
+          "cat": "Klemtoon",
+          "ref": "Zie: week 3, college 5, dia 64",
+          "theory": "<p>Een beklemtoonde lettergreep is hoger, langer en luider.</p>",
+          "front": "<p>Welk kenmerk van klemtoon ontbreekt?</p><p>Klemtoon wordt gerealiseerd met:<br>toonhoogte – toonlengte (duur) – <b>[…]</b></p>",
+          "back": "<p>toonhoogte – toonlengte (duur) – <b>luidheid</b></p>",
+          "image": null,
+          "alt": "",
+          "clz": {
+            "q": "Welk kenmerk van klemtoon ontbreekt?",
+            "label": "Klemtoon wordt gerealiseerd met",
+            "parts": [
+              "toonhoogte",
+              "toonlengte (duur)",
+              "luidheid"
+            ],
+            "hide": 2,
+            "opt": []
+          },
+          "num": 40
+        },
+        {
+          "type": "blanks",
+          "code": "KLC5D67V1",
+          "title": "Klemtoon – cue trading",
+          "cat": "Klemtoon",
+          "ref": "Zie: week 3, college 5, dia 67",
+          "theory": "<p>Cue trading: mensen verschillen in hoeverre ze de drie domeinen (toonhoogte, duur, luidheid) gebruiken in productie en perceptie.</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "Mensen verschillen in hoeverre ze toonhoogte, duur en luidheid gebruiken om klemtoon te maken en te horen. Dat heet cue "
+            },
+            {
+              "blank": [
+                "trading"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ],
+          "correct": "trading",
+          "image": null,
+          "alt": "",
+          "num": 41
+        },
+        {
+          "type": "drag",
+          "code": "KLC5D68V1",
+          "title": "Klemtoon – hoofd- en nevenklemtoon",
+          "cat": "Klemtoon",
+          "ref": "Zie: week 3, college 5, dia 68",
+          "theory": "<p>Hoofdklemtoon: altijd aanwezig, weergegeven in woordenboeken (báriton, klarinét). Nevenklemtoon: in polysyllabische woorden (klàrinét, ònomatopéé, dìalectolóóg).</p>",
+          "question": "Lange woorden kunnen meer dan één klemtoon hebben: een sterke en een of meer zwakkere. Sleep bij elk soort klemtoon de beschrijving.",
+          "size": {
+            "width": 900,
+            "height": 267
+          },
+          "bg": "images/KLC5D68V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 27.78,
+              "y": 46.82,
+              "w": 25.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 27.78,
+              "y": 71.54,
+              "w": 25.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "extra, zwakkere klemtoon in lange woorden",
+              "x": 2.22,
+              "y": 9.36,
+              "w": 24,
+              "h": 2.6
+            },
+            {
+              "text": "altijd aanwezig, staat in het woordenboek",
+              "x": 46.56,
+              "y": 9.36,
+              "w": 24,
+              "h": 2.6
+            }
+          ],
+          "num": 42
+        },
+        {
+          "type": "blanks",
+          "code": "KLC5D68V2",
+          "title": "Klemtoon – ritme",
+          "cat": "Klemtoon",
+          "ref": "Zie: week 3, college 5, dia 68",
+          "theory": "<p>s = strong (sterk), w = weak (zwak).</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "Ritme is het patroon van "
+            },
+            {
+              "blank": [
+                "beklemtoonde",
+                "beklemtoond",
+                "sterke"
+              ]
+            },
+            {
+              "text": " (s) en onbeklemtoonde (w) syllaben."
+            }
+          ],
+          "correct": "beklemtoonde",
+          "image": null,
+          "alt": "",
+          "num": 43
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D70V1",
+          "title": "Klemtoon – oefenen",
+          "cat": "Klemtoon",
+          "ref": "Zie: week 3, college 5, dia 70",
+          "theory": "<p>Individualíst: hoofdklemtoon op -list; Parallelográm op -gram; Sentimentalitéít op -teit.</p>",
+          "question": "<p>In klarinét ligt de hoofdklemtoon op de laatste lettergreep. Waar ligt de hoofdklemtoon in individualist?</p>",
+          "answers": [
+            {
+              "text": "in-di-vi-du-a-<b>list</b>",
+              "correct": true
+            },
+            {
+              "text": "<b>in</b>-di-vi-du-a-list",
+              "correct": false
+            },
+            {
+              "text": "in-di-<b>vi</b>-du-a-list",
+              "correct": false
+            },
+            {
+              "text": "in-di-vi-<b>du</b>-a-list",
+              "correct": false
+            }
+          ],
+          "num": 44
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D71V1",
+          "title": "Klemtoon – ritme",
+          "cat": "Klemtoon",
+          "ref": "Zie: week 3, college 5, dia 71",
+          "theory": "<p>Parallelográm: swsws. Individualíst: swswws. Sentimentalitéít: swwsws.</p>",
+          "question": "<p>Paral-lelo-gram heeft de hoofdklemtoon op de laatste lettergreep en nevenklemtonen op de 1e en 3e. Welk patroon van s (sterk) en w (zwak) hoort daarbij?</p>",
+          "answers": [
+            {
+              "text": "swsws",
+              "correct": true
+            },
+            {
+              "text": "wswsw",
+              "correct": false
+            },
+            {
+              "text": "swwsws",
+              "correct": false
+            },
+            {
+              "text": "sswws",
+              "correct": false
+            }
+          ],
+          "num": 45
+        },
+        {
+          "type": "mc",
+          "code": "KLC5D73V1",
+          "title": "Klemtoon – verschuiving",
+          "cat": "Klemtoon",
+          "ref": "Zie: week 3, college 5, dia 73",
+          "theory": "<p>De hoofdklemtoon ligt niet altijd vast: Amsterdám → Ámsterdamse gráchten, vierenvéértig → víérenveertig rózen.</p>",
+          "question": "<p>Je zegt Amsterdám, maar Ámsterdamse gráchten. Je zegt speciáál, maar spéciale aanbieding. Wat gebeurt er?</p>",
+          "answers": [
+            {
+              "text": "De hoofdklemtoon verschuift als er een woord met klemtoon op volgt.",
+              "correct": true
+            },
+            {
+              "text": "De klemtoon verdwijnt helemaal.",
+              "correct": false
+            },
+            {
+              "text": "Er komt een tweede hoofdklemtoon bij.",
+              "correct": false
+            },
+            {
+              "text": "Er verandert alleen een klinker.",
+              "correct": false
+            }
+          ],
+          "num": 46
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": "College 6",
+      "week": "Week 4 · hoorcollege 5",
+      "sub": "Fonologie",
+      "items": [
+        {
+          "type": "drag",
+          "code": "KLC6D7V1",
+          "title": "Fonologie – fonetiek en fonologie",
+          "cat": "Fonologie",
+          "ref": "Zie: week 4, college 6, dia 7",
+          "theory": "<p>Fonetiek = de studie van het spraakgeluid en de productie en perceptie daarvan. Fonologie = de studie van klanksystemen en de regels en patronen daarvan, met de focus op de functie van klanken.</p>",
+          "question": "Fonetiek en fonologie gaan allebei over klanken, maar kijken er anders naar. Sleep bij elk vak de goede beschrijving.",
+          "size": {
+            "width": 900,
+            "height": 327
+          },
+          "bg": "images/KLC6D7V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 22.22,
+              "y": 56.57,
+              "w": 27.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 22.22,
+              "y": 76.76,
+              "w": 27.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "klanksystemen en hun regels en patronen",
+              "x": 2.22,
+              "y": 7.65,
+              "w": 26,
+              "h": 2.6
+            },
+            {
+              "text": "het spraakgeluid: productie en perceptie",
+              "x": 2.22,
+              "y": 25.99,
+              "w": 26,
+              "h": 2.6
+            }
+          ],
+          "num": 1
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D7V2",
+          "title": "Fonologie – fonetiek en fonologie",
+          "cat": "Fonologie",
+          "ref": "Zie: week 4, college 6, dia 7",
+          "theory": "<p>Fonologie: welke klanken heeft een taal, welke functie heeft een klank, welke klanken maken betekenisonderscheid? De andere vragen gaan over het spraakgeluid zelf: fonetiek.</p>",
+          "question": "<p>Fonologie richt zich op de functie van klanken in een taal. Welke vraag is dus een fonologische vraag?</p>",
+          "answers": [
+            {
+              "text": "Maakt het verschil tussen [r] en [ʀ] in het Nederlands een ander woord?",
+              "correct": true
+            },
+            {
+              "text": "Hoe lang duurt een [a] gemiddeld in milliseconden?",
+              "correct": false
+            },
+            {
+              "text": "Welke frequentie heeft de F2 van [i]?",
+              "correct": false
+            },
+            {
+              "text": "Hoe snel trillen de stembanden bij een [b]?",
+              "correct": false
+            }
+          ],
+          "num": 2
+        },
+        {
+          "type": "blanks",
+          "code": "KLC6D8V1",
+          "title": "Fonologie – fonotactiek",
+          "cat": "Fonologie",
+          "ref": "Zie: week 4, college 6, dia 8",
+          "theory": "<p>Fonotactiek beschrijft de mogelijke combinaties en volgordes van klanken in een taal.</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "Een fonologische vraag is ook: met welke andere klanken kan een klank samen voorkomen in een taal? Dat onderdeel heet "
+            },
+            {
+              "blank": [
+                "fonotactiek",
+                "phonotactics"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ],
+          "correct": "fonotactiek",
+          "image": null,
+          "alt": "",
+          "num": 3
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D14V1",
+          "title": "Fonologie – klanken",
+          "cat": "Fonologie",
+          "ref": "Zie: week 4, college 6, dia 14",
+          "theory": "<p>Klanken van een taal hebben op zichzelf geen betekenis, en het geluid dat we produceren is vrij arbitrair. Het doel is onderscheid maken.</p>",
+          "question": "<p>Heeft een klank, zoals [k], op zichzelf een betekenis?</p>",
+          "answers": [
+            {
+              "text": "Nee: klanken dienen om woorden van elkaar te onderscheiden.",
+              "correct": true
+            },
+            {
+              "text": "Ja: elke klank heeft een eigen betekenis.",
+              "correct": false
+            },
+            {
+              "text": "Alleen klinkers hebben betekenis.",
+              "correct": false
+            },
+            {
+              "text": "Ja, maar alleen in toontalen.",
+              "correct": false
+            }
+          ],
+          "num": 4
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D16V1",
+          "title": "Fonemen – foneem",
+          "cat": "Fonemen",
+          "ref": "Zie: week 4, college 6, dia 16",
+          "theory": "<p>Twee klanken zijn fonemen als ze betekenisonderscheid maken in een taal (ze zijn contrastief). Verwissel je een foneem voor een ander, dan verandert de betekenis.</p>",
+          "question": "<p>Vervang je in [dɑk] (dak) de [d] door een [t], dan krijg je [tɑk] (tak): een ander woord. Wat zijn /d/ en /t/ dus in het Nederlands?</p>",
+          "answers": [
+            {
+              "text": "Twee verschillende fonemen",
+              "correct": true
+            },
+            {
+              "text": "Twee allofonen van hetzelfde foneem",
+              "correct": false
+            },
+            {
+              "text": "Twee lettergrepen",
+              "correct": false
+            },
+            {
+              "text": "Twee formanten",
+              "correct": false
+            }
+          ],
+          "num": 5
+        },
+        {
+          "type": "blanks",
+          "code": "KLC6D16V2",
+          "title": "Fonemen – minimaal paar",
+          "cat": "Fonemen",
+          "ref": "Zie: week 4, college 6, dia 16",
+          "theory": "<p>Een minimaal paar laat zien dat twee klanken fonemen zijn: [dɑk] ~ [tɑk], [rot] ~ [lot].</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "Twee woorden die maar in één klank verschillen en een andere betekenis hebben, zoals [dɑk] en [tɑk], vormen een "
+            },
+            {
+              "blank": [
+                "minimaal paar",
+                "minimaal"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ],
+          "correct": "minimaal paar",
+          "image": null,
+          "alt": "",
+          "num": 6
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D17V1",
+          "title": "Fonemen – allofoon",
+          "cat": "Fonemen",
+          "ref": "Zie: week 4, college 6, dia 17",
+          "theory": "<p>[rot] en [ʀot] vormen geen minimaal paar: [r] en [ʀ] maken geen betekenisonderscheid, zijn niet contrastief, en zijn dus allofonen van /r/.</p>",
+          "question": "<p>Of je rood uitspreekt met een tong-r [rot] of met een huig-r [ʀot]: het blijft hetzelfde woord. Wat zijn [r] en [ʀ] in het Nederlands?</p>",
+          "answers": [
+            {
+              "text": "Allofonen van hetzelfde foneem /r/",
+              "correct": true
+            },
+            {
+              "text": "Twee verschillende fonemen",
+              "correct": false
+            },
+            {
+              "text": "Een minimaal paar",
+              "correct": false
+            },
+            {
+              "text": "Twee formanten",
+              "correct": false
+            }
+          ],
+          "num": 7
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D16V3",
+          "title": "Fonemen – minimaal paar",
+          "cat": "Fonemen",
+          "ref": "Zie: week 4, college 6, dia 16",
+          "theory": "<p>Een minimaal paar verschilt in precies één klank én in betekenis. [rot] ~ [ʀot] verschilt niet in betekenis; hond ~ honden verschilt in meer dan één klank.</p>",
+          "question": "<p>Welk paar is een minimaal paar in het Nederlands?</p>",
+          "answers": [
+            {
+              "text": "<span class=\"ipa\">[rot] ~ [lot]</span> (rood ~ lood)",
+              "correct": true
+            },
+            {
+              "text": "<span class=\"ipa\">[rot] ~ [ʀot]</span> (rood met tong-r en met huig-r)",
+              "correct": false
+            },
+            {
+              "text": "<span class=\"ipa\">[hɔnt] ~ [hɔndən]</span> (hond ~ honden)",
+              "correct": false
+            },
+            {
+              "text": "<span class=\"ipa\">[kɑt] ~ [kɑtən]</span> (kat ~ katten)",
+              "correct": false
+            }
+          ],
+          "num": 8
+        },
+        {
+          "type": "card",
+          "code": "KLC6D18V1",
+          "title": "Fonemen – allofoon",
+          "cat": "Fonemen",
+          "ref": "Zie: week 4, college 6, dia 18",
+          "theory": "<p>Allofonen zijn de variatie binnen één foneem. Als kind leer je die irrelevante verschillen te negeren. Of klankverschillen relevant zijn, ontdek je met minimale paren.</p>",
+          "front": "<p>Wat zijn allofonen?</p>",
+          "back": "<p>Varianten van één foneem: klanken waarvan de distributie voorspelbaar is. Verwissel je een klank voor een allofoon, dan verandert de betekenis niet.</p>",
+          "image": null,
+          "alt": "",
+          "num": 9
+        },
+        {
+          "type": "drag",
+          "code": "KLC6D23V1",
+          "title": "Fonemen – notatie",
+          "cat": "Fonemen",
+          "ref": "Zie: week 4, college 6, dia 23",
+          "theory": "<p>Fonemen: schuine strepen, /d/ en /t/. Allofonen: vierkante haken, [ʀ] en [r]. Fonen (neutrale term voor een klank) ook tussen vierkante haken.</p>",
+          "question": "Fonemen, allofonen en fonen schrijf je verschillend op. Sleep bij elk soort de goede notatie.",
+          "size": {
+            "width": 900,
+            "height": 267
+          },
+          "bg": "images/KLC6D23V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 18.89,
+              "y": 46.82,
+              "w": 17.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 18.89,
+              "y": 71.54,
+              "w": 17.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "[ʀ]  (vierkante haken)",
+              "x": 2.22,
+              "y": 9.36,
+              "w": 16,
+              "h": 2.6
+            },
+            {
+              "text": "/d/  (schuine strepen)",
+              "x": 32.33,
+              "y": 9.36,
+              "w": 16,
+              "h": 2.6
+            }
+          ],
+          "num": 10
+        },
+        {
+          "type": "blanks",
+          "code": "KLC6D23V2",
+          "title": "Fonemen – foon",
+          "cat": "Fonemen",
+          "ref": "Zie: week 4, college 6, dia 23",
+          "theory": "<p>Foon = neutrale term voor een klank, geschreven tussen vierkante haken.</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "Wil je een klank noemen zonder te zeggen of het een foneem of een allofoon is, dan gebruik je de neutrale term "
+            },
+            {
+              "blank": [
+                "foon",
+                "fonen"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ],
+          "correct": "foon",
+          "image": null,
+          "alt": "",
+          "num": 11
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D20V1",
+          "title": "Fonemen – categorieën",
+          "cat": "Fonemen",
+          "ref": "Zie: week 4, college 6, dia 20",
+          "theory": "<p>Fonemen zijn abstracte categorieën (/r/); de allofonen ([ʀ], [χ] …) zijn concreet. Sprekers beschouwen verschillende allofonen van hetzelfde foneem als dezelfde klank.</p>",
+          "question": "<p>Een spreker hoort [r] en [ʀ] als \"dezelfde klank\". Hoe kun je een foneem dan het best omschrijven?</p>",
+          "answers": [
+            {
+              "text": "Als een abstracte categorie; de allofonen zijn de concrete uitspraken ervan.",
+              "correct": true
+            },
+            {
+              "text": "Als één precieze uitspraak die altijd gelijk is.",
+              "correct": false
+            },
+            {
+              "text": "Als een letter in de spelling.",
+              "correct": false
+            },
+            {
+              "text": "Als een lettergreep.",
+              "correct": false
+            }
+          ],
+          "num": 12
+        },
+        {
+          "type": "blanks",
+          "code": "KLC6D21V1",
+          "title": "Fonemen – distributie",
+          "cat": "Fonemen",
+          "ref": "Zie: week 4, college 6, dia 21",
+          "theory": "<p>Complementaire distributie: de allofonen verdelen de omgevingen. Bijvoorbeeld [l] aan het begin van een syllabe (laatst) en [ɫ] aan het eind (lepel [lepəɫ], balk [bɑɫk]).</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "Welke allofoon je hoort, hangt vaak af van de omgeving. Waar de ene voorkomt, komt de andere niet voor. Dat heet "
+            },
+            {
+              "blank": [
+                "complementaire",
+                "complementair"
+              ]
+            },
+            {
+              "text": " distributie."
+            }
+          ],
+          "correct": "complementaire",
+          "image": null,
+          "alt": "",
+          "num": 13
+        },
+        {
+          "type": "drag",
+          "code": "KLC6D21V2",
+          "title": "Fonemen – distributie",
+          "cat": "Fonemen",
+          "ref": "Zie: week 4, college 6, dia 21",
+          "theory": "<p>NL [lepəɫ] ~ [laːtst] ~ [bɑɫk]: positie in de syllabe. NL [aːmpɑkə] ~ [aːndun]: plaats van articulatie van de volgende klank. FR [tχi] ~ [ɡʁi]: stemhebbendheid van de klank ervoor.</p>",
+          "question": "Waar hangt de keuze voor een allofoon van af? Sleep bij elk voorbeeld wat de keuze bepaalt.",
+          "size": {
+            "width": 900,
+            "height": 333
+          },
+          "bg": "images/KLC6D21V2.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 53.33,
+              "y": 37.54,
+              "w": 15.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 53.33,
+              "y": 57.36,
+              "w": 15.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 53.33,
+              "y": 77.18,
+              "w": 15.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "stemhebbendheid",
+              "x": 2.22,
+              "y": 7.51,
+              "w": 14,
+              "h": 2.6
+            },
+            {
+              "text": "positie in de syllabe",
+              "x": 28.78,
+              "y": 7.51,
+              "w": 14,
+              "h": 2.6
+            },
+            {
+              "text": "plaats van articulatie",
+              "x": 55.33,
+              "y": 7.51,
+              "w": 14,
+              "h": 2.6
+            }
+          ],
+          "num": 14
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D19V1",
+          "title": "Fonemen – Frans /r/",
+          "cat": "Fonemen",
+          "ref": "Zie: week 4, college 6, dia 19",
+          "theory": "<p>Er is geen minimaal paar, en de keuze is voorspelbaar: [χ] naast stemloze klanken (k, t), [ʁ] elders. Dus allofonen van één foneem /ʁ/.</p>",
+          "question": "<p>In het Frans hoor je [χ] in [kχi] \"schreeuw\" en [tχi] \"sorteren\", en [ʁ] in [ʁi] \"rijst\" en [ɡʁi] \"grijs\". Zijn [χ] en [ʁ] contrastief in het Frans?</p>",
+          "answers": [
+            {
+              "text": "Nee: het zijn allofonen. [χ] staat na een stemloze klank, [ʁ] in de andere gevallen.",
+              "correct": true
+            },
+            {
+              "text": "Ja: het zijn twee fonemen.",
+              "correct": false
+            },
+            {
+              "text": "Nee: [χ] staat altijd aan het eind van een woord.",
+              "correct": false
+            },
+            {
+              "text": "Ja: [kχi] en [ʁi] vormen een minimaal paar.",
+              "correct": false
+            }
+          ],
+          "num": 15
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D24V1",
+          "title": "Fonemen – aantallen",
+          "cat": "Fonemen",
+          "ref": "Zie: week 4, college 6, dia 24",
+          "theory": "<p>Gemiddeld 30; Rotokas (Papoea-Nieuw-Guinea) 11; !Xóõ (Namibië/Botswana) 160; Nederlands 36 (Booij 1995).</p>",
+          "question": "<p>Talen hebben gemiddeld zo'n 30 fonemen (Rotokas maar 11, !Xóõ wel 160). Hoeveel fonemen heeft het Nederlands volgens Booij (1995)?</p>",
+          "answers": [
+            {
+              "text": "36",
+              "correct": true
+            },
+            {
+              "text": "11",
+              "correct": false
+            },
+            {
+              "text": "160",
+              "correct": false
+            },
+            {
+              "text": "26, net als het alfabet",
+              "correct": false
+            }
+          ],
+          "num": 16
+        },
+        {
+          "type": "card",
+          "code": "KLC6D16V4",
+          "title": "Fonemen – foneem",
+          "cat": "Fonemen",
+          "ref": "Zie: week 4, college 6, dia 16",
+          "theory": "<p>Voorbeeld: /d/ en /t/ in [dɑk] ~ [tɑk]. Fonemen schrijf je tussen schuine strepen.</p>",
+          "front": "<p>Wat is een foneem?</p>",
+          "back": "<p>Een klank die in een taal betekenisonderscheid maakt (contrastief is). Je toont het aan met een minimaal paar.</p>",
+          "image": null,
+          "alt": "",
+          "num": 17
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D26V1",
+          "title": "Klankdistributie – Engels en Spaans",
+          "cat": "Klankdistributie",
+          "ref": "Zie: week 4, college 6, dia 26",
+          "theory": "<p>[pita] ~ [piɾa] is een minimaal paar: in het Spaans zijn /t/ en /ɾ/ aparte fonemen. Dezelfde klanken kunnen in de ene taal fonemen en in de andere allofonen zijn.</p>",
+          "question": "<p>In het Amerikaans-Engels zijn [t] (eat [it]) en [ɾ] (eating [iɾɪŋ]) allofonen van één foneem /t/. In het Spaans betekent [pita] \"agave\" en [piɾa] \"brandstapel\". Wat zijn [t] en [ɾ] in het Spaans?</p>",
+          "answers": [
+            {
+              "text": "Twee aparte fonemen",
+              "correct": true
+            },
+            {
+              "text": "Allofonen van /t/, net als in het Engels",
+              "correct": false
+            },
+            {
+              "text": "Allofonen van /ɾ/",
+              "correct": false
+            },
+            {
+              "text": "Geen klanken van het Spaans",
+              "correct": false
+            }
+          ],
+          "num": 18
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D28V1",
+          "title": "Klankdistributie – Engels en Spaans",
+          "cat": "Klankdistributie",
+          "ref": "Zie: week 4, college 6, dia 28",
+          "theory": "<p>Engels: /d/ en /ð/ zijn fonemen. Spaans: [d] en [ð] zijn allofonen van /d/. Klankdistributie is taalspecifiek.</p>",
+          "question": "<p>In het Engels zijn die [daɪ] en thy [ðaɪ] verschillende woorden. In het Spaans hoor je [d] aan het begin ([donde] \"waar\") en [ð] tussen klinkers ([deðo] \"vinger\"), maar nooit een minimaal paar. Wat zijn [d] en [ð] in het Spaans?</p>",
+          "answers": [
+            {
+              "text": "Allofonen van één foneem /d/",
+              "correct": true
+            },
+            {
+              "text": "Twee aparte fonemen, net als in het Engels",
+              "correct": false
+            },
+            {
+              "text": "Een minimaal paar",
+              "correct": false
+            },
+            {
+              "text": "Allofonen van /t/",
+              "correct": false
+            }
+          ],
+          "num": 19
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D32V1",
+          "title": "Klankdistributie – nieuwe taal",
+          "cat": "Klankdistributie",
+          "ref": "Zie: week 4, college 6, dia 32",
+          "theory": "<p>Elke taal heeft een eigen klanksysteem. Je benadert een nieuwe taal vanuit je eerste taal; nieuwe contrasten moet je leren. Spaanstaligen hebben zo moeite met ship /ʃip/ en sheep… /ʃɪp/ en /ʃip/.</p>",
+          "question": "<p>In het Nederlands zijn [æ] en [ɛ] geen aparte fonemen. Waarom vinden Nederlanders het Engelse bat /bæt/ en bet /bɛt/ dan moeilijk uit elkaar te houden?</p>",
+          "answers": [
+            {
+              "text": "Omdat de klinkers in hun eerste taal niet contrasteren en dus eerst hetzelfde klinken.",
+              "correct": true
+            },
+            {
+              "text": "Omdat het Engels geen klinkers heeft.",
+              "correct": false
+            },
+            {
+              "text": "Omdat [æ] in het Nederlands vaker voorkomt dan in het Engels.",
+              "correct": false
+            },
+            {
+              "text": "Omdat bat en bet een minimaal paar zijn in het Nederlands.",
+              "correct": false
+            }
+          ],
+          "num": 20
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D33V1",
+          "title": "Klankdistributie – nieuwe taal",
+          "cat": "Klankdistributie",
+          "ref": "Zie: week 4, college 6, dia 33",
+          "theory": "<p>Verschillen in klanksystemen zijn een reden voor een accent in een nieuwe taal. Maar dat we irrelevante verschillen leren negeren, maakt het interpreteren van taal veel makkelijker.</p>",
+          "question": "<p>Is het een nadeel dat we niet alle klankverschillen horen?</p>",
+          "answers": [
+            {
+              "text": "Nee, het is juist handig: we negeren irrelevante verschillen, en dat maakt luisteren makkelijker.",
+              "correct": true
+            },
+            {
+              "text": "Ja: daardoor verstaan we onze eigen taal slecht.",
+              "correct": false
+            },
+            {
+              "text": "Ja: daardoor hebben we een accent in onze eigen taal.",
+              "correct": false
+            },
+            {
+              "text": "Nee, want iedereen hoort toch alle verschillen.",
+              "correct": false
+            }
+          ],
+          "num": 21
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D37V1",
+          "title": "Fonotactiek – voorbeelden",
+          "cat": "Fonotactiek",
+          "ref": "Zie: week 4, college 6, dia 37",
+          "theory": "<p>De cluster /brn/ komt niet voor in het Nederlands. Brno ligt in Tsjechië.</p>",
+          "question": "<p>Fonotactiek is taalspecifiek: elke taal heeft eigen regels voor welke klanken achter elkaar mogen. Waarom ligt de stad Brno waarschijnlijk niet in Nederland?</p>",
+          "answers": [
+            {
+              "text": "Omdat de combinatie /brn/ niet voorkomt in het Nederlands.",
+              "correct": true
+            },
+            {
+              "text": "Omdat de /o/ aan het eind niet kan in het Nederlands.",
+              "correct": false
+            },
+            {
+              "text": "Omdat het woord maar één lettergreep heeft.",
+              "correct": false
+            },
+            {
+              "text": "Omdat /b/ geen Nederlands foneem is.",
+              "correct": false
+            }
+          ],
+          "num": 22
+        },
+        {
+          "type": "drag",
+          "code": "KLC6D38V1",
+          "title": "Fonotactiek – voorbeelden",
+          "cat": "Fonotactiek",
+          "ref": "Zie: week 4, college 6, dia 38",
+          "theory": "<p>Japans heeft geen consonantclusters (garasu uit Nederlands glas). Spaans heeft geen /s/ + consonant aan het begin van een woord (Spaanse L1-sprekers zeggen \"eschildpad\"). Engels heeft play en clay, maar geen *tlay (in het Hebreeuws kan /tl/ wel: [tlulim]).</p>",
+          "question": "Sprekers passen woorden aan de fonotactiek van hun eigen taal aan. Sleep bij elk voorbeeld de regel die erachter zit.",
+          "size": {
+            "width": 900,
+            "height": 393
+          },
+          "bg": "images/KLC6D38V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 42.22,
+              "y": 47.07,
+              "w": 23.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 42.22,
+              "y": 63.87,
+              "w": 23.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 42.22,
+              "y": 80.66,
+              "w": 23.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "geen consonantclusters",
+              "x": 2.22,
+              "y": 6.36,
+              "w": 22,
+              "h": 2.6
+            },
+            {
+              "text": "geen /tl/ aan het woordbegin",
+              "x": 43.0,
+              "y": 6.36,
+              "w": 22,
+              "h": 2.6
+            },
+            {
+              "text": "geen /s/ + consonant aan het woordbegin",
+              "x": 2.22,
+              "y": 21.63,
+              "w": 22,
+              "h": 2.6
+            }
+          ],
+          "num": 23
+        },
+        {
+          "type": "card",
+          "code": "KLC6D35V1",
+          "title": "Fonotactiek – definitie",
+          "cat": "Fonotactiek",
+          "ref": "Zie: week 4, college 6, dia 35",
+          "theory": "<p>Fonotactiek beantwoordt de vraag \"welke combinaties zijn mogelijk in mijn taal?\". Engels act [ækt] kan, *[ætk] niet; in het Arabisch kan [fatk] wel.</p>",
+          "front": "<p>Wat is fonotactiek?</p>",
+          "back": "<p>De mogelijke combinaties en volgordes van klanken in een taal. Fonotactiek is taalspecifiek.</p>",
+          "image": null,
+          "alt": "",
+          "num": 24
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D39V1",
+          "title": "Fonotactiek – typologie",
+          "cat": "Fonotactiek",
+          "ref": "Zie: week 4, college 6, dia 39",
+          "theory": "<p>Typologie = indeling van de talen van de wereld op basis van hun structurele kenmerken. Geen taal heeft alleen [b, d, ɡ]. En veel talen hebben aan het woordeinde alleen stemloze plosieven, maar het omgekeerde bestaat niet.</p>",
+          "question": "<p>Typologie deelt talen in op basis van hun structuur. Sommige talen hebben stemloze en stemhebbende plosieven, sommige alleen stemloze. Welk systeem komt in geen enkele taal voor?</p>",
+          "answers": [
+            {
+              "text": "Alleen stemhebbende plosieven (b, d, ɡ)",
+              "correct": true
+            },
+            {
+              "text": "Alleen stemloze plosieven (p, t, k)",
+              "correct": false
+            },
+            {
+              "text": "Stemloze en stemhebbende plosieven",
+              "correct": false
+            },
+            {
+              "text": "Aan het woordeinde alleen stemloze plosieven",
+              "correct": false
+            }
+          ],
+          "num": 25
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D41V1",
+          "title": "Fonotactiek – fonologische kennis",
+          "cat": "Fonotactiek",
+          "ref": "Zie: week 4, college 6, dia 41",
+          "theory": "<p>Fonologie helpt beschrijven wat sprekers weten over het klanksysteem van hun eigen taal, ook over combinaties die ze nooit gehoord hebben.</p>",
+          "question": "<p>Engelse sprekers vinden zowel *gmeif als *gdeif onmogelijk, maar gdeif vinden ze nog erger. Geen van beide clusters komt in het Engels voor. Wat laat dit zien?</p>",
+          "answers": [
+            {
+              "text": "Sprekers hebben fonologische kennis die verder gaat dan de woorden die ze kennen.",
+              "correct": true
+            },
+            {
+              "text": "Dat [ɡm] wel in het Engels voorkomt.",
+              "correct": false
+            },
+            {
+              "text": "Dat sprekers geen fonotactische kennis hebben.",
+              "correct": false
+            },
+            {
+              "text": "Dat het Engels geen clusters heeft.",
+              "correct": false
+            }
+          ],
+          "num": 26
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D45V1",
+          "title": "Processen – assimilatie",
+          "cat": "Processen",
+          "ref": "Zie: week 4, college 6, dia 45",
+          "theory": "<p>Assimilatie: aangrenzende klanken nemen (een deel van) elkaars kenmerken over. In inpakken [ɪmpɑkə], aanjagen [aːɲjaːxə] en inkopen [ɪŋkoːpə] assimileert de nasaal met de medeklinker erna.</p>",
+          "question": "<p>Herhaling: bij assimilatie gaan buurklanken meer op elkaar lijken. In inkopen hoor je [ɪŋkoːpə] in plaats van [ɪnkoːpə]. Wat gebeurt er met de nasaal?</p>",
+          "answers": [
+            {
+              "text": "Hij neemt de plaats van articulatie (velair) van de [k] over.",
+              "correct": true
+            },
+            {
+              "text": "Hij valt helemaal weg.",
+              "correct": false
+            },
+            {
+              "text": "Hij wordt stemloos.",
+              "correct": false
+            },
+            {
+              "text": "Hij wisselt van plaats met de [k].",
+              "correct": false
+            }
+          ],
+          "num": 27
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D46V1",
+          "title": "Processen – dissimilatie",
+          "cat": "Processen",
+          "ref": "Zie: week 4, college 6, dia 46",
+          "theory": "<p>Dissimilatie: aangrenzende klanken worden zo uitgesproken dat ze minder op elkaar lijken. Dat maakt woord(vorm)en makkelijker te onderscheiden en komt veel voor in taalverandering.</p>",
+          "question": "<p>Bij dissimilatie gaan buurklanken juist minder op elkaar lijken. Waarom zeggen we tovenaar en niet toveraar (vergelijk koper bij kopen)?</p>",
+          "answers": [
+            {
+              "text": "Twee keer [r] kort na elkaar wordt vermeden: dissimilatie.",
+              "correct": true
+            },
+            {
+              "text": "De [r] wordt gekopieerd: assimilatie.",
+              "correct": false
+            },
+            {
+              "text": "Er verdwijnt een lettergreep: deletie.",
+              "correct": false
+            },
+            {
+              "text": "De klinker wordt langer: compensatorische rekking.",
+              "correct": false
+            }
+          ],
+          "num": 28
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D47V1",
+          "title": "Processen – epenthese",
+          "cat": "Processen",
+          "ref": "Zie: week 4, college 6, dia 47",
+          "theory": "<p>Epenthese: er verschijnt een klank. Winschoten [ʋɪnsxotə] → [ʋɪntsxotə], melk → [mɛlək], harp → [hɑrəp]. Maar niet bij elk woord: *[sɔməs], *[hɑrət].</p>",
+          "question": "<p>Bij epenthese verschijnt er een klank die er eerst niet was. In welk voorbeeld zie je epenthese?</p>",
+          "answers": [
+            {
+              "text": "melk <span class=\"ipa\">[mɛlk]</span> → <span class=\"ipa\">[mɛlək]</span>",
+              "correct": true
+            },
+            {
+              "text": "kunststof <span class=\"ipa\">[kʏnststɔf]</span> → <span class=\"ipa\">[kʏnstɔf]</span>",
+              "correct": false
+            },
+            {
+              "text": "inpakken <span class=\"ipa\">[ɪnpɑkə]</span> → <span class=\"ipa\">[ɪmpɑkə]</span>",
+              "correct": false
+            },
+            {
+              "text": "wesp → weps",
+              "correct": false
+            }
+          ],
+          "num": 29
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D50V1",
+          "title": "Processen – deletie",
+          "cat": "Processen",
+          "ref": "Zie: week 4, college 6, dia 50",
+          "theory": "<p>Deletie: Utrecht [ytrɛxt] → [ytrɛx], kunststof → [kʏnstɔf], feestje [festjə] → [feʃə]. Ook kinderen doen het: schaap /sxaːp/ → [xaːp], step /stɛp/ → [tɛp].</p>",
+          "question": "<p>Bij deletie (elisie) verdwijnen klanken die wel in de onderliggende vorm zitten. In welk voorbeeld zie je deletie?</p>",
+          "answers": [
+            {
+              "text": "kunststof <span class=\"ipa\">[kʏnststɔf]</span> → <span class=\"ipa\">[kʏnstɔf]</span>",
+              "correct": true
+            },
+            {
+              "text": "melk <span class=\"ipa\">[mɛlk]</span> → <span class=\"ipa\">[mɛlək]</span>",
+              "correct": false
+            },
+            {
+              "text": "inkopen <span class=\"ipa\">[ɪnkoːpə]</span> → <span class=\"ipa\">[ɪŋkoːpə]</span>",
+              "correct": false
+            },
+            {
+              "text": "aks in plaats van ask",
+              "correct": false
+            }
+          ],
+          "num": 30
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D53V1",
+          "title": "Processen – metathese",
+          "cat": "Processen",
+          "ref": "Zie: week 4, college 6, dia 53",
+          "theory": "<p>Metathese: klanken wisselen van plaats. weps/wesp, Engels aks/ask, Frans l'aréoport voor l'aéroport.</p>",
+          "question": "<p>Bij metathese wisselen klanken van plaats. Welk voorbeeld is metathese?</p>",
+          "answers": [
+            {
+              "text": "weps in plaats van wesp",
+              "correct": true
+            },
+            {
+              "text": "Utrecht <span class=\"ipa\">[ytrɛxt]</span> → <span class=\"ipa\">[ytrɛx]</span>",
+              "correct": false
+            },
+            {
+              "text": "Winschoten <span class=\"ipa\">[ʋɪnsxotə]</span> → <span class=\"ipa\">[ʋɪntsxotə]</span>",
+              "correct": false
+            },
+            {
+              "text": "regen <span class=\"ipa\">[reːxən]</span> → <span class=\"ipa\">[reːŋ]</span>",
+              "correct": false
+            }
+          ],
+          "num": 31
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D54V1",
+          "title": "Processen – fusie",
+          "cat": "Processen",
+          "ref": "Zie: week 4, college 6, dia 54",
+          "theory": "<p>Fusie: de [x] en de [n] (na deletie van de sjwa) fuseren tot een velaire nasaal [ŋ]: regen [reːŋ], tegen [teːŋ].</p>",
+          "question": "<p>Bij fusie worden twee buurklanken één klank, met kenmerken van allebei. Rond Zwolle zeggen mensen [reːŋ] voor regen [reːxən]. Welke twee kenmerken zitten in de [ŋ]?</p>",
+          "answers": [
+            {
+              "text": "Nasaal (van de [n]) en velair (van de [x]).",
+              "correct": true
+            },
+            {
+              "text": "Stemloos (van de [x]) en bilabiaal.",
+              "correct": false
+            },
+            {
+              "text": "Alleen de kenmerken van de [n].",
+              "correct": false
+            },
+            {
+              "text": "Lang (van de [eː]) en nasaal.",
+              "correct": false
+            }
+          ],
+          "num": 32
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D57V1",
+          "title": "Processen – compensatorische rekking",
+          "cat": "Processen",
+          "ref": "Zie: week 4, college 6, dia 57",
+          "theory": "<p>Compensatorische rekking: er valt een klank weg (deletie) en de klinker ervoor wordt ter compensatie langer aangehouden. Ook Brits Engels card [kɑːd] tegenover Amerikaans [kɑɹd].</p>",
+          "question": "<p>In België zegt men [tɛːt] voor tijd ([tɛi̯t] in Nederland): de tweede helft van de tweeklank valt weg, en de [ɛ] wordt langer. Hoe heet dit?</p>",
+          "answers": [
+            {
+              "text": "Compensatorische rekking",
+              "correct": true
+            },
+            {
+              "text": "Epenthese",
+              "correct": false
+            },
+            {
+              "text": "Metathese",
+              "correct": false
+            },
+            {
+              "text": "Dissimilatie",
+              "correct": false
+            }
+          ],
+          "num": 33
+        },
+        {
+          "type": "drag",
+          "code": "KLC6D44V1",
+          "title": "Processen – overzicht",
+          "cat": "Processen",
+          "ref": "Zie: week 4, college 6, dia 44",
+          "theory": "<p>Fonologische processen: assimilatie, dissimilatie, epenthese, deletie, metathese, fusie, reductie en compensatorische rekking.</p>",
+          "question": "Sleep bij elk fonologisch proces wat er gebeurt.",
+          "size": {
+            "width": 900,
+            "height": 651
+          },
+          "bg": "images/KLC6D44V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 26.67,
+              "y": 37.63,
+              "w": 20.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                5
+              ],
+              "label": ""
+            },
+            {
+              "x": 26.67,
+              "y": 47.77,
+              "w": 20.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 26.67,
+              "y": 57.91,
+              "w": 20.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 26.67,
+              "y": 68.05,
+              "w": 20.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 26.67,
+              "y": 78.19,
+              "w": 20.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 26.67,
+              "y": 88.33,
+              "w": 20.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "er komt een klank bij",
+              "x": 2.22,
+              "y": 3.84,
+              "w": 19,
+              "h": 2.6
+            },
+            {
+              "text": "er valt een klank weg",
+              "x": 37.67,
+              "y": 3.84,
+              "w": 19,
+              "h": 2.6
+            },
+            {
+              "text": "twee klanken worden één",
+              "x": 2.22,
+              "y": 13.06,
+              "w": 19,
+              "h": 2.6
+            },
+            {
+              "text": "klanken wisselen van plaats",
+              "x": 37.67,
+              "y": 13.06,
+              "w": 19,
+              "h": 2.6
+            },
+            {
+              "text": "klanken gaan minder op elkaar lijken",
+              "x": 2.22,
+              "y": 22.27,
+              "w": 19,
+              "h": 2.6
+            },
+            {
+              "text": "klanken gaan meer op elkaar lijken",
+              "x": 37.67,
+              "y": 22.27,
+              "w": 19,
+              "h": 2.6
+            }
+          ],
+          "num": 34
+        },
+        {
+          "type": "drag",
+          "code": "KLC6D50V2",
+          "title": "Processen – voorbeelden",
+          "cat": "Processen",
+          "ref": "Zie: week 4, college 6, dia 50",
+          "theory": "<p>Epenthese: harp [hɑrəp], Winschoten [ʋɪntsxotə], Steentilstraat [stenstɪlstrat]. Deletie: Utrecht [ytrɛx], kastje [kɑʃə], kunststof [kʏnstɔf].</p>",
+          "question": "Er komt een klank bij, of er valt er een weg? Sleep elk voorbeeld naar het juiste proces.",
+          "size": {
+            "width": 900,
+            "height": 450
+          },
+          "bg": "images/KLC6D50V2.webp",
+          "hint": "Sleep de voorbeelden naar de vakjes. Op een telefoon kun je ook eerst een voorbeeld en dan een vakje aantikken. Met het toetsenbord: Tab naar een voorbeeld en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.22,
+              "y": 51.11,
+              "w": 25.94,
+              "h": 12.5,
+              "single": false,
+              "correct": [
+                4,
+                3,
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 51.67,
+              "y": 51.11,
+              "w": 25.94,
+              "h": 12.5,
+              "single": false,
+              "correct": [
+                2,
+                5,
+                0
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "kunststof → [kʏnstɔf]",
+              "x": 2.22,
+              "y": 5.56,
+              "w": 16,
+              "h": 2.6
+            },
+            {
+              "text": "Steentilstraat → [stenstɪlstrat]",
+              "x": 32.33,
+              "y": 5.56,
+              "w": 16,
+              "h": 2.6
+            },
+            {
+              "text": "Utrecht → [ytrɛx]",
+              "x": 62.44,
+              "y": 5.56,
+              "w": 16,
+              "h": 2.6
+            },
+            {
+              "text": "Winschoten → [ʋɪntsxotə]",
+              "x": 2.22,
+              "y": 20.0,
+              "w": 16,
+              "h": 2.6
+            },
+            {
+              "text": "harp → [hɑrəp]",
+              "x": 32.33,
+              "y": 20.0,
+              "w": 16,
+              "h": 2.6
+            },
+            {
+              "text": "kastje → [kɑʃə]",
+              "x": 62.44,
+              "y": 20.0,
+              "w": 16,
+              "h": 2.6
+            }
+          ],
+          "num": 35
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D55V1",
+          "title": "Processen – reductie",
+          "cat": "Processen",
+          "ref": "Zie: week 4, college 6, dia 55",
+          "theory": "<p>Reductie = vermindering van duur, grootte of kracht van articulaties (energiebesparing), vooral in onbeklemtoonde lettergrepen. Vocalen worden vaak gereduceerd tot sjwa.</p>",
+          "question": "<p>Een klinker in een onbeklemtoonde lettergreep wordt vaak korter en minder duidelijk, tot een sjwa [ə]. Hoe heet dit proces?</p>",
+          "answers": [
+            {
+              "text": "Reductie",
+              "correct": true
+            },
+            {
+              "text": "Fusie",
+              "correct": false
+            },
+            {
+              "text": "Epenthese",
+              "correct": false
+            },
+            {
+              "text": "Metathese",
+              "correct": false
+            }
+          ],
+          "num": 36
+        },
+        {
+          "type": "mc",
+          "code": "KLC6D57V2",
+          "title": "Processen – compensatorische rekking",
+          "cat": "Processen",
+          "ref": "Zie: week 4, college 6, dia 57",
+          "theory": "<p>De [ɹ] is weggevallen (deletie) in Brits Engels, en om het gat op te vullen wordt de klinker langer gemaakt: compensatorische rekking (ook bear [bɛː]).</p>",
+          "question": "<p>Een Brit zegt card als [kɑːd], een Amerikaan als [kɑɹd]. Welke twee processen zie je bij de Brit?</p>",
+          "answers": [
+            {
+              "text": "Deletie van de [ɹ] en compensatorische rekking van de klinker",
+              "correct": true
+            },
+            {
+              "text": "Epenthese en metathese",
+              "correct": false
+            },
+            {
+              "text": "Assimilatie en fusie",
+              "correct": false
+            },
+            {
+              "text": "Alleen reductie",
+              "correct": false
+            }
+          ],
+          "num": 37
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": "College 7",
+      "week": "Week 4 · hoorcollege 6",
+      "sub": "Fonologische regels, features en syllabes",
+      "items": [
+        {
+          "type": "drag",
+          "code": "KLC7D9V1",
+          "title": "Geschiedenis – fonologie door de tijd",
+          "cat": "Geschiedenis",
+          "ref": "Zie: week 4, college 7, dia 9",
+          "theory": "<p>Pāṇini schreef rond 350 v.Chr. een van de eerste grammatica's van het Sanskriet. De Praagse school (Jakobson, Trubetzkoy) beschreef als eerste fonemen en kenmerkende eigenschappen. Chomsky & Halle werkten in The Sound Pattern of English (SPE, 1968) het klanksysteem van het Engels uit volgens de generatieve grammatica.</p>",
+          "question": "De fonologie heeft een lange geschiedenis. Sleep bij elke naam waarmee die bekend is.",
+          "size": {
+            "width": 900,
+            "height": 393
+          },
+          "bg": "images/KLC7D9V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 40.0,
+              "y": 47.07,
+              "w": 21.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 40.0,
+              "y": 63.87,
+              "w": 21.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 40.0,
+              "y": 80.66,
+              "w": 21.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "fonemen en kenmerken (features)",
+              "x": 2.22,
+              "y": 6.36,
+              "w": 20,
+              "h": 2.6
+            },
+            {
+              "text": "The Sound Pattern of English",
+              "x": 39.44,
+              "y": 6.36,
+              "w": 20,
+              "h": 2.6
+            },
+            {
+              "text": "grammatica van het Sanskriet",
+              "x": 2.22,
+              "y": 21.63,
+              "w": 20,
+              "h": 2.6
+            }
+          ],
+          "num": 1
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D8V1",
+          "title": "Geschiedenis – Praagse school",
+          "cat": "Geschiedenis",
+          "ref": "Zie: week 4, college 7, dia 8",
+          "theory": "<p>De Praagse school combineerde structuralisme met functionalisme. Twee fonemen onderscheiden zich van elkaar op basis van een verschil in ten minste één feature.</p>",
+          "question": "<p>Volgens de Praagse school bestaat elk foneem uit verschillende kenmerken (features). Wanneer zijn twee klanken dan twee verschillende fonemen?</p>",
+          "answers": [
+            {
+              "text": "Als ze in ten minste één feature verschillen.",
+              "correct": true
+            },
+            {
+              "text": "Als ze in alle features verschillen.",
+              "correct": false
+            },
+            {
+              "text": "Als ze in dezelfde taal voorkomen.",
+              "correct": false
+            },
+            {
+              "text": "Als ze dezelfde plaats van articulatie hebben.",
+              "correct": false
+            }
+          ],
+          "num": 2
+        },
+        {
+          "type": "drag",
+          "code": "KLC7D10V1",
+          "title": "Geschiedenis – principles and parameters",
+          "cat": "Geschiedenis",
+          "ref": "Zie: week 4, college 7, dia 10",
+          "theory": "<p>Generatieve grammatica: sommige aspecten van taal zijn aangeboren (Universele Grammatica). Alle talen hebben syllabes = principle; wat als syllabe geaccepteerd wordt, verschilt = parameter.</p>",
+          "question": "De generatieve grammatica zegt: sommige aspecten van taal zijn universeel (principle), andere hebben per taal een eigen instelling (parameter). Sleep bij elke uitspraak wat het is.",
+          "size": {
+            "width": 900,
+            "height": 267
+          },
+          "bg": "images/KLC7D10V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 66.67,
+              "y": 46.82,
+              "w": 11.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 66.67,
+              "y": 71.54,
+              "w": 11.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "parameter",
+              "x": 2.22,
+              "y": 9.36,
+              "w": 10,
+              "h": 2.6
+            },
+            {
+              "text": "principle",
+              "x": 21.67,
+              "y": 9.36,
+              "w": 10,
+              "h": 2.6
+            }
+          ],
+          "num": 3
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D12V1",
+          "title": "Geschiedenis – parsimonie",
+          "cat": "Geschiedenis",
+          "ref": "Zie: week 4, college 7, dia 12",
+          "theory": "<p>Parsimonie: grammaticale regels zo beknopt en algemeen toepasbaar mogelijk. Eén regel die een hele groep klanken dekt, is beter dan een lijst losse gevallen.</p>",
+          "question": "<p>Volgens het principe van parsimonie moet een regel zo beknopt en algemeen mogelijk zijn. Welke regel is dus het best?</p>",
+          "answers": [
+            {
+              "text": "[n] wordt bilabiaal vóór een bilabiaal.",
+              "correct": true
+            },
+            {
+              "text": "[n] wordt [m] vóór [p], [n] wordt [m] vóór [b], [n] wordt [m] vóór [m].",
+              "correct": false
+            },
+            {
+              "text": "[n] wordt [m] in het woord inpakken.",
+              "correct": false
+            },
+            {
+              "text": "[n] wordt soms [m].",
+              "correct": false
+            }
+          ],
+          "num": 4
+        },
+        {
+          "type": "drag",
+          "code": "KLC7D13V1",
+          "title": "Regels – onderliggend en gerealiseerd",
+          "cat": "Regels",
+          "ref": "Zie: week 4, college 7, dia 13",
+          "theory": "<p>Onderliggende representaties (fonemen) zijn uniek en constant: /hɔnd/, /hɔnd/ + /ən/. Gerealiseerde vormen (allofonen) zijn variabel en geconditioneerd: [hɔnt], [hɔndən].</p>",
+          "question": "Hond zeg je als [hɔnt], maar honden als [hɔndən]. Fonologen nemen aan dat er één vaste onderliggende vorm is, die soms anders wordt uitgesproken. Sleep bij elk begrip het goede voorbeeld.",
+          "size": {
+            "width": 900,
+            "height": 267
+          },
+          "bg": "images/KLC7D13V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 54.44,
+              "y": 46.82,
+              "w": 9.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 54.44,
+              "y": 71.54,
+              "w": 9.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "[hɔnt]",
+              "x": 2.22,
+              "y": 9.36,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "/hɔnd/",
+              "x": 18.11,
+              "y": 9.36,
+              "w": 8,
+              "h": 2.6
+            }
+          ],
+          "num": 5
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D14V1",
+          "title": "Regels – alternatie",
+          "cat": "Regels",
+          "ref": "Zie: week 4, college 7, dia 14",
+          "theory": "<p>Final devoicing (eindklankverscherping): /d/ → [t] aan het eind van een lettergreep: [hɔnt], [hɔntskɔp], maar [hɔndən].</p>",
+          "question": "<p>In hond hoor je [t], in honden [d]. De klank wisselt dus met de omgeving (alternatie). Waar wordt de /d/ een [t]?</p>",
+          "answers": [
+            {
+              "text": "Aan het eind van een lettergreep",
+              "correct": true
+            },
+            {
+              "text": "Aan het begin van een woord",
+              "correct": false
+            },
+            {
+              "text": "Vóór een klinker",
+              "correct": false
+            },
+            {
+              "text": "Tussen twee klinkers",
+              "correct": false
+            }
+          ],
+          "num": 6
+        },
+        {
+          "type": "drag",
+          "code": "KLC7D16V1",
+          "title": "Regels – notatie",
+          "cat": "Regels",
+          "ref": "Zie: week 4, college 7, dia 16",
+          "theory": "<p>A → B / C __ D: A wordt B in de context van (/) C ervoor en D erna. Het streepje __ is de plek waar B wordt gerealiseerd. A tussen schuine strepen, B tussen vierkante haken.</p>",
+          "question": "Een fonologische regel schrijf je als A → B / C __ D. Sleep bij elk onderdeel wat het betekent.",
+          "size": {
+            "width": 900,
+            "height": 585
+          },
+          "bg": "images/KLC7D16V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 8.89,
+              "y": 41.88,
+              "w": 25.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 8.89,
+              "y": 53.16,
+              "w": 25.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 8.89,
+              "y": 64.44,
+              "w": 25.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 8.89,
+              "y": 75.73,
+              "w": 25.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 8.89,
+              "y": 87.01,
+              "w": 25.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "in de context van",
+              "x": 2.22,
+              "y": 4.27,
+              "w": 24,
+              "h": 2.6
+            },
+            {
+              "text": "de allofoon (gerealiseerde vorm)",
+              "x": 46.56,
+              "y": 4.27,
+              "w": 24,
+              "h": 2.6
+            },
+            {
+              "text": "de klank erna",
+              "x": 2.22,
+              "y": 14.53,
+              "w": 24,
+              "h": 2.6
+            },
+            {
+              "text": "het foneem (onderliggende representatie)",
+              "x": 46.56,
+              "y": 14.53,
+              "w": 24,
+              "h": 2.6
+            },
+            {
+              "text": "de klank ervoor",
+              "x": 2.22,
+              "y": 24.79,
+              "w": 24,
+              "h": 2.6
+            }
+          ],
+          "num": 7
+        },
+        {
+          "type": "drag",
+          "code": "KLC7D16V2",
+          "title": "Regels – grenssymbolen",
+          "cat": "Regels",
+          "ref": "Zie: week 4, college 7, dia 16",
+          "theory": "<p># = woordgrens, $ = lettergreepgrens, + = morfeemgrens.</p>",
+          "question": "In regels gebruik je symbolen voor grenzen. Sleep bij elk symbool de goede grens.",
+          "size": {
+            "width": 900,
+            "height": 333
+          },
+          "bg": "images/KLC7D16V2.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 8.89,
+              "y": 37.54,
+              "w": 13.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 8.89,
+              "y": 57.36,
+              "w": 13.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 8.89,
+              "y": 77.18,
+              "w": 13.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "lettergreepgrens",
+              "x": 2.22,
+              "y": 7.51,
+              "w": 12,
+              "h": 2.6
+            },
+            {
+              "text": "woordgrens",
+              "x": 25.22,
+              "y": 7.51,
+              "w": 12,
+              "h": 2.6
+            },
+            {
+              "text": "morfeemgrens",
+              "x": 48.22,
+              "y": 7.51,
+              "w": 12,
+              "h": 2.6
+            }
+          ],
+          "num": 8
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D17V1",
+          "title": "Regels – regel schrijven",
+          "cat": "Regels",
+          "ref": "Zie: week 4, college 7, dia 17",
+          "theory": "<p>/d/ → [t] / __ $: het foneem /d/ wordt gerealiseerd als [t] vlak vóór een lettergreepgrens.</p>",
+          "question": "<p>Je weet: A → B / C __ D, en $ = lettergreepgrens. Hoe schrijf je \"een /d/ wordt een [t] aan het einde van een lettergreep\"?</p>",
+          "answers": [
+            {
+              "text": "/d/ → [t] / __ $",
+              "correct": true
+            },
+            {
+              "text": "/d/ → [t] / $ __",
+              "correct": false
+            },
+            {
+              "text": "[t] → /d/ / __ $",
+              "correct": false
+            },
+            {
+              "text": "/t/ → [d] / __ $",
+              "correct": false
+            }
+          ],
+          "num": 9
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D17V2",
+          "title": "Regels – regel lezen",
+          "cat": "Regels",
+          "ref": "Zie: week 4, college 7, dia 17",
+          "theory": "<p>Het streepje staat vóór de i: de /k/ staat vóór de [i]. Stond er / i __, dan was het na een [i].</p>",
+          "question": "<p>Wat betekent de regel /k/ → [c] / __ i ?</p>",
+          "answers": [
+            {
+              "text": "Een /k/ wordt een [c] vóór een [i].",
+              "correct": true
+            },
+            {
+              "text": "Een /k/ wordt een [c] na een [i].",
+              "correct": false
+            },
+            {
+              "text": "Een [c] wordt een /k/ vóór een [i].",
+              "correct": false
+            },
+            {
+              "text": "Een /k/ wordt een [i].",
+              "correct": false
+            }
+          ],
+          "num": 10
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D18V1",
+          "title": "Regels – nulhypothese",
+          "cat": "Regels",
+          "ref": "Zie: week 4, college 7, dia 18",
+          "theory": "<p>Productieve allomorfie: je past fonologische veranderingen ook toe op nieuwe woorden (verkleinwoorden van onbekende woorden). Dus moeten er regels zijn.</p>",
+          "question": "<p>Volgens de nulhypothese komt elke uitspraak rechtstreeks uit het lexicon, zonder regels. Welk argument pleit tegen die hypothese?</p>",
+          "answers": [
+            {
+              "text": "Je kunt een verkleinwoord maken van een woord dat je nog nooit hebt gehoord.",
+              "correct": true
+            },
+            {
+              "text": "Woorden hebben altijd maar één uitspraak.",
+              "correct": false
+            },
+            {
+              "text": "Kinderen leren alle woorden los uit hun hoofd.",
+              "correct": false
+            },
+            {
+              "text": "Het lexicon is heel groot.",
+              "correct": false
+            }
+          ],
+          "num": 11
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D22V1",
+          "title": "Regels – korter maken",
+          "cat": "Regels",
+          "ref": "Zie: week 4, college 7, dia 22",
+          "theory": "<p>/ʁ/ → [χ] na een stemloze consonant (C[−voice]); in alle andere gevallen blijft het [ʁ]. Die regel is korter en efficiënter.</p>",
+          "question": "<p>Frans: [kχi], [tχi] maar [ʁi], [ɡʁi]. Je kunt schrijven: /ʁ/ → [χ] / k __ en /ʁ/ → [χ] / t __. Welke ene regel is korter en vat beide samen?</p>",
+          "answers": [
+            {
+              "text": "/ʁ/ → [χ] / C[−voice] __",
+              "correct": true
+            },
+            {
+              "text": "/ʁ/ → [χ] / __ i",
+              "correct": false
+            },
+            {
+              "text": "/ʁ/ → [χ] / # __",
+              "correct": false
+            },
+            {
+              "text": "/χ/ → [ʁ] / C[+voice] __",
+              "correct": false
+            }
+          ],
+          "num": 12
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D23V1",
+          "title": "Features – features",
+          "cat": "Features",
+          "ref": "Zie: week 4, college 7, dia 23",
+          "theory": "<p>Fonemen zijn bundeltjes van distinctieve kenmerken (features). Features zijn binaire distincties: [+voice] b, d, z, ʁ; [−voice] p, t, s, χ.</p>",
+          "question": "<p>In de vorige regel gebruikte je [−voice] voor \"stemloos\". Zo'n kenmerk heet een feature. Features zijn binair. Wat betekent dat?</p>",
+          "answers": [
+            {
+              "text": "Een klank heeft het kenmerk (+) of niet (−).",
+              "correct": true
+            },
+            {
+              "text": "Een klank heeft altijd twee features.",
+              "correct": false
+            },
+            {
+              "text": "Een feature heeft een waarde van 1 tot 10.",
+              "correct": false
+            },
+            {
+              "text": "Features gelden alleen voor klinkers.",
+              "correct": false
+            }
+          ],
+          "num": 13
+        },
+        {
+          "type": "blanks",
+          "code": "KLC7D25V1",
+          "title": "Features – natuurlijke klassen",
+          "cat": "Features",
+          "ref": "Zie: week 4, college 7, dia 25",
+          "theory": "<p>Natuurlijke klassen zijn groepen fonemen die dezelfde processen ondergaan, bepaald door de features die ze delen. Je hebt dus weinig features nodig om een klasse te beschrijven.</p>",
+          "question": "<p>Vul het ontbrekende woord in.</p>",
+          "segs": [
+            {
+              "text": "[m], [n] en [ŋ] delen het feature [+nasal] en doen mee aan dezelfde processen. Zo'n groep heet een natuurlijke "
+            },
+            {
+              "blank": [
+                "klasse",
+                "klassen"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ],
+          "correct": "klasse",
+          "image": null,
+          "alt": "",
+          "num": 14
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D31V1",
+          "title": "Features – welke feature",
+          "cat": "Features",
+          "ref": "Zie: week 4, college 7, dia 31",
+          "theory": "<p>/s/ kun je aanhouden (sssss), /t/ niet: /s/ is [+continuant], /t/ [−continuant]. Beide zijn stemloos, niet nasaal en geen sonorant.</p>",
+          "question": "<p>Het feature [±continuant] vraagt: kun je de klank verlengd uitspreken? Welk feature onderscheidt /s/ van /t/?</p>",
+          "answers": [
+            {
+              "text": "[±continuant]",
+              "correct": true
+            },
+            {
+              "text": "[±voice]",
+              "correct": false
+            },
+            {
+              "text": "[±nasal]",
+              "correct": false
+            },
+            {
+              "text": "[±sonorant]",
+              "correct": false
+            }
+          ],
+          "num": 15
+        },
+        {
+          "type": "drag",
+          "code": "KLC7D31V2",
+          "title": "Features – welke feature",
+          "cat": "Features",
+          "ref": "Zie: week 4, college 7, dia 31",
+          "theory": "<p>[±voice] /t/–/d/; [±nasal] /s/–/n/; [±sonorant] /t/–/l/; [±coronal] /s/–/f/; [±anterior] /t/–/k/; [±continuant] /s/–/t/.</p>",
+          "question": "Elk paar is het voorbeeld bij één feature; de vraag tussen haakjes zegt waar dat feature over gaat. Sleep bij elk paar het feature.",
+          "size": {
+            "width": 900,
+            "height": 525
+          },
+          "bg": "images/KLC7D31V2.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 54.44,
+              "y": 35.24,
+              "w": 11.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 54.44,
+              "y": 47.81,
+              "w": 11.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 54.44,
+              "y": 60.38,
+              "w": 11.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 54.44,
+              "y": 72.95,
+              "w": 11.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 54.44,
+              "y": 85.52,
+              "w": 11.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "[±anterior]",
+              "x": 2.22,
+              "y": 4.76,
+              "w": 10,
+              "h": 2.6
+            },
+            {
+              "text": "[±voice]",
+              "x": 21.67,
+              "y": 4.76,
+              "w": 10,
+              "h": 2.6
+            },
+            {
+              "text": "[±nasal]",
+              "x": 41.11,
+              "y": 4.76,
+              "w": 10,
+              "h": 2.6
+            },
+            {
+              "text": "[±sonorant]",
+              "x": 60.56,
+              "y": 4.76,
+              "w": 10,
+              "h": 2.6
+            },
+            {
+              "text": "[±coronal]",
+              "x": 2.22,
+              "y": 16.19,
+              "w": 10,
+              "h": 2.6
+            }
+          ],
+          "num": 16
+        },
+        {
+          "type": "drag",
+          "code": "KLC7D28V1",
+          "title": "Features – klinkerkenmerken",
+          "cat": "Features",
+          "ref": "Zie: week 4, college 7, dia 28",
+          "theory": "<p>/i/ [+high, −low]; /a/ [+low, −high]; /e/ [−high, −low]. /y/ [−back], /u/ [+back]. /e/ [+tense], /ɛ/ [−tense]. /i/ [−round], /y/ [+round].</p>",
+          "question": "Klinkers beschrijf je met [±high], [±low], [±back], [±round] en [±tense]. Sleep bij elk paar het feature waarin ze verschillen.",
+          "size": {
+            "width": 900,
+            "height": 399
+          },
+          "bg": "images/KLC7D28V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 18.89,
+              "y": 31.33,
+              "w": 10.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 18.89,
+              "y": 47.87,
+              "w": 10.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 18.89,
+              "y": 64.41,
+              "w": 10.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 18.89,
+              "y": 80.95,
+              "w": 10.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "[±back]",
+              "x": 2.22,
+              "y": 6.27,
+              "w": 9,
+              "h": 2.6
+            },
+            {
+              "text": "[±round]",
+              "x": 19.89,
+              "y": 6.27,
+              "w": 9,
+              "h": 2.6
+            },
+            {
+              "text": "[±high]",
+              "x": 37.56,
+              "y": 6.27,
+              "w": 9,
+              "h": 2.6
+            },
+            {
+              "text": "[±tense]",
+              "x": 55.22,
+              "y": 6.27,
+              "w": 9,
+              "h": 2.6
+            }
+          ],
+          "num": 17
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D28V2",
+          "title": "Features – tense en lax",
+          "cat": "Features",
+          "ref": "Zie: week 4, college 7, dia 28",
+          "theory": "<p>Tense/lax: tense klinkers hebben vaak een langere duur en extremere formanten (meer muscular tension): beet/bet, biet/bit.</p>",
+          "question": "<p>Tense klinkers worden met meer spierspanning gemaakt dan lax klinkers. Wat is daarom vaak waar voor tense klinkers, zoals /e/ in beet?</p>",
+          "answers": [
+            {
+              "text": "Ze duren langer en hebben extremere formanten.",
+              "correct": true
+            },
+            {
+              "text": "Ze zijn altijd stemloos.",
+              "correct": false
+            },
+            {
+              "text": "Ze zijn korter en hebben minder duidelijke formanten.",
+              "correct": false
+            },
+            {
+              "text": "Ze komen alleen in onbeklemtoonde lettergrepen voor.",
+              "correct": false
+            }
+          ],
+          "num": 18
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D29V1",
+          "title": "Features – syllabisch",
+          "cat": "Features",
+          "ref": "Zie: week 4, college 7, dia 29",
+          "theory": "<p>[syllabic]: klinkers en soms medeklinkers die een syllabische rol vervullen, zoals syllabische nasalen ([koːpm̩]). [obstruent]: consonanten met een hoge graad van afsluiting (plosieven helemaal, fricatieven bijna).</p>",
+          "question": "<p>In het Gronings klinkt kopen als [koːpm̩]: de [m] vormt zelf een lettergreep, zonder klinker. Welk feature heeft die [m] dan?</p>",
+          "answers": [
+            {
+              "text": "[+syllabic]",
+              "correct": true
+            },
+            {
+              "text": "[−sonorant]",
+              "correct": false
+            },
+            {
+              "text": "[+obstruent]",
+              "correct": false
+            },
+            {
+              "text": "[−voice]",
+              "correct": false
+            }
+          ],
+          "num": 19
+        },
+        {
+          "type": "drag",
+          "code": "KLC7D35V1",
+          "title": "Features – class features",
+          "cat": "Features",
+          "ref": "Zie: week 4, college 7, dia 35",
+          "theory": "<p>Obstruenten: − + −. Sonoranten: − + +. Glijklanken: − − +. Klinkers: + − +. Alleen klinkers zijn [+syllabic]; alleen obstruenten zijn [−sonorant].</p>",
+          "question": "Met drie features ([±syllabic], [±consonant], [±sonorant]) deel je alle klanken in vier klassen in. Sleep bij elke combinatie de klasse.",
+          "size": {
+            "width": 900,
+            "height": 459
+          },
+          "bg": "images/KLC7D35V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 54.44,
+              "y": 40.31,
+              "w": 15.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 54.44,
+              "y": 54.68,
+              "w": 15.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 54.44,
+              "y": 69.06,
+              "w": 15.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 54.44,
+              "y": 83.44,
+              "w": 15.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "klinkers (a, i, u)",
+              "x": 2.22,
+              "y": 5.45,
+              "w": 14,
+              "h": 2.6
+            },
+            {
+              "text": "glijklanken (j, w)",
+              "x": 28.78,
+              "y": 5.45,
+              "w": 14,
+              "h": 2.6
+            },
+            {
+              "text": "obstruenten (p, b, s, z)",
+              "x": 55.33,
+              "y": 5.45,
+              "w": 14,
+              "h": 2.6
+            },
+            {
+              "text": "sonoranten (m, n, r)",
+              "x": 2.22,
+              "y": 18.52,
+              "w": 14,
+              "h": 2.6
+            }
+          ],
+          "num": 20
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D36V1",
+          "title": "Features – final devoicing",
+          "cat": "Features",
+          "ref": "Zie: week 4, college 7, dia 36",
+          "theory": "<p>Alleen obstruenten ([−sonorant]) worden stemloos aan het eind van een lettergreep; sonoranten zoals [m] en [w] niet. Met het feature [sonorant] wordt de regel algemeen. Je ziet hem ook in hebzucht.</p>",
+          "question": "<p>Final devoicing: hond [hɔnt], huis [hœy̑s], rib [rɪp], schroef [sxruf]. Maar lam blijft [lɑm] en geeuw [ɣeːu̯]. Welke regel beschrijft dit het best?</p>",
+          "answers": [
+            {
+              "text": "[−sonorant] → [−voice] / __ $",
+              "correct": true
+            },
+            {
+              "text": "[+sonorant] → [−voice] / __ $",
+              "correct": false
+            },
+            {
+              "text": "/d/ → [t] / __ $",
+              "correct": false
+            },
+            {
+              "text": "[+voice] → [−voice] / $ __",
+              "correct": false
+            }
+          ],
+          "num": 21
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D40V1",
+          "title": "Features – plaats",
+          "cat": "Features",
+          "ref": "Zie: week 4, college 7, dia 40",
+          "theory": "<p>Labiaal /p, b, f, v/; alveolair /t, d, s, z/; palataal /c, ɟ, ʃ, ʒ/; velair /k, ɡ, x, ɣ/.</p>",
+          "question": "<p>Fonologen groeperen klanken ook op plaats. Bij welke groep horen /p/, /b/, /f/ en /v/?</p>",
+          "answers": [
+            {
+              "text": "labiaal",
+              "correct": true
+            },
+            {
+              "text": "alveolair",
+              "correct": false
+            },
+            {
+              "text": "palataal",
+              "correct": false
+            },
+            {
+              "text": "velair",
+              "correct": false
+            }
+          ],
+          "num": 22
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D42V1",
+          "title": "Features – oefening",
+          "cat": "Features",
+          "ref": "Zie: week 4, college 7, dia 42",
+          "theory": "<p>Een stemloze klank wordt stemhebbend vóór een stemhebbende consonant: regressieve assimilatie van stem (ijsbeer, zakdoek, voetbal). Vóór [p] gebeurt het niet: [vutpɑt].</p>",
+          "question": "<p>Kijk: /ɛi̯sbeːr/ → [ɛi̯zbeːr], /zɑkduk/ → [zɑɡduk], /vutbɑl/ → [vudbɑl], maar /vutpɑd/ → [vutpɑt]. Welke regel past?</p>",
+          "answers": [
+            {
+              "text": "[−voice] → [+voice] / __ C[+voice]",
+              "correct": true
+            },
+            {
+              "text": "[+voice] → [−voice] / __ C[+voice]",
+              "correct": false
+            },
+            {
+              "text": "[−voice] → [+voice] / C[+voice] __",
+              "correct": false
+            },
+            {
+              "text": "/t/ → [d] / __ $",
+              "correct": false
+            }
+          ],
+          "num": 23
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D41V1",
+          "title": "Features – -er en -aar",
+          "cat": "Features",
+          "ref": "Zie: week 4, college 7, dia 41",
+          "theory": "<p>-aar na een sjwa gevolgd door een sonorante coronale consonant (l, n, r): reken-aar, handel-aar, woeker-aar. Anders -er: zanik-er, balsem-er.</p>",
+          "question": "<p>Rekenaar, handelaar, woekeraar, maar zaniker, bezemer. De regel is: /ər/ → [aːr] / ə [+sonorant, +consonantal, +coronal] + __. Wanneer krijg je dus -aar?</p>",
+          "answers": [
+            {
+              "text": "Als de stam eindigt op sjwa + l, n of r.",
+              "correct": true
+            },
+            {
+              "text": "Als de stam eindigt op een klinker.",
+              "correct": false
+            },
+            {
+              "text": "Als de stam eindigt op een stemloze consonant.",
+              "correct": false
+            },
+            {
+              "text": "Altijd bij lange woorden.",
+              "correct": false
+            }
+          ],
+          "num": 24
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D46V1",
+          "title": "Syllaben – definitie",
+          "cat": "Syllaben",
+          "ref": "Zie: week 4, college 7, dia 46",
+          "theory": "<p>Lastige gevallen: little [lɪɾɫ̩] en Gronings kopen [koːpm̩], met een syllabische medeklinker. Sprekers van het Slovaaks horen prst zelfs als 1 lettergreep.</p>",
+          "question": "<p>Een lettergreep (syllabe) voelt intuïtief, maar een definitie is lastig. Een typische fonetische verklaring is \"mond open, mond dicht\". Waarom werkt die niet voor Engels little [lɪɾɫ̩]?</p>",
+          "answers": [
+            {
+              "text": "De tweede lettergreep heeft geen klinker: de [ɫ̩] is syllabisch.",
+              "correct": true
+            },
+            {
+              "text": "Omdat little maar één lettergreep heeft.",
+              "correct": false
+            },
+            {
+              "text": "Omdat de mond bij [ɪ] dicht is.",
+              "correct": false
+            },
+            {
+              "text": "Omdat het Engels geen lettergrepen heeft.",
+              "correct": false
+            }
+          ],
+          "num": 25
+        },
+        {
+          "type": "card",
+          "code": "KLC7D48V1",
+          "title": "Syllaben – sonoriteit",
+          "cat": "Syllaben",
+          "ref": "Zie: week 4, college 7, dia 48",
+          "theory": "<p>Sonority hierarchy: obstruenten {p, z} < nasalen {n, m} < liquidae {l, r} < glijklanken {j, w} < klinkers {i, u}. Plosieven, fricatieven en affricaten vallen onder de obstruenten.</p>",
+          "front": "<p>Welke klasse ontbreekt in de sonoriteitsschaal?</p><p>Van minst naar meest sonoor:<br><b>[…]</b> – nasalen – liquidae – glijklanken – klinkers</p>",
+          "back": "<p><b>obstruenten</b> – nasalen – liquidae – glijklanken – klinkers</p>",
+          "image": null,
+          "alt": "",
+          "clz": {
+            "q": "Welke klasse ontbreekt in de sonoriteitsschaal?",
+            "label": "Van minst naar meest sonoor",
+            "parts": [
+              "obstruenten",
+              "nasalen",
+              "liquidae",
+              "glijklanken",
+              "klinkers"
+            ],
+            "hide": 0,
+            "opt": []
+          },
+          "num": 26
+        },
+        {
+          "type": "card",
+          "code": "KLC7D48V2",
+          "title": "Syllaben – sonoriteit",
+          "cat": "Syllaben",
+          "ref": "Zie: week 4, college 7, dia 48",
+          "theory": "<p>Sonority hierarchy: obstruenten {p, z} < nasalen {n, m} < liquidae {l, r} < glijklanken {j, w} < klinkers {i, u}. Plosieven, fricatieven en affricaten vallen onder de obstruenten.</p>",
+          "front": "<p>Welke klasse ontbreekt in de sonoriteitsschaal?</p><p>Van minst naar meest sonoor:<br>obstruenten – <b>[…]</b> – liquidae – glijklanken – klinkers</p>",
+          "back": "<p>obstruenten – <b>nasalen</b> – liquidae – glijklanken – klinkers</p>",
+          "image": null,
+          "alt": "",
+          "clz": {
+            "q": "Welke klasse ontbreekt in de sonoriteitsschaal?",
+            "label": "Van minst naar meest sonoor",
+            "parts": [
+              "obstruenten",
+              "nasalen",
+              "liquidae",
+              "glijklanken",
+              "klinkers"
+            ],
+            "hide": 1,
+            "opt": []
+          },
+          "num": 27
+        },
+        {
+          "type": "card",
+          "code": "KLC7D48V3",
+          "title": "Syllaben – sonoriteit",
+          "cat": "Syllaben",
+          "ref": "Zie: week 4, college 7, dia 48",
+          "theory": "<p>Sonority hierarchy: obstruenten {p, z} < nasalen {n, m} < liquidae {l, r} < glijklanken {j, w} < klinkers {i, u}. Plosieven, fricatieven en affricaten vallen onder de obstruenten.</p>",
+          "front": "<p>Welke klasse ontbreekt in de sonoriteitsschaal?</p><p>Van minst naar meest sonoor:<br>obstruenten – nasalen – <b>[…]</b> – glijklanken – klinkers</p>",
+          "back": "<p>obstruenten – nasalen – <b>liquidae</b> – glijklanken – klinkers</p>",
+          "image": null,
+          "alt": "",
+          "clz": {
+            "q": "Welke klasse ontbreekt in de sonoriteitsschaal?",
+            "label": "Van minst naar meest sonoor",
+            "parts": [
+              "obstruenten",
+              "nasalen",
+              "liquidae",
+              "glijklanken",
+              "klinkers"
+            ],
+            "hide": 2,
+            "opt": []
+          },
+          "num": 28
+        },
+        {
+          "type": "card",
+          "code": "KLC7D48V4",
+          "title": "Syllaben – sonoriteit",
+          "cat": "Syllaben",
+          "ref": "Zie: week 4, college 7, dia 48",
+          "theory": "<p>Sonority hierarchy: obstruenten {p, z} < nasalen {n, m} < liquidae {l, r} < glijklanken {j, w} < klinkers {i, u}. Plosieven, fricatieven en affricaten vallen onder de obstruenten.</p>",
+          "front": "<p>Welke klasse ontbreekt in de sonoriteitsschaal?</p><p>Van minst naar meest sonoor:<br>obstruenten – nasalen – liquidae – <b>[…]</b> – klinkers</p>",
+          "back": "<p>obstruenten – nasalen – liquidae – <b>glijklanken</b> – klinkers</p>",
+          "image": null,
+          "alt": "",
+          "clz": {
+            "q": "Welke klasse ontbreekt in de sonoriteitsschaal?",
+            "label": "Van minst naar meest sonoor",
+            "parts": [
+              "obstruenten",
+              "nasalen",
+              "liquidae",
+              "glijklanken",
+              "klinkers"
+            ],
+            "hide": 3,
+            "opt": []
+          },
+          "num": 29
+        },
+        {
+          "type": "card",
+          "code": "KLC7D48V5",
+          "title": "Syllaben – sonoriteit",
+          "cat": "Syllaben",
+          "ref": "Zie: week 4, college 7, dia 48",
+          "theory": "<p>Sonority hierarchy: obstruenten {p, z} < nasalen {n, m} < liquidae {l, r} < glijklanken {j, w} < klinkers {i, u}. Plosieven, fricatieven en affricaten vallen onder de obstruenten.</p>",
+          "front": "<p>Welke klasse ontbreekt in de sonoriteitsschaal?</p><p>Van minst naar meest sonoor:<br>obstruenten – nasalen – liquidae – glijklanken – <b>[…]</b></p>",
+          "back": "<p>obstruenten – nasalen – liquidae – glijklanken – <b>klinkers</b></p>",
+          "image": null,
+          "alt": "",
+          "clz": {
+            "q": "Welke klasse ontbreekt in de sonoriteitsschaal?",
+            "label": "Van minst naar meest sonoor",
+            "parts": [
+              "obstruenten",
+              "nasalen",
+              "liquidae",
+              "glijklanken",
+              "klinkers"
+            ],
+            "hide": 4,
+            "opt": []
+          },
+          "num": 30
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D53V1",
+          "title": "Syllaben – sonoriteitspiek",
+          "cat": "Syllaben",
+          "ref": "Zie: week 4, college 7, dia 53",
+          "theory": "<p>Een syllabe is opgebouwd rond een sonoriteitspiek: naar de piek toe stijgt de sonoriteit, erna daalt hij. De piek is bijna altijd een klinker.</p>",
+          "question": "<p>In [brɑnt] stijgt de sonoriteit van [b] naar [r] naar [ɑ] en daalt dan via [n] naar [t]. Welke klank is de piek, de kern van de lettergreep?</p>",
+          "answers": [
+            {
+              "text": "<span class=\"ipa\">[ɑ]</span>",
+              "correct": true
+            },
+            {
+              "text": "<span class=\"ipa\">[b]</span>",
+              "correct": false
+            },
+            {
+              "text": "<span class=\"ipa\">[r]</span>",
+              "correct": false
+            },
+            {
+              "text": "<span class=\"ipa\">[n]</span>",
+              "correct": false
+            }
+          ],
+          "num": 31
+        },
+        {
+          "type": "drag",
+          "code": "KLC7D55V1",
+          "title": "Syllaben – onderdelen",
+          "cat": "Syllaben",
+          "ref": "Zie: week 4, college 7, dia 55",
+          "theory": "<p>Syllabe (σ) = onset + rijm; rijm = nucleus + coda. Alleen de nucleus is verplicht; onset en coda zijn optioneel. Welke klanken een onset of coda mogen vormen, verschilt per taal (fonotactiek).</p>",
+          "question": "De piek heet de nucleus (kern). Sleep bij elk onderdeel van de syllabe [kɑt] wat het is.",
+          "size": {
+            "width": 900,
+            "height": 459
+          },
+          "bg": "images/KLC7D55V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 18.89,
+              "y": 40.31,
+              "w": 25.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 18.89,
+              "y": 54.68,
+              "w": 25.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 18.89,
+              "y": 69.06,
+              "w": 25.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 18.89,
+              "y": 83.44,
+              "w": 25.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "de klanken vóór de nucleus: [k]",
+              "x": 2.22,
+              "y": 5.45,
+              "w": 24,
+              "h": 2.6
+            },
+            {
+              "text": "de kern, de sonoriteitspiek: [ɑ]",
+              "x": 46.56,
+              "y": 5.45,
+              "w": 24,
+              "h": 2.6
+            },
+            {
+              "text": "nucleus + coda: [ɑt]",
+              "x": 2.22,
+              "y": 18.52,
+              "w": 24,
+              "h": 2.6
+            },
+            {
+              "text": "de klanken na de nucleus: [t]",
+              "x": 46.56,
+              "y": 18.52,
+              "w": 24,
+              "h": 2.6
+            }
+          ],
+          "num": 32
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D55V2",
+          "title": "Syllaben – onderdelen",
+          "cat": "Syllaben",
+          "ref": "Zie: week 4, college 7, dia 55",
+          "theory": "<p>Alleen de nucleus (meestal een klinker) is vereist. Een syllabe zonder onset is bijvoorbeeld [ɑu̯t] (oud).</p>",
+          "question": "<p>Welk deel van de syllabe is verplicht?</p>",
+          "answers": [
+            {
+              "text": "De nucleus",
+              "correct": true
+            },
+            {
+              "text": "De onset",
+              "correct": false
+            },
+            {
+              "text": "De coda",
+              "correct": false
+            },
+            {
+              "text": "Onset en coda samen",
+              "correct": false
+            }
+          ],
+          "num": 33
+        },
+        {
+          "type": "drag",
+          "code": "KLC7D57V1",
+          "title": "Syllaben – soorten",
+          "cat": "Syllaben",
+          "ref": "Zie: week 4, college 7, dia 57",
+          "theory": "<p>Open: eindigt op een klinker (geen coda). Gesloten: eindigt op een consonant. Onsetloos: begint met een klinker.</p>",
+          "question": "Een syllabe zonder coda is open, met coda gesloten. Heeft hij geen onset, dan is hij onsetloos. Sleep bij elk woord de soort.",
+          "size": {
+            "width": 900,
+            "height": 333
+          },
+          "bg": "images/KLC7D57V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 24.44,
+              "y": 37.54,
+              "w": 13.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 24.44,
+              "y": 57.36,
+              "w": 13.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 24.44,
+              "y": 77.18,
+              "w": 13.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "onsetloze syllabe",
+              "x": 2.22,
+              "y": 7.51,
+              "w": 12,
+              "h": 2.6
+            },
+            {
+              "text": "gesloten syllabe",
+              "x": 25.22,
+              "y": 7.51,
+              "w": 12,
+              "h": 2.6
+            },
+            {
+              "text": "open syllabe",
+              "x": 48.22,
+              "y": 7.51,
+              "w": 12,
+              "h": 2.6
+            }
+          ],
+          "num": 34
+        },
+        {
+          "type": "drag",
+          "code": "KLC7D58V1",
+          "title": "Syllaben – simpel en complex",
+          "cat": "Syllaben",
+          "ref": "Zie: week 4, college 7, dia 58",
+          "theory": "<p>[r ɛ t]: simpel/simpel. [st ɛ m]: complexe onset. [r ɛ xt]: complexe coda.</p>",
+          "question": "Een onset of coda met één klank is simpel, met twee of meer klanken complex. Sleep bij elk woord de goede beschrijving.",
+          "size": {
+            "width": 900,
+            "height": 393
+          },
+          "bg": "images/KLC7D58V1.webp",
+          "hint": "Sleep de antwoorden naar de vakjes. Op een telefoon kun je ook eerst een antwoord en dan een vakje aantikken. Met het toetsenbord: Tab naar een antwoord en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 24.44,
+              "y": 47.07,
+              "w": 18.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 24.44,
+              "y": 63.87,
+              "w": 18.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 24.44,
+              "y": 80.66,
+              "w": 18.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "complexe onset, simpele coda",
+              "x": 2.22,
+              "y": 6.36,
+              "w": 17,
+              "h": 2.6
+            },
+            {
+              "text": "simpele onset, complexe coda",
+              "x": 34.11,
+              "y": 6.36,
+              "w": 17,
+              "h": 2.6
+            },
+            {
+              "text": "simpele onset, simpele coda",
+              "x": 2.22,
+              "y": 21.63,
+              "w": 17,
+              "h": 2.6
+            }
+          ],
+          "num": 35
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D56V1",
+          "title": "Syllaben – maximum onset",
+          "cat": "Syllaben",
+          "ref": "Zie: week 4, college 7, dia 56",
+          "theory": "<p>Maximum onset principle: in consonantclusters tussen klinkers maken we de onset zo groot mogelijk. approve [ə.pɹuv] ([pɹ] mag als onset). gently: [ntl] en [tl] mogen niet als onset, dus [dʒɛnt.li]. waszeep [ʋa.sep]: liever een onset dan een coda.</p>",
+          "question": "<p>Waar leg je de grens in een woord met meer medeklinkers tussen twee klinkers? Het maximum onset principle zegt: maak de onset zo groot als de taal toestaat. Hoe deel je Engels approve in?</p>",
+          "answers": [
+            {
+              "text": "<span class=\"ipa\">[ə.pɹuv]</span> want [pɹ] mag als onset",
+              "correct": true
+            },
+            {
+              "text": "<span class=\"ipa\">[əp.ɹuv]</span>",
+              "correct": false
+            },
+            {
+              "text": "<span class=\"ipa\">[əpɹ.uv]</span>",
+              "correct": false
+            },
+            {
+              "text": "<span class=\"ipa\">[ə.p.ɹuv]</span>",
+              "correct": false
+            }
+          ],
+          "num": 36
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D62V1",
+          "title": "Syllaben – optimale syllabe",
+          "cat": "Syllaben",
+          "ref": "Zie: week 4, college 7, dia 62",
+          "theory": "<p>Minimale syllabe: alleen een piek (V). Optimale syllabe: CV, mogelijk in alle talen. CVC: een gesloten syllabe.</p>",
+          "question": "<p>Een syllabe heeft minstens een piek (klinker) nodig. Welke opbouw is mogelijk in álle talen?</p>",
+          "answers": [
+            {
+              "text": "CV (consonant + klinker)",
+              "correct": true
+            },
+            {
+              "text": "CVC",
+              "correct": false
+            },
+            {
+              "text": "VC",
+              "correct": false
+            },
+            {
+              "text": "CCVCC",
+              "correct": false
+            }
+          ],
+          "num": 37
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D60V1",
+          "title": "Syllaben – eerste taalverwerving",
+          "cat": "Syllaben",
+          "ref": "Zie: week 4, college 7, dia 60",
+          "theory": "<p>In de onset blijkt de margin core het belangrijkst. De satellite (de meer sonore klank, zoals de [r] in kraag) valt vaak weg. Bij /sx/ zijn meerdere analyses mogelijk, dus kinderen zeggen [xaːp] of [saːp].</p>",
+          "question": "<p>Kinderen zeggen [xaːp] of [saːp] voor schaap /sxaːp/, [tɛp] voor step en [kaːx] voor kraag. Welk deel van de onset houden ze vooral?</p>",
+          "answers": [
+            {
+              "text": "De margin core: de kern van de onset.",
+              "correct": true
+            },
+            {
+              "text": "De satellite: de meest sonore klank.",
+              "correct": false
+            },
+            {
+              "text": "De coda.",
+              "correct": false
+            },
+            {
+              "text": "Altijd de eerste letter.",
+              "correct": false
+            }
+          ],
+          "num": 38
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D70V1",
+          "title": "Gewicht – licht en zwaar",
+          "cat": "Gewicht",
+          "ref": "Zie: week 4, college 7, dia 70",
+          "theory": "<p>V = licht, VV = zwaar. VC is zwaar in sommige talen (zoals het Nederlands), maar kan in andere talen licht zijn. Wat licht of zwaar is, is taalspecifiek.</p>",
+          "question": "<p>Syllaben kunnen licht of zwaar zijn. Het gewicht hangt af van het rijm. Een rijm met alleen een korte klinker (V) is licht; met een lange klinker of tweeklank (VV) zwaar. Is [raː] licht of zwaar?</p>",
+          "answers": [
+            {
+              "text": "Zwaar (VV)",
+              "correct": true
+            },
+            {
+              "text": "Licht (V)",
+              "correct": false
+            },
+            {
+              "text": "Superzwaar",
+              "correct": false
+            },
+            {
+              "text": "Dat kun je niet zeggen.",
+              "correct": false
+            }
+          ],
+          "num": 39
+        },
+        {
+          "type": "mc",
+          "code": "KLC7D72V1",
+          "title": "Gewicht – rijmposities",
+          "cat": "Gewicht",
+          "ref": "Zie: week 4, college 7, dia 72",
+          "theory": "<p>Monomorfemische, monosyllabische woorden hebben 2 of 3 posities (timing-slots) in het rijm. *[ra] (V, 1 positie) is te licht, *[raːmp] (VVCC, 4 posities) te zwaar.</p>",
+          "question": "<p>Een Nederlands woord van één lettergreep heeft minstens twee en hoogstens drie posities in het rijm: [aː] = 2, [ɑm] = 2, [aːm] = 3, [ɑmp] = 3. Waarom bestaat *[raːmp] niet?</p>",
+          "answers": [
+            {
+              "text": "Het rijm [aːmp] heeft vier posities: te zwaar.",
+              "correct": true
+            },
+            {
+              "text": "Het rijm is te licht.",
+              "correct": false
+            },
+            {
+              "text": "Er is geen onset.",
+              "correct": false
+            },
+            {
+              "text": "De [p] mag nooit aan het eind van een woord.",
+              "correct": false
+            }
+          ],
+          "num": 40
+        },
+        {
+          "type": "drag",
+          "code": "KLC7D72V2",
+          "title": "Gewicht – rijmposities",
+          "cat": "Gewicht",
+          "ref": "Zie: week 4, college 7, dia 72",
+          "theory": "<p>VV en VC = 2 posities (zwaar), VVC en VCC = 3 (superzwaar). V = 1 (te licht), VVCC en VCCC = 4 (te zwaar).</p>",
+          "question": "Tel de posities in het rijm: een lange klinker telt voor twee, een korte voor één. Twee of drie is goed in een Nederlands woord van één lettergreep. Sleep elke vorm naar de goede groep.",
+          "size": {
+            "width": 900,
+            "height": 450
+          },
+          "bg": "images/KLC7D72V2.webp",
+          "hint": "Sleep de vormen naar de vakjes. Op een telefoon kun je ook eerst een vorm en dan een vakje aantikken. Met het toetsenbord: Tab naar een vorm en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.22,
+              "y": 51.11,
+              "w": 25.94,
+              "h": 12.5,
+              "single": false,
+              "correct": [
+                6,
+                0,
+                3,
+                5
+              ],
+              "label": ""
+            },
+            {
+              "x": 51.67,
+              "y": 51.11,
+              "w": 25.94,
+              "h": 12.5,
+              "single": false,
+              "correct": [
+                4,
+                2,
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "[rɑm]",
+              "x": 2.22,
+              "y": 5.56,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "*[rɑɫmp]",
+              "x": 18.11,
+              "y": 5.56,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "*[raːmp]",
+              "x": 34.0,
+              "y": 5.56,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "[rɑmp]",
+              "x": 49.89,
+              "y": 5.56,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "*[rɑ]",
+              "x": 65.78,
+              "y": 5.56,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "[raːm]",
+              "x": 81.67,
+              "y": 5.56,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "[raː]",
+              "x": 2.22,
+              "y": 20.0,
+              "w": 8,
+              "h": 2.6
+            }
+          ],
+          "num": 41
+        },
+        {
+          "type": "card",
+          "code": "KLC7D73V1",
+          "title": "Gewicht – effecten",
+          "cat": "Gewicht",
+          "ref": "Zie: week 4, college 7, dia 73",
+          "theory": "<p>Syllaben kunnen licht of zwaar zijn; dat bepaalt de rijm. Wat licht of zwaar is, verschilt per taal.</p>",
+          "front": "<p>Waarop kan het gewicht van een syllabe effect hebben?</p>",
+          "back": "<p>Op de klemtoon (of een syllabe klemtoon krijgt)</p><p>op welke rijmen mogelijk zijn</p><p>op het ritme van een taal.</p>",
+          "image": null,
+          "alt": "",
+          "num": 42
+        },
+        {
+          "type": "card",
+          "code": "KLC7D69V1",
+          "title": "Syllaben – samenvatting",
+          "cat": "Syllaben",
+          "ref": "Zie: week 4, college 7, dia 69",
+          "theory": "<p>Simpele onsets en coda's bestaan uit één klank, complexe uit twee of meer.</p>",
+          "front": "<p>Wat is een open, een gesloten en een onsetloze syllabe? En wat is een complexe onset?</p>",
+          "back": "<p>Open: eindigt op een klinker. Gesloten: eindigt op een consonant. Onsetloos: begint met een klinker.</p><p>Complexe onset: twee of meer klanken vóór de nucleus.</p>",
+          "image": null,
+          "alt": "",
+          "num": 43
+        }
+      ]
     }
   ]
 };
