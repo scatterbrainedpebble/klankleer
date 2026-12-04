@@ -5295,7 +5295,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 61",
           "image": null,
           "alt": "",
-          "theory": "<p>Bij een tap bouwt er geen spanning op, dus er is ook geen release burst. Voorbeeld: [ɾ] in Amerikaans-Engels <i>bette<b>r</b></i>.</p>"
+          "theory": "<p>Bij een tap bouwt er geen spanning op, dus er is ook geen release burst. Voorbeeld: [ɾ] = één tikje van de tongpunt, zoals de tt in Amerikaans-Engels <i>be<b>tt</b>er</i> of de r in Spaans <i>pe<b>r</b>o</i>.</p>"
         },
         {
           "code": "KLC1D47V36",
