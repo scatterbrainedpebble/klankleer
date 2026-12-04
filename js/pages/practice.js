@@ -48,6 +48,27 @@ function renderPractice(page, college) {
     return -1;
   }
 
+  /**
+   * De plek van de eerstvolgende vraag die je in deze ronde nog niet gedaan hebt (en niet negeert).
+   * Eerst wordt na 'from' gezocht; is daar niets meer, dan vanaf het begin. Zo krijg je aan het eind
+   * van de ronde ook vragen die je hebt overgeslagen, bijvoorbeeld vragen die later aan de site
+   * zijn toegevoegd op een plek waar je al voorbij was. -1 als alles gedaan is.
+   */
+  function nextTodoIndex(from) {
+    const isTodo = (i) => i !== from && !ignored(items[i]) && !state.book[items[i].code];
+    for (let i = from + 1; i < items.length; i++) {
+      if (isTodo(i)) {
+        return i;
+      }
+    }
+    for (let i = 0; i < from; i++) {
+      if (isTodo(i)) {
+        return i;
+      }
+    }
+    return -1;
+  }
+
   // index = de plek van de huidige vraag in de ronde (0 = de eerste vraag).
   // Negeer je die vraag, dan schuif je door naar de volgende (of anders de vorige).
   let index = Math.min(state.pos[college.id] || 0, items.length - 1);
@@ -56,7 +77,8 @@ function renderPractice(page, college) {
     index = next >= 0 ? next : previousIndex(index);
     state.pos[college.id] = index;
   }
-  const isLast = nextIndex(index) === -1;
+  // De laatste vraag van de ronde: daarna is er geen vraag meer die je nog niet gedaan hebt.
+  const isLast = nextTodoIndex(index) === -1;
   // De teller telt alleen vragen die je niet negeert.
   const number = active.indexOf(items[index]) + 1;
   const position = `${number} / ${active.length}`;
@@ -116,7 +138,7 @@ function renderPractice(page, college) {
       go(`#/${college.id}/voortgang`);
       return;
     }
-    state.pos[college.id] = nextIndex(index);
+    state.pos[college.id] = nextTodoIndex(index);
     save();
     render();
   }
