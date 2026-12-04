@@ -4113,7 +4113,7 @@ const DATA = {
               "y": 71.14,
               "w": 2.125,
               "h": 2.25,
-              "example": "Nadja (d + j tussen klinkers)"
+              "example": "adieu (d + j tussen klinkers)"
             },
             {
               "text": "<p>w</p>",
@@ -7201,7 +7201,7 @@ const DATA = {
               "y": 3.25,
               "w": 4,
               "h": 3,
-              "example": "Nadja (d + j tussen klinkers)"
+              "example": "adieu (d + j tussen klinkers)"
             },
             {
               "text": "<span class=\"ipa\">ɱ</span>",
