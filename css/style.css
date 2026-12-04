@@ -1209,6 +1209,18 @@ details.cat[open] .chev {
 /* Kaartjes (.chip) sleep je naar vakken (.zone) op een plaatje (.dq).
    De maten staan in em: zo schaalt alles mee met de breedte van het veld (zie drag.js). */
 
+/* De regel met een voorbeeldwoord boven IPA-sleepvragen ('[ʋ] als in waar'). Vaste hoogte,
+   zodat het speelveld niet verspringt als de tekst verandert. */
+.dq-example {
+  min-height: 1.6em;
+  margin: 0 0 8px;
+  color: var(--muted);
+}
+
+.dq-example b {
+  color: var(--ink);
+}
+
 .dqwrap {
   overflow-x: auto;
   border-radius: 8px;
@@ -1418,8 +1430,15 @@ details.cat[open] .chev {
   cursor: pointer;
 }
 
+/* De voorbeeldregel neemt in de voorraad een hele regel in. */
+.dqpool .dq-example {
+  flex-basis: 100%;
+  margin: 0;
+}
+
 /* Liggen alle kaartjes in de lijst, dan verdwijnt de lege voorraad. */
-.dqpool:empty {
+.dqpool:empty,
+.dqpool:not(:has(.chip)) {
   display: none;
 }
 
