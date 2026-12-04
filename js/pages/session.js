@@ -3,9 +3,15 @@
  *
  *   #/sessie            een sessie voor het moment van nu (ochtend, middag of avond)
  *
- * De vijf vragen komen uit alle colleges op de site. Eerst vragen die je onjuist had,
- * dan vragen die je nog nooit hebt gedaan, dan de rest (de vaakst onjuiste eerst).
- * Twee vragen bij dezelfde dia komen nooit in dezelfde sessie.
+ * De vijf vragen komen uit alle colleges, in deze volgorde (buglijst app, Pebbles):
+ *   1. vragen die je nog nooit hebt gedaan;
+ *   2. vragen met een bladwijzer;
+ *   3. vragen die je vaak onjuist had (de vaakst onjuiste eerst);
+ *   4. de rest.
+ * Binnen elke groep komt de vraag die je het langst geleden in een sessie had eerst.
+ * Vragen die vandaag al in een sessie zaten, komen pas als er niets anders meer is;
+ * zo krijg je niet elke keer dezelfde vijf. Twee vragen bij dezelfde dia komen nooit
+ * in dezelfde sessie.
  *
  * Een antwoord telt mee zoals bij Review: in de telling '× onjuist gehad', en een goed
  * antwoord maakt een onjuiste vraag in Oefenen alsnog goed. Je ronde in Oefenen
@@ -19,17 +25,22 @@
 
 /** Kiest de vijf vragen voor een nieuwe sessie. Geeft een lijst met codes. */
 function pickSessionCodes() {
-  const missed = state.sessionMissed || {};
+  const seen = state.sessionSeen || {}; // code -> tijdstip waarop de vraag voor het laatst in een sessie zat
+  const today = dateKey();
+  const missed = state.sessionMissed || {}; // vragen die je in een eerdere sessie onjuist had
 
   /** In welke groep valt een vraag? Lager = eerder aan de beurt. */
   function group(item) {
-    if (status(item) === 'bad' || inRetry(item) || missed[item.code]) {
-      return 0; // onjuist en nog niet hersteld
-    }
     if (!state.hist[item.code]) {
-      return 1; // nog nooit gedaan
+      return 0; // nog nooit gedaan
     }
-    return 2;
+    if (flagged(item)) {
+      return 1; // bladwijzer
+    }
+    if (wrongShare(item) > 0 || missed[item.code]) {
+      return 2; // vaak onjuist
+    }
+    return 3;
   }
 
   /** Hoe vaak onjuist, gedeeld door het aantal pogingen: hoe hoger, hoe eerder aan de beurt. */
@@ -38,9 +49,18 @@ function pickSessionCodes() {
     return history && history.n ? (history.wrong || 0) / history.n : 0;
   }
 
+  /** 1 als de vraag vandaag al in een sessie zat, anders 0. */
+  function seenToday(item) {
+    return seen[item.code] && dateKey(new Date(seen[item.code])) === today ? 1 : 0;
+  }
+
   // Eerst husselen, daarna sorteren: zo is de volgorde binnen een gelijke groep willekeurig.
   const pool = shuffle(activeItems(ALL)).sort(
-    (a, b) => group(a) - group(b) || wrongShare(b) - wrongShare(a),
+    (a, b) =>
+      seenToday(a) - seenToday(b) ||
+      group(a) - group(b) ||
+      (group(a) === 2 ? wrongShare(b) - wrongShare(a) : 0) ||
+      (seen[a.code] || 0) - (seen[b.code] || 0),
   );
 
   const chosen = [];
@@ -54,6 +74,12 @@ function pickSessionCodes() {
     if (chosen.length === SESSION_SIZE) {
       break;
     }
+  }
+
+  // Onthoud wanneer deze vragen in een sessie zaten (voor 'langst geleden' en 'niet elke keer dezelfde').
+  state.sessionSeen = seen;
+  for (const code of chosen) {
+    seen[code] = Date.now();
   }
   return chosen;
 }
@@ -107,7 +133,7 @@ function renderSession(page) {
           {},
           alreadyDone
             ? `Je ${slot.label.toLowerCase()}sessie van vandaag heb je al gedaan. Je kunt nog een extra sessie doen; die telt niet extra in de tracker.`
-            : `Vijf vragen uit alle colleges, met de vragen die je onjuist had voorop.`,
+            : `Vijf vragen uit alle colleges: eerst nieuwe vragen, dan bladwijzers, dan vragen die je vaak onjuist had.`,
         ),
         h(
           'div',

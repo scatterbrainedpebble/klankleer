@@ -24,6 +24,7 @@
  *                         dag = 'jjjj-mm-dd' (zie js/pages/habit.js)
  *   state.session         de dagelijkse sessie die nu loopt (zie js/pages/session.js)
  *   state.sessionMissed   vragen die je in een sessie onjuist had: { code: 1 }
+ *   state.sessionSeen     wanneer een vraag voor het laatst in een sessie zat: { code: tijdstip }
  *
  * 'code' is de code van een vraag (bijvoorbeeld KLC1D14V1), 'college' het id van een college (c1).
  *
