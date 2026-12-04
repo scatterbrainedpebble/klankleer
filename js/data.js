@@ -15425,7 +15425,7 @@ const DATA = {
           "title": "Transcriberen – woorden",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 39",
-          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Transcribeer: <b>onweer</b>",
           "answers": [
             "ʔɔɱʋeʀ"
@@ -15490,7 +15490,7 @@ const DATA = {
           "title": "Transcriberen – woorden",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 39",
-          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Transcribeer: <b>afval</b>",
           "answers": [
             "ʔɑfɑɫ"
@@ -15555,7 +15555,7 @@ const DATA = {
           "title": "Transcriberen – woorden",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 39",
-          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Transcribeer: <b>ongein</b>",
           "answers": [
             "ʔɔŋɣɛin"
@@ -15620,7 +15620,7 @@ const DATA = {
           "title": "Transcriberen – woorden",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 39",
-          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Transcribeer: <b>ijsbeer</b>",
           "answers": [
             "ʔɛizbeʀ"
@@ -15685,7 +15685,7 @@ const DATA = {
           "title": "Transcriberen – woorden",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 39",
-          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Transcribeer: <b>opdat</b>",
           "answers": [
             "ʔɔbdɑt"
@@ -15750,7 +15750,7 @@ const DATA = {
           "title": "Transcriberen – woorden",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 39",
-          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Transcribeer: <b>uitzet</b>",
           "answers": [
             "ʔœytsɛt"
@@ -15815,7 +15815,7 @@ const DATA = {
           "title": "Transcriberen – woorden",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 39",
-          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Transcribeer: <b>gasbel</b>",
           "answers": [
             "xɑzbɛɫ"
@@ -15880,7 +15880,7 @@ const DATA = {
           "title": "Transcriberen – woorden",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 39",
-          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Transcribeer: <b>opbellen</b>",
           "answers": [
             "ʔɔbɛlə"
@@ -15945,7 +15945,7 @@ const DATA = {
           "title": "Transcriberen – woorden",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 39",
-          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Transcribeer: <b>afgrijselijk</b>",
           "answers": [
             "ʔɑfxʀɛisələk"
@@ -16010,7 +16010,7 @@ const DATA = {
           "title": "Transcriberen – woorden",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 39",
-          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Transcribeer: <b>grafzerk</b>",
           "answers": [
             "ɣʀɑfsɛɾk"
@@ -16075,7 +16075,7 @@ const DATA = {
           "title": "Transcriberen – woorden",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 39",
-          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Transcribeer: <b>wasdroger</b>",
           "answers": [
             "ʋɑzdɾoɣəɾ"
@@ -16140,7 +16140,7 @@ const DATA = {
           "title": "Transcriberen – woorden",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 39",
-          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Transcribeer: <b>waszeep</b>",
           "answers": [
             "ʋɑsep"
@@ -16205,7 +16205,7 @@ const DATA = {
           "title": "Transcriberen – woorden",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 39",
-          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Transcribeer: <b>tandpasta</b>",
           "answers": [
             "tɑmpɑsta"
@@ -16270,7 +16270,7 @@ const DATA = {
           "title": "Transcriberen – woorden",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 39",
-          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Transcribeer: <b>lopen</b>",
           "answers": [
             "lopə"
@@ -16348,7 +16348,7 @@ const DATA = {
           "title": "Transcriberen – het verschil",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 43",
-          "theory": "<p>Uitwerking: [sxɔudəɾ] – [sxɛidəɾ]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Uitwerking: [sxɔudəɾ] – [sxɛidəɾ]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Opdracht 3: Transcribeer het verschil: <b>schouder – scheider</b>. Typ de woorden achter elkaar, met een streepje ertussen.",
           "answers": [
             "sxɔudəɾ–sxɛidəɾ"
@@ -16413,7 +16413,7 @@ const DATA = {
           "title": "Transcriberen – het verschil",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 43",
-          "theory": "<p>Uitwerking: [lok] – [lɔk]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Uitwerking: [lok] – [lɔk]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Opdracht 3: Transcribeer het verschil: <b>look – lok</b>. Typ de woorden achter elkaar, met een streepje ertussen.",
           "answers": [
             "lok–lɔk"
@@ -16478,7 +16478,7 @@ const DATA = {
           "title": "Transcriberen – het verschil",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 43",
-          "theory": "<p>Uitwerking: [bɛk] – [bek]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Uitwerking: [bɛk] – [bek]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Opdracht 3: Transcribeer het verschil: <b>bek – beek</b>. Typ de woorden achter elkaar, met een streepje ertussen.",
           "answers": [
             "bɛk–bek"
@@ -16543,7 +16543,7 @@ const DATA = {
           "title": "Transcriberen – het verschil",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 43",
-          "theory": "<p>Uitwerking: [tɑk] – [tak]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Uitwerking: [tɑk] – [tak]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Opdracht 3: Transcribeer het verschil: <b>tak – taak</b>. Typ de woorden achter elkaar, met een streepje ertussen.",
           "answers": [
             "tɑk–tak"
@@ -16608,7 +16608,7 @@ const DATA = {
           "title": "Transcriberen – het verschil",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 43",
-          "theory": "<p>Uitwerking: [buːɾ] – [byːɾ]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Uitwerking: [buːɾ] – [byːɾ]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Opdracht 3: Transcribeer het verschil: <b>boer – buur</b>. Typ de woorden achter elkaar, met een streepje ertussen.",
           "answers": [
             "buːɾ–byːɾ"
@@ -16673,7 +16673,7 @@ const DATA = {
           "title": "Transcriberen – het verschil",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 43",
-          "theory": "<p>Uitwerking: [xəbɪt] – [xəbit]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Uitwerking: [xəbɪt] – [xəbit]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Opdracht 3: Transcribeer het verschil: <b>gebit – gebied</b>. Typ de woorden achter elkaar, met een streepje ertussen.",
           "answers": [
             "xəbɪt–xəbit"
@@ -16738,7 +16738,7 @@ const DATA = {
           "title": "Transcriberen – het verschil",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 43",
-          "theory": "<p>Uitwerking: [kœykən] – [køkən]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Uitwerking: [kœykən] – [køkən]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Opdracht 3: Transcribeer het verschil: <b>kuiken – keuken</b>. Typ de woorden achter elkaar, met een streepje ertussen.",
           "answers": [
             "kœykən–køkən"
@@ -16803,7 +16803,7 @@ const DATA = {
           "title": "Transcriberen – het verschil",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 43",
-          "theory": "<p>Uitwerking: [ɛn] – [ən] – [en]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Uitwerking: [ɛn] – [ən] – [en]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Opdracht 3: Transcribeer het verschil: <b>en – een – één</b>. Typ de woorden achter elkaar, met een streepje ertussen.",
           "answers": [
             "ɛn–ən–en"
@@ -16868,7 +16868,7 @@ const DATA = {
           "title": "Transcriberen – het verschil",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 43",
-          "theory": "<p>Uitwerking: [pɛin] – [pœyn]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Uitwerking: [pɛin] – [pœyn]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Opdracht 3: Transcribeer het verschil: <b>pijn – puin</b>. Typ de woorden achter elkaar, met een streepje ertussen.",
           "answers": [
             "pɛin–pœyn"
@@ -16933,7 +16933,7 @@ const DATA = {
           "title": "Transcriberen – het verschil",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 43",
-          "theory": "<p>Uitwerking: [nʏt] – [nøt]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Uitwerking: [nʏt] – [nøt]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Opdracht 3: Transcribeer het verschil: <b>nut – neut</b>. Typ de woorden achter elkaar, met een streepje ertussen.",
           "answers": [
             "nʏt–nøt"
@@ -16998,7 +16998,7 @@ const DATA = {
           "title": "Transcriberen – het verschil",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 44",
-          "theory": "<p>Uitwerking: [bɑŋ] – [bɑŋk]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Uitwerking: [bɑŋ] – [bɑŋk]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Opdracht 3: Transcribeer het verschil: <b>bang – bank</b>. Typ de woorden achter elkaar, met een streepje ertussen.",
           "answers": [
             "bɑŋ–bɑŋk"
@@ -17063,7 +17063,7 @@ const DATA = {
           "title": "Transcriberen – het verschil",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 44",
-          "theory": "<p>Uitwerking: [dɛkə] – [tʃɛkə]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Uitwerking: [dɛkə] – [tʃɛkə]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Opdracht 3: Transcribeer het verschil: <b>dekken – checken</b>. Typ de woorden achter elkaar, met een streepje ertussen.",
           "answers": [
             "dɛkə–tʃɛkə"
@@ -17128,7 +17128,7 @@ const DATA = {
           "title": "Transcriberen – het verschil",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 44",
-          "theory": "<p>Uitwerking: [ve] – [fe]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Uitwerking: [ve] – [fe]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Opdracht 3: Transcribeer het verschil: <b>vee – fee</b>. Typ de woorden achter elkaar, met een streepje ertussen.",
           "answers": [
             "ve–fe"
@@ -17193,7 +17193,7 @@ const DATA = {
           "title": "Transcriberen – het verschil",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 44",
-          "theory": "<p>Uitwerking: [duʃ] – [dus]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Uitwerking: [duʃ] – [dus]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Opdracht 3: Transcribeer het verschil: <b>douche – does</b>. Typ de woorden achter elkaar, met een streepje ertussen.",
           "answers": [
             "duʃ–dus"
@@ -17258,7 +17258,7 @@ const DATA = {
           "title": "Transcriberen – het verschil",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 44",
-          "theory": "<p>Uitwerking: [feːɾ] – [ʋeːɾ]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Uitwerking: [feːɾ] – [ʋeːɾ]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Opdracht 3: Transcribeer het verschil: <b>veer – weer</b>. Typ de woorden achter elkaar, met een streepje ertussen.",
           "answers": [
             "feːɾ–ʋeːɾ"
@@ -17388,7 +17388,7 @@ const DATA = {
           "title": "Transcriberen – het verschil",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 44",
-          "theory": "<p>Uitwerking: [stɑtʃɔn] – [stadijɔn]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Uitwerking: [stɑtʃɔn] – [stadijɔn]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Opdracht 3: Transcribeer het verschil: <b>station – stadion</b>. Typ de woorden achter elkaar, met een streepje ertussen.",
           "answers": [
             "stɑtʃɔn–stadijɔn"
@@ -17518,7 +17518,7 @@ const DATA = {
           "title": "Transcriberen – het verschil",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 44",
-          "theory": "<p>Uitwerking: [lɑiv] – [dʒɑiv]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Uitwerking: [lɑiv] – [dʒɑiv]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Opdracht 3: Transcribeer het verschil: <b>live – jive</b>. Typ de woorden achter elkaar, met een streepje ertussen.",
           "answers": [
             "lɑiv–dʒɑiv"
@@ -17583,7 +17583,7 @@ const DATA = {
           "title": "Transcriberen – het verschil",
           "cat": "Transcriberen",
           "ref": "Zie: week 2, college 3, dia 44",
-          "theory": "<p>Uitwerking: [koɫ] – [goɫ]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: r-variant, [ʔ], ː en de n na een sjwa tellen niet mee.</p>",
+          "theory": "<p>Uitwerking: [koɫ] – [goɫ]. Transcripties: altijd tussen [ ], geen hoofdletters, geen spaties, let op assimilatie. Hier wordt ruim nagekeken: elke r-variant telt goed, en [ʔ], ː en de n na een sjwa mag je weglaten of niet.</p>",
           "question": "Opdracht 3: Transcribeer het verschil: <b>kool – goal</b>. Typ de woorden achter elkaar, met een streepje ertussen.",
           "answers": [
             "koɫ–goɫ"
