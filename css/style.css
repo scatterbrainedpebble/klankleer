@@ -1573,3 +1573,8 @@ details.cat[open] .chev {
   align-items: center;
   margin-top: var(--s3);
 }
+
+/* Kop boven de oefenopdrachten van de werkcolleges op Home. */
+.section-head {
+  margin: 1.6em 0 0.2em;
+}

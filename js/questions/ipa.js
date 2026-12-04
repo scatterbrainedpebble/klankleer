@@ -8,6 +8,9 @@
  *   question  de vraag
  *   answers   de antwoorden die goed zijn; het eerste wordt getoond als je de vraag later bekijkt
  *   show      het juiste antwoord zoals het in de uitslag staat
+ *   keys      (mag ontbreken) eigen tekens voor het toetsenbordje, bijvoorbeeld ook medeklinkers
+ *   loose     (mag ontbreken) true bij transcripties van hele woorden: dan tellen kleine
+ *             varianten niet als onjuist (zie ipaLoose in checking.js)
  */
 
 'use strict';
@@ -52,12 +55,13 @@ function drawIpa({ item, view, given, card, feedback, finish, remember }) {
   const keys = h(
     'div',
     { class: 'ipakeys' },
-    IPA_KEYS.map(([char, label, title]) =>
-      h(
-        'button',
-        { class: 'btn ipakey', type: 'button', title, onclick: () => insert(char) },
-        label,
-      ),
+    (item.keys ? item.keys.map((char) => [char, char === '̯' ? '◌̯' : char, char]) : IPA_KEYS).map(
+      ([char, label, title]) =>
+        h(
+          'button',
+          { class: 'btn ipakey', type: 'button', title, onclick: () => insert(char) },
+          label,
+        ),
     ),
   );
 
@@ -67,12 +71,13 @@ function drawIpa({ item, view, given, card, feedback, finish, remember }) {
     if (checkButton.hidden) {
       return; // er is al nagekeken
     }
-    const typed = ipaNorm(input.value);
+    const normalize = item.loose ? ipaLoose : ipaNorm;
+    const typed = normalize(input.value);
     if (!typed) {
       input.focus(); // nog niets ingevuld
       return;
     }
-    const correct = item.answers.map(ipaNorm).includes(typed);
+    const correct = item.answers.map(normalize).includes(typed);
     input.disabled = true;
     input.classList.add(correct ? 'good' : 'bad');
     for (const key of keys.querySelectorAll('button')) {
