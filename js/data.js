@@ -2258,7 +2258,7 @@ const DATA = {
             }
           ],
           "ref": "Zie: week 1, college 1, dia 51",
-          "theory": "<p>De passieve articulator is de plek waar de actieve articulator naartoe beweegt (college 2, dia 3). De plaatsen lopen van de lippen (bilabiaal) tot de stembanden (glottaal).</p>"
+          "theory": "<p>De passieve articulator is de plek waar de actieve articulator naartoe beweegt (college 2, dia 3). De plaatsen lopen van de lippen (bilabiaal) tot de stembanden (glottaal).</p><p>Uvula = huig. Velum = zacht gehemelte.</p>"
         },
         {
           "code": "KLC1D45V3",
@@ -3601,7 +3601,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 51",
           "image": "images/KLC1D51.webp",
           "alt": "Doorsnede van het hoofd met de passieve articulatoren, labels vervangen door letters A tot en met J",
-          "theory": "<p>Bij de huig (uvula), het uiteinde van het zachte gehemelte.</p>"
+          "theory": "<p>Uvula = huig.</p><p>Bij de huig (uvula), het uiteinde van het zachte gehemelte.</p>"
         },
         {
           "code": "KLC1D47V5",
@@ -3862,7 +3862,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 47 en 51",
           "image": null,
           "alt": "",
-          "theory": "<p>Genoemd naar de uvula, de huig. De huig-r [ʀ] is uvulair, net als [χ] in gans.</p>"
+          "theory": "<p>Uvula = huig.</p><p>Genoemd naar de uvula, de huig. De huig-r [ʀ] is uvulair, net als [χ] in gans.</p>"
         },
         {
           "code": "KLC1D47V33",
@@ -5082,7 +5082,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 47",
           "image": "images/KLC1D47V31.webp",
           "alt": "IPA-tabel van de pulmonische consonanten met één kop vervangen door een rood vraagteken",
-          "theory": "<p>De huig. Hier staat de huig-r [ʀ].</p>"
+          "theory": "<p>Uvula = huig.</p><p>De huig. Hier staat de huig-r [ʀ].</p>"
         },
         {
           "code": "KLC1D66V1",
@@ -5541,7 +5541,7 @@ const DATA = {
             }
           ],
           "ref": "Zie: week 1, college 1, dia 47",
-          "theory": "<p>De kolommen van de IPA-tabel zijn de plaatsen van articulatie. Ze lopen van voor in de mond (de lippen) naar achter (de glottis).</p>"
+          "theory": "<p>De kolommen van de IPA-tabel zijn de plaatsen van articulatie. Ze lopen van voor in de mond (de lippen) naar achter (de glottis).</p><p>Uvula = huig. Velum = zacht gehemelte.</p>"
         },
         {
           "code": "KLC1D66V2",
@@ -14437,7 +14437,7 @@ const DATA = {
           "title": "Opdracht 1 – IPA-symbool",
           "cat": "Opdracht 1",
           "ref": "Zie: week 2, college 3, dia 17",
-          "theory": "<p>Stemloze uvulaire fricatief = [χ].</p>",
+          "theory": "<p>Stemloze uvulaire fricatief = [χ]. Uvula = huig.</p>",
           "question": "Opdracht 2: Geef het IPA-symbool van een <b>stemloze uvulaire fricatief</b>.",
           "answers": [
             "χ"
@@ -18644,7 +18644,7 @@ const DATA = {
           "title": "IPA-symbolen – symbool",
           "cat": "IPA-symbolen",
           "ref": "Zie: week 2, college 3, dia 17",
-          "theory": "<p>Stemloze uvulaire fricatief = [χ].</p>",
+          "theory": "<p>Stemloze uvulaire fricatief = [χ]. Uvula = huig.</p>",
           "question": "2.2 Geef het IPA-symbool van een <b>stemloze uvulaire fricatief</b>.",
           "answers": [
             "χ"
