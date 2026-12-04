@@ -31,11 +31,31 @@ function renderHome(page) {
     IN_APP ? sessionCard() : null, // alleen in de Android-app
   );
 
+  // Eerst de hoorcolleges; daarna, onder een eigen kop, de oefenopdrachten van de werkcolleges
+  // (colleges met group: 'werkcollege' in data.js).
   const grid = h('div', { class: 'grid' });
-  for (const college of COLLEGES) {
+  for (const college of COLLEGES.filter((college) => college.group !== 'werkcollege')) {
     grid.append(collegeCard(college));
   }
-  add(page, grid, backupCard());
+  add(page, grid);
+  const practicals = COLLEGES.filter((college) => college.group === 'werkcollege');
+  if (practicals.length) {
+    const practicalGrid = h('div', { class: 'grid' });
+    for (const college of practicals) {
+      practicalGrid.append(collegeCard(college));
+    }
+    add(
+      page,
+      h('h2', { class: 'section-head' }, 'Oefenopdrachten werkcolleges'),
+      h(
+        'p',
+        { class: 'muted' },
+        'De opdrachten uit de werkcolleges, met de vragen en antwoorden zoals ze in het werkcollege besproken zijn.',
+      ),
+      practicalGrid,
+    );
+  }
+  add(page, backupCard());
 }
 
 /** De kaart van één college: titel, voortgang en de knoppen om te oefenen. */

@@ -170,3 +170,22 @@ function ipaNorm(text) {
     .replace(/:/g, 'ː')
     .replace(/̑/g, '̯');
 }
+
+/**
+ * Ruimer nakijken voor transcripties van hele woorden (werkcollege 1). In het werkcollege
+ * werd gezegd dat transcripties variabel zijn; deze verschillen tellen daarom niet:
+ *   - welke r je gebruikt: [r], [ʀ], [ɾ] of [ɹ] (wees wel consequent), en [l] of [ɫ];
+ *   - de glottisslag [ʔ], het lengteteken ː en het boogje onder een tweeklank;
+ *   - de n na een sjwa (lopen = [lopə] of [lopən]);
+ *   - streepjes tussen woorden en g of ɡ.
+ */
+function ipaLoose(text) {
+  return ipaNorm(text)
+    .normalize('NFD')
+    .replace(/[ʀɾɹ]/g, 'r')
+    .replace(/ɫ/g, 'l')
+    .replace(/[ʔː̯ˈ]/g, '')
+    .replace(/[-–—]/g, '')
+    .replace(/g/g, 'ɡ')
+    .replace(/ən/g, 'ə');
+}
