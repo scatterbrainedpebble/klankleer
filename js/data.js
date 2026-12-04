@@ -3962,7 +3962,7 @@ const DATA = {
             }
           ],
           "ref": "Zie: week 1, college 1, dia 56–62",
-          "theory": "<p>[r] en [ɾ] lijken op elkaar: een trilklank heeft een serie afsluitingen, een tap maar één. Bij [l] stroomt de lucht langs de zijkanten van de tong.</p>"
+          "theory": "<ul><li><b>[r]</b> trilklank: gerolde tongpunt-r, meerdere tikjes (Spaans <i>perro</i>, of een rollende r in <i>rood</i>).</li><li><b>[ɾ]</b> tap: één tikje van de tongpunt (Spaans <i>pero</i>, Amerikaans-Engels <i>better</i>).</li><li><b>[l]</b> lateraal: lucht langs de zijkanten van de tong.</li></ul>"
         },
         {
           "code": "KLC1D47V16",
