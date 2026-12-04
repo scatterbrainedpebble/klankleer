@@ -1052,7 +1052,7 @@ const DATA = {
             }
           ],
           "ref": "Zie: week 1, college 1, dia 28",
-          "theory": "<p>Het spraakkanaal loopt van de stemplooien tot de lippen. Het is het filter van spraak: hier krijgt het geluid zijn klankkleur (dia 30).</p><p>Op het plaatje: het ovaal (het rondje) zijn de stemplooien zelf, van bovenaf gezien; de opening binnen het ovaal is de glottis. De dikke zwarte stukjes naast het ovaal zijn de wand van het strottenhoofd in doorsnede, dus het kraakbeen: voorin (aan de kant van de tong) het schildkraakbeen, achterin de bekerkraakbeentjes en het ringkraakbeen. Dat staat niet op de dia zelf; het kraakbeen komt aan bod in college 5, dia 9–10.</p>"
+          "theory": "<p>Het spraakkanaal loopt van de stemplooien tot de lippen. Het is het filter van spraak: hier krijgt het geluid zijn klankkleur (dia 30).</p><p>Op het plaatje:</p><ul><li><b>Ovaal:</b> de stemplooien, van boven gezien.</li><li><b>Opening in het ovaal:</b> de glottis.</li><li><b>Zwarte stukjes ernaast:</b> kraakbeen van het strottenhoofd (voorin schildkraakbeen, achterin bekerkraakbeentjes). Niet benoemd op de dia; zie college 5, dia 9–10.</li></ul>"
         },
         {
           "code": "KLC1D30V2",
@@ -1360,8 +1360,8 @@ const DATA = {
             {
               "blank": [
                 "stemplooien",
-                "stemplooi",
                 "stembanden",
+                "stemplooi",
                 "stemband"
               ]
             },
@@ -1369,11 +1369,11 @@ const DATA = {
               "text": "</p>"
             }
           ],
-          "correct": "stemplooien (stemplooi)",
+          "correct": "stemplooien (stembanden)",
           "ref": "Zie: week 1, college 1, dia 28",
           "image": "images/KLC1D28.webp",
           "alt": "Doorsnede van het spraakkanaal, labels vervangen door letters A tot en met I",
-          "theory": "<p>Stemplooien is een ander woord voor stembanden. Als ze trillen is een klank stemhebbend (dia 43). De opening ertussen is de glottis.</p><p>Op het plaatje: het ovaal (het rondje) zijn de stemplooien zelf, van bovenaf gezien; de opening binnen het ovaal is de glottis. De dikke zwarte stukjes naast het ovaal zijn de wand van het strottenhoofd in doorsnede, dus het kraakbeen: voorin (aan de kant van de tong) het schildkraakbeen, achterin de bekerkraakbeentjes en het ringkraakbeen. Dat staat niet op de dia zelf; het kraakbeen komt aan bod in college 5, dia 9–10.</p>"
+          "theory": "<p>Stemplooien is een ander woord voor stembanden. Als ze trillen is een klank stemhebbend (dia 43). De opening ertussen is de glottis.</p><p>Op het plaatje:</p><ul><li><b>Ovaal:</b> de stemplooien, van boven gezien.</li><li><b>Opening in het ovaal:</b> de glottis.</li><li><b>Zwarte stukjes ernaast:</b> kraakbeen van het strottenhoofd (voorin schildkraakbeen, achterin bekerkraakbeentjes). Niet benoemd op de dia; zie college 5, dia 9–10.</li></ul>"
         },
         {
           "code": "KLC1D27V26",
@@ -2877,7 +2877,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 27",
           "image": "images/KLC1D27a.webp",
           "alt": "Doorsnede van het hoofd met de spraakorganen, labels vervangen door letters A tot en met M",
-          "theory": "<p>Hierin zitten de stembanden (stemplooien). Het strottenhoofd hoort bij het glottale systeem, de geluidsbron van spraak (dia 29).</p><p>Op het plaatje zet de grote cirkel het strottenhoofd extra in de verf. Daarin: het ovaal (het rondje) zijn de stemplooien zelf, van bovenaf gezien; de opening binnen het ovaal is de glottis. De dikke zwarte stukjes naast het ovaal zijn de wand van het strottenhoofd in doorsnede, dus het kraakbeen: voorin (aan de kant van de tong) het schildkraakbeen, achterin de bekerkraakbeentjes en het ringkraakbeen. Dat staat niet op de dia zelf; het kraakbeen komt aan bod in college 5, dia 9–10.</p>"
+          "theory": "<p>Hierin zitten de stembanden (stemplooien). Het strottenhoofd hoort bij het glottale systeem, de geluidsbron van spraak (dia 29).</p><p>Op het plaatje:</p><ul><li><b>Grote cirkel:</b> het strottenhoofd.</li><li><b>Ovaal:</b> de stemplooien, van boven gezien.</li><li><b>Opening in het ovaal:</b> de glottis.</li><li><b>Zwarte stukjes ernaast:</b> kraakbeen van het strottenhoofd (voorin schildkraakbeen, achterin bekerkraakbeentjes). Niet benoemd op de dia; zie college 5, dia 9–10.</li></ul>"
         },
         {
           "code": "KLC1D28V11",
@@ -3176,7 +3176,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 27",
           "image": "images/KLC1D27a.webp",
           "alt": "Doorsnede van het hoofd met de spraakorganen, labels vervangen door letters A tot en met M",
-          "theory": "<p>De glottis is de opening tussen de stembanden (dia 29). De drie systemen zijn ernaar genoemd: sub-, supra- en glottaal. Samen met het strottenhoofd en de stembanden vormt de glottis het glottale systeem.</p><p>Op het plaatje wijst K naar de opening binnen het kleine ovaal: dat is de glottis. De rand van het ovaal zijn de stemplooien (stembanden), van bovenaf gezien. De dikke zwarte stukjes naast het ovaal zijn de wand van het strottenhoofd in doorsnede, dus het kraakbeen: voorin (aan de kant van de tong) het schildkraakbeen, achterin de bekerkraakbeentjes en het ringkraakbeen. Dat staat niet op de dia zelf; het kraakbeen komt aan bod in college 5, dia 9–10.</p>"
+          "theory": "<p>De glottis is de opening tussen de stembanden (dia 29). De drie systemen zijn ernaar genoemd: sub-, supra- en glottaal. Samen met het strottenhoofd en de stembanden vormt de glottis het glottale systeem.</p><p>Op het plaatje:</p><ul><li><b>Ovaal:</b> de stemplooien, van boven gezien.</li><li><b>Opening in het ovaal:</b> de glottis.</li><li><b>Zwarte stukjes ernaast:</b> kraakbeen van het strottenhoofd (voorin schildkraakbeen, achterin bekerkraakbeentjes). Niet benoemd op de dia; zie college 5, dia 9–10.</li></ul>"
         },
         {
           "code": "KLC1D51V6",
@@ -3314,11 +3314,11 @@ const DATA = {
               "text": "</p>"
             }
           ],
-          "correct": "retroflex (retroflex)",
-          "ref": "Zie: week 1, college 1, dia 47 en 51",
+          "correct": "retroflex",
+          "ref": "Zie: week 1, college 1, dia 47",
           "image": null,
           "alt": "",
-          "theory": "<p>Retroflex betekent teruggebogen. Deze kolom is leeg in de Nederlandse klankentabel.</p>"
+          "theory": "<p>Retroflex = teruggebogen: de tongpunt krult naar achteren.</p><p>Staat alleen als kolom in de IPA-tabel (dia 47), niet op dia 51. Het standaard-Nederlands heeft geen retroflexe klanken.</p>"
         },
         {
           "code": "KLC1D47V27",
@@ -3462,7 +3462,7 @@ const DATA = {
             }
           ],
           "ref": "Zie: week 1, college 1, dia 56–62",
-          "theory": "<p>Lateraal: lucht langs de zijkanten van de tong. Trilklank: serie korte afsluitingen (tongpunt-r en huig-r). Approximant: nauwelijks constrictie.</p>"
+          "theory": "<ul><li><b>Lateraal</b> (lucht langs de zijkanten van de tong): [l] = de l in <i>land</i>.</li><li><b>Trilklank</b> (serie korte afsluitingen): [r] = tongpunt-r, [ʀ] = huig-r (de ‘keel-r’), allebei de r in <i>rood</i>.</li><li><b>Approximant</b> (nauwelijks vernauwing): [j] = de j in <i>ja</i>; [ʋ] = de w in <i>wat</i> (onderlip vlak bij de boventanden).</li></ul>"
         },
         {
           "code": "KLC1D54V1",
@@ -5265,7 +5265,7 @@ const DATA = {
               "text": "</p>"
             }
           ],
-          "correct": "Retroflex (retroflex)",
+          "correct": "Retroflex",
           "ref": "Zie: week 1, college 1, dia 47",
           "image": "images/KLC1D47V28.webp",
           "alt": "IPA-tabel van de pulmonische consonanten met één kop vervangen door een rood vraagteken",
