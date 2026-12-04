@@ -1253,6 +1253,12 @@ details.cat[open] .chev {
   outline: 0.12em dashed rgba(31, 95, 191, 0.55);
 }
 
+/* Met het toetsenbord op een vak: de gewone focusrand, anders verdwijnt die onder de stippellijn hierboven. */
+.zone.target:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
 .chip {
   position: absolute;
   z-index: 2;
