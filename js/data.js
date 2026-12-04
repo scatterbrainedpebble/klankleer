@@ -1839,56 +1839,64 @@ const DATA = {
               "x": 6.0,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "piano"
             },
             {
               "text": "<p>[z]</p>",
               "x": 17.5,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "zee"
             },
             {
               "text": "<p>[d]</p>",
               "x": 29.0,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "doek"
             },
             {
               "text": "<p>[k]</p>",
               "x": 40.5,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "kool"
             },
             {
               "text": "<p>[b]</p>",
               "x": 52.0,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "boek"
             },
             {
               "text": "<p>[s]</p>",
               "x": 63.5,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "storm"
             },
             {
               "text": "<p>[t]</p>",
               "x": 75.0,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "tak"
             },
             {
               "text": "<p>[g]</p>",
               "x": 86.5,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "goal"
             }
           ],
           "zones": [
@@ -3223,35 +3231,40 @@ const DATA = {
               "x": 12.0,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "piano"
             },
             {
               "text": "<p>[v]</p>",
               "x": 28.667,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "vier"
             },
             {
               "text": "<p>[ŋ]</p>",
               "x": 45.333,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "bang"
             },
             {
               "text": "<p>[d]</p>",
               "x": 62.0,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "doek"
             },
             {
               "text": "<p>[s]</p>",
               "x": 78.667,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "storm"
             }
           ],
           "zones": [
@@ -3393,35 +3406,40 @@ const DATA = {
               "x": 12.0,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "leren"
             },
             {
               "text": "<p>[r]</p>",
               "x": 28.667,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "ramp (tongpunt-r)"
             },
             {
               "text": "<p>[j]</p>",
               "x": 45.333,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "jaar"
             },
             {
               "text": "<p>[ʋ]</p>",
               "x": 62.0,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "waar"
             },
             {
               "text": "<p>[ʀ]</p>",
               "x": 78.667,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "ramp (huig-r)"
             }
           ],
           "zones": [
@@ -3676,28 +3694,32 @@ const DATA = {
               "x": 15.333,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "kool"
             },
             {
               "text": "<p>[m]</p>",
               "x": 35.333,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "maat"
             },
             {
               "text": "<p>[ɹ]</p>",
               "x": 55.333,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "maar"
             },
             {
               "text": "<p>[b]</p>",
               "x": 75.333,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "boek"
             }
           ],
           "zones": [
@@ -3909,21 +3931,24 @@ const DATA = {
               "x": 20.333,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "ramp (tongpunt-r)"
             },
             {
               "text": "<p>[ɾ]</p>",
               "x": 45.333,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "bureau"
             },
             {
               "text": "<p>[l]</p>",
               "x": 70.333,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "leren"
             }
           ],
           "zones": [
@@ -4023,210 +4048,240 @@ const DATA = {
               "x": 4.125,
               "y": 71.14,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "ramp (huig-r)"
             },
             {
               "text": "<p>m</p>",
               "x": 10.432,
               "y": 71.14,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "maat"
             },
             {
               "text": "<p>ɣ</p>",
               "x": 16.739,
               "y": 71.14,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "dertig duizend"
             },
             {
               "text": "<p>j</p>",
               "x": 23.045,
               "y": 71.14,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "jaar"
             },
             {
               "text": "<p>ʋ</p>",
               "x": 29.352,
               "y": 71.14,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "waar"
             },
             {
               "text": "<p>l</p>",
               "x": 35.659,
               "y": 71.14,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "leren"
             },
             {
               "text": "<p>h</p>",
               "x": 41.966,
               "y": 71.14,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "hulp"
             },
             {
               "text": "<p>k</p>",
               "x": 48.273,
               "y": 71.14,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "kool"
             },
             {
               "text": "<p>ɟ</p>",
               "x": 54.58,
               "y": 71.14,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "jazz"
             },
             {
               "text": "<p>w</p>",
               "x": 60.886,
               "y": 71.14,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "bouwen"
             },
             {
               "text": "<p>x</p>",
               "x": 67.193,
               "y": 71.14,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "goud"
             },
             {
               "text": "<p>g</p>",
               "x": 73.5,
               "y": 71.14,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "goal"
             },
             {
               "text": "<p>z</p>",
               "x": 79.807,
               "y": 71.14,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "zee"
             },
             {
               "text": "<p>c</p>",
               "x": 86.114,
               "y": 71.14,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "dat je"
             },
             {
               "text": "<p>ʒ</p>",
               "x": 92.42,
               "y": 71.14,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "bagage"
             },
             {
               "text": "<p>d</p>",
               "x": 4.125,
               "y": 84.912,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "doek"
             },
             {
               "text": "<p>p</p>",
               "x": 10.432,
               "y": 84.912,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "piano"
             },
             {
               "text": "<p>ɹ</p>",
               "x": 16.739,
               "y": 84.912,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "maar"
             },
             {
               "text": "<p>b</p>",
               "x": 23.045,
               "y": 84.912,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "boek"
             },
             {
               "text": "<p>ʃ</p>",
               "x": 29.352,
               "y": 84.912,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "douche"
             },
             {
               "text": "<p>ɲ</p>",
               "x": 35.659,
               "y": 84.912,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "oranje"
             },
             {
               "text": "<p>f</p>",
               "x": 41.966,
               "y": 84.912,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "fier"
             },
             {
               "text": "<p>ʔ</p>",
               "x": 48.273,
               "y": 84.912,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "be_amen"
             },
             {
               "text": "<p>ɱ</p>",
               "x": 54.58,
               "y": 84.912,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "onweer"
             },
             {
               "text": "<p>s</p>",
               "x": 60.886,
               "y": 84.912,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "storm"
             },
             {
               "text": "<p>r</p>",
               "x": 67.193,
               "y": 84.912,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "ramp (tongpunt-r)"
             },
             {
               "text": "<p>v</p>",
               "x": 73.5,
               "y": 84.912,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "vier"
             },
             {
               "text": "<p>ŋ</p>",
               "x": 79.807,
               "y": 84.912,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "bang"
             },
             {
               "text": "<p>t</p>",
               "x": 86.114,
               "y": 84.912,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "tak"
             },
             {
               "text": "<p>n</p>",
               "x": 92.42,
               "y": 84.912,
               "w": 2.125,
-              "h": 2.25
+              "h": 2.25,
+              "example": "nu"
             }
           ],
           "zones": [
@@ -4696,35 +4751,40 @@ const DATA = {
               "x": 12.0,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "gans (zuidelijke uitspraak)"
             },
             {
               "text": "<p>[g]</p>",
               "x": 28.667,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "goal"
             },
             {
               "text": "<p>[n]</p>",
               "x": 45.333,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "nu"
             },
             {
               "text": "<p>[w]</p>",
               "x": 62.0,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "bouwen"
             },
             {
               "text": "<p>[z]</p>",
               "x": 78.667,
               "y": 72,
               "w": 3.5,
-              "h": 2
+              "h": 2,
+              "example": "zee"
             }
           ],
           "zones": [
@@ -6693,91 +6753,104 @@ const DATA = {
               "x": 79.0,
               "y": 7.5,
               "w": 3.6,
-              "h": 2.3
+              "h": 2.3,
+              "example": "ziek"
             },
             {
               "text": "<span class=\"ipa\">y(ː)</span>",
               "x": 89.0,
               "y": 7.5,
               "w": 3.6,
-              "h": 2.3
+              "h": 2.3,
+              "example": "fuut"
             },
             {
               "text": "<span class=\"ipa\">ɪ</span>",
               "x": 79.0,
               "y": 20.0,
               "w": 3.6,
-              "h": 2.3
+              "h": 2.3,
+              "example": "bit"
             },
             {
               "text": "<span class=\"ipa\">ʏ</span>",
               "x": 89.0,
               "y": 20.0,
               "w": 3.6,
-              "h": 2.3
+              "h": 2.3,
+              "example": "bus"
             },
             {
               "text": "<span class=\"ipa\">u(ː)</span>",
               "x": 79.0,
               "y": 32.5,
               "w": 3.6,
-              "h": 2.3
+              "h": 2.3,
+              "example": "boek"
             },
             {
               "text": "<span class=\"ipa\">eː</span>",
               "x": 89.0,
               "y": 32.5,
               "w": 3.6,
-              "h": 2.3
+              "h": 2.3,
+              "example": "beek"
             },
             {
               "text": "<span class=\"ipa\">øː</span>",
               "x": 79.0,
               "y": 45.0,
               "w": 3.6,
-              "h": 2.3
+              "h": 2.3,
+              "example": "deuk"
             },
             {
               "text": "<span class=\"ipa\">ə</span>",
               "x": 89.0,
               "y": 45.0,
               "w": 3.6,
-              "h": 2.3
+              "h": 2.3,
+              "example": "baken"
             },
             {
               "text": "<span class=\"ipa\">oː</span>",
               "x": 79.0,
               "y": 57.5,
               "w": 3.6,
-              "h": 2.3
+              "h": 2.3,
+              "example": "boot"
             },
             {
               "text": "<span class=\"ipa\">ɛ(ː)</span>",
               "x": 89.0,
               "y": 57.5,
               "w": 3.6,
-              "h": 2.3
+              "h": 2.3,
+              "example": "bek"
             },
             {
               "text": "<span class=\"ipa\">ɔ(ː)</span>",
               "x": 79.0,
               "y": 70.0,
               "w": 3.6,
-              "h": 2.3
+              "h": 2.3,
+              "example": "bot"
             },
             {
               "text": "<span class=\"ipa\">aː</span>",
               "x": 89.0,
               "y": 70.0,
               "w": 3.6,
-              "h": 2.3
+              "h": 2.3,
+              "example": "kaak"
             },
             {
               "text": "<span class=\"ipa\">ɑ</span>",
               "x": 79.0,
               "y": 82.5,
               "w": 3.6,
-              "h": 2.3
+              "h": 2.3,
+              "example": "bak"
             }
           ],
           "num": 34,
@@ -7079,105 +7152,120 @@ const DATA = {
               "x": 2.5,
               "y": 3.25,
               "w": 4,
-              "h": 3
+              "h": 3,
+              "example": "crème"
             },
             {
               "text": "<span class=\"ipa\">œː</span>",
               "x": 14.5,
               "y": 3.25,
               "w": 4,
-              "h": 3
+              "h": 3,
+              "example": "freule"
             },
             {
               "text": "<span class=\"ipa\">ʒ</span>",
               "x": 26.5,
               "y": 3.25,
               "w": 4,
-              "h": 3
+              "h": 3,
+              "example": "bagage"
             },
             {
               "text": "<span class=\"ipa\">uː</span>",
               "x": 38.5,
               "y": 3.25,
               "w": 4,
-              "h": 3
+              "h": 3,
+              "example": "boer"
             },
             {
               "text": "<span class=\"ipa\">ɟ</span>",
               "x": 50.5,
               "y": 3.25,
               "w": 4,
-              "h": 3
+              "h": 3,
+              "example": "jazz"
             },
             {
               "text": "<span class=\"ipa\">ɱ</span>",
               "x": 62.5,
               "y": 3.25,
               "w": 4,
-              "h": 3
+              "h": 3,
+              "example": "onweer"
             },
             {
               "text": "<span class=\"ipa\">c</span>",
               "x": 74.5,
               "y": 3.25,
               "w": 4,
-              "h": 3
+              "h": 3,
+              "example": "dat je"
             },
             {
               "text": "<span class=\"ipa\">yː</span>",
               "x": 86.5,
               "y": 3.25,
               "w": 4,
-              "h": 3
+              "h": 3,
+              "example": "muur"
             },
             {
               "text": "<span class=\"ipa\">ʃ</span>",
               "x": 2.5,
               "y": 12.99,
               "w": 4,
-              "h": 3
+              "h": 3,
+              "example": "douche"
             },
             {
               "text": "<span class=\"ipa\">ɹ</span>",
               "x": 14.5,
               "y": 12.99,
               "w": 4,
-              "h": 3
+              "h": 3,
+              "example": "maar"
             },
             {
               "text": "<span class=\"ipa\">ɔː</span>",
               "x": 26.5,
               "y": 12.99,
               "w": 4,
-              "h": 3
+              "h": 3,
+              "example": "zone"
             },
             {
               "text": "<span class=\"ipa\">ɲ</span>",
               "x": 38.5,
               "y": 12.99,
               "w": 4,
-              "h": 3
+              "h": 3,
+              "example": "oranje"
             },
             {
               "text": "<span class=\"ipa\">ɡ</span>",
               "x": 50.5,
               "y": 12.99,
               "w": 4,
-              "h": 3
+              "h": 3,
+              "example": "goal"
             },
             {
               "text": "<span class=\"ipa\">ʔ</span>",
               "x": 62.5,
               "y": 12.99,
               "w": 4,
-              "h": 3
+              "h": 3,
+              "example": "be_amen"
             },
             {
               "text": "<span class=\"ipa\">iː</span>",
               "x": 74.5,
               "y": 12.99,
               "w": 4,
-              "h": 3
+              "h": 3,
+              "example": "mier"
             }
           ],
           "num": 43,
@@ -7237,21 +7325,24 @@ const DATA = {
               "x": 21.16,
               "y": 88.44,
               "w": 5,
-              "h": 3
+              "h": 3,
+              "example": "koud"
             },
             {
               "text": "<span class=\"ipa\">œy̑</span>",
               "x": 44.44,
               "y": 88.44,
               "w": 5,
-              "h": 3
+              "h": 3,
+              "example": "kuiken"
             },
             {
               "text": "<span class=\"ipa\">ɛi̯</span>",
               "x": 67.72,
               "y": 88.44,
               "w": 5,
-              "h": 3
+              "h": 3,
+              "example": "dijk"
             }
           ],
           "num": 44,

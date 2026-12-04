@@ -137,6 +137,50 @@ function drawDrag({ item, view, given, keepRight, card, feedback, finish, rememb
     });
   });
 
+  /* ---------- voorbeeldwoorden bij klanken (alleen als de kaartjes een 'example' hebben) ---------- */
+
+  // Een regel boven het speelveld. Wijs je een klank aan (muis) of kies je hem (tikken of
+  // toetsenbord), dan staat daar een Nederlands voorbeeldwoord, bijvoorbeeld '[ʋ] als in waar'.
+  const EXAMPLE_PROMPT = 'Wijs een klank aan of tik hem aan voor een voorbeeldwoord.';
+  const hasExamples = item.els.some((el) => el.example);
+  const exampleLine = hasExamples
+    ? h('p', { class: 'dq-example', 'aria-live': 'polite' }, EXAMPLE_PROMPT)
+    : null;
+
+  /** Zet het voorbeeld van een kaartje in de regel (of de uitleg als er geen kaartje is). */
+  function showExample(chip) {
+    if (!exampleLine) {
+      return;
+    }
+    const el = chip ? item.els[chipIndexOf(chip)] : null;
+    if (el && el.example) {
+      const sound = el.text.replace(/<[^>]+>|[[\]]|\(ː\)/g, '').trim();
+      exampleLine.replaceChildren('[' + sound + '] als in ', h('b', {}, el.example));
+    } else {
+      exampleLine.textContent = EXAMPLE_PROMPT;
+    }
+  }
+
+  if (compact && exampleLine) {
+    // Op de telefoon staat de regel bovenaan de voorraad kaartjes, zodat je hem ziet als je tikt.
+    pool.prepend(exampleLine);
+  }
+  if (hasExamples) {
+    for (const chip of chips) {
+      chip.addEventListener('pointerenter', (event) => {
+        if (event.pointerType === 'mouse') {
+          showExample(chip);
+        }
+      });
+      chip.addEventListener('pointerleave', (event) => {
+        if (event.pointerType === 'mouse') {
+          showExample(selected);
+        }
+      });
+      chip.addEventListener('focus', () => showExample(chip));
+    }
+  }
+
   // De stijl van elk kaartje op zijn startplek, om het later terug te kunnen leggen.
   const homeStyles = chips.map((chip) => chip.getAttribute('style'));
 
@@ -222,6 +266,9 @@ function drawDrag({ item, view, given, keepRight, card, feedback, finish, rememb
    */
   function select(chip) {
     selected = chip;
+    if (chip) {
+      showExample(chip);
+    }
     for (const other of chips) {
       other.classList.toggle('sel', other === chip);
       const unavailable = isKept(other) || (chip && zoneOfChip.has(chipIndexOf(other)));
@@ -424,6 +471,9 @@ function drawDrag({ item, view, given, keepRight, card, feedback, finish, rememb
   const compactHint =
     'Op een telefoon tik je in plaats van te slepen: eerst een woord, dan een nummer in de lijst onder het plaatje.';
   add(card, h('h2', { html: item.question }));
+  if (exampleLine && !compact) {
+    add(card, exampleLine);
+  }
   if (compact && !view) {
     // Op de telefoon staat de uitleg meteen onder de vraag, nog boven het plaatje.
     add(card, h('p', { class: 'hint' }, compactHint));
