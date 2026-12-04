@@ -8141,7 +8141,7 @@ const DATA = {
           "title": "Geluid – frequentie",
           "cat": "Geluid",
           "ref": "Zie: week 3, college 4, dia 27",
-          "theory": "<p>Hertz = het aantal cycli (trillingen) per seconde. Een toon van 100 Hz trilt 100 keer per seconde.</p>",
+          "theory": "<p>Hertz = het aantal trillingen (cycli, oscillaties) per seconde. Een toon van 100 Hz trilt 100 keer per seconde.</p>",
           "question": "<p>Vul het ontbrekende woord in.</p>",
           "segs": [
             {
@@ -8151,7 +8151,10 @@ const DATA = {
               "blank": [
                 "trilling",
                 "cyclus",
-                "trillingen"
+                "trillingen",
+                "cycli",
+                "oscillatie",
+                "oscillaties"
               ]
             },
             {
