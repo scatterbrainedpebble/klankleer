@@ -3569,7 +3569,7 @@ const DATA = {
           "cat": "Wijze",
           "type": "card",
           "front": "<p>Noem de zeven wijzen van articulatie.</p>",
-          "back": "<p>Plosieven, fricatieven, nasalen, lateralen, trilklanken (ratelaars), taps, approximanten</p>",
+          "back": "<p>Plosieven, fricatieven, nasalen, lateralen, trilklanken (ratelaars), taps, approximanten<br>Engels: plosive, fricative, nasal, lateral, trill, tap/flap, approximant</p>",
           "ref": "Zie: week 1, college 1, dia 64",
           "image": null,
           "alt": "",
@@ -3659,36 +3659,8 @@ const DATA = {
           "theory": "<p>Het zachte gehemelte. Hier staan [k], [g], [ŋ], [x] en [ɣ].</p>"
         },
         {
-          "code": "KLC1D27V13",
-          "num": 101,
-          "title": "Spraakorganen",
-          "cat": "Spraakorganen",
-          "type": "blanks",
-          "question": "<p>Naar welk spraakorgaan wijst M?</p>",
-          "segs": [
-            {
-              "text": "<p>"
-            },
-            {
-              "blank": [
-                "slokdarm",
-                "esophagus",
-                "oesophagus"
-              ]
-            },
-            {
-              "text": "</p>"
-            }
-          ],
-          "correct": "slokdarm (esophagus)",
-          "ref": "Zie: week 1, college 1, dia 27",
-          "image": "images/KLC1D27a.webp",
-          "alt": "Doorsnede van het hoofd met de spraakorganen, labels vervangen door letters A tot en met M",
-          "theory": "<p>De slokdarm ligt achter de luchtpijp en is voor voedsel. Hij speelt geen rol bij het maken van spraakklanken.</p>"
-        },
-        {
           "code": "KLC1D64V4",
-          "num": 102,
+          "num": 101,
           "title": "Wijze – klanken indelen",
           "cat": "Wijze",
           "type": "drag",
@@ -3769,7 +3741,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V19",
-          "num": 103,
+          "num": 102,
           "title": "Wijze – definities",
           "cat": "Wijze",
           "type": "blanks",
@@ -3798,20 +3770,20 @@ const DATA = {
         },
         {
           "code": "KLC1D58V1",
-          "num": 104,
+          "num": 103,
           "title": "Wijze – nasalen",
           "cat": "Wijze",
           "type": "card",
           "front": "<p>Zijn nasalen in het Nederlands stemhebbend of stemloos?</p>",
-          "back": "<p>In het Nederlands altijd stemhebbend. (Zeldzaam: in het Faeröers kunnen nasalen ook stemloos zijn: <em>einki</em>.)</p>",
+          "back": "<p>In het Nederlands altijd stemhebbend.</p>",
           "ref": "Zie: week 1, college 1, dia 58",
           "image": null,
           "alt": "",
-          "theory": "<p>Zeldzaam: in het Faeröers kunnen nasalen ook stemloos zijn, zoals in einki.</p>"
+          "theory": "<p>Stemloze nasalen zijn zeldzaam, maar komen bijvoorbeeld voor in het Faeröers (<em>einki</em>).</p>"
         },
         {
           "code": "KLC1D47V35",
-          "num": 105,
+          "num": 104,
           "title": "Wijze – IPA-tabel",
           "cat": "Wijze",
           "type": "blanks",
@@ -3839,7 +3811,7 @@ const DATA = {
         },
         {
           "code": "KLC1D51V8",
-          "num": 106,
+          "num": 105,
           "title": "Plaats – passieve articulatoren",
           "cat": "Plaats",
           "type": "blanks",
@@ -3866,7 +3838,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V12",
-          "num": 107,
+          "num": 106,
           "title": "Plaats – definities",
           "cat": "Plaats",
           "type": "blanks",
@@ -3894,7 +3866,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V33",
-          "num": 108,
+          "num": 107,
           "title": "Plaats – IPA-tabel",
           "cat": "Plaats",
           "type": "blanks",
@@ -3921,7 +3893,7 @@ const DATA = {
         },
         {
           "code": "KLC1D64V5",
-          "num": 109,
+          "num": 108,
           "title": "Wijze – klanken indelen",
           "cat": "Wijze",
           "type": "drag",
@@ -3990,11 +3962,11 @@ const DATA = {
             }
           ],
           "ref": "Zie: week 1, college 1, dia 56–62",
-          "theory": "<p>[r] en [ɾ] lijken op elkaar: een trilklank heeft een serie afsluitingen, een tap maar één. Bij [l] stroomt de lucht langs de zijkanten van de tong.</p>"
+          "theory": "<ul><li><b>[r]</b> trilklank: rollende tongpunt-r, zoals in <i>rood</i>.</li><li><b>[ɾ]</b> tap: één tikje van de tongpunt, zoals de r in <i>bureau</i>.</li><li><b>[l]</b> lateraal: lucht langs de zijkanten van de tong.</li></ul>"
         },
         {
           "code": "KLC1D47V16",
-          "num": 110,
+          "num": 109,
           "title": "Wijze – definities",
           "cat": "Wijze",
           "type": "blanks",
@@ -4022,7 +3994,7 @@ const DATA = {
         },
         {
           "code": "KLC1D60V1",
-          "num": 111,
+          "num": 110,
           "title": "Wijze – trilklanken",
           "cat": "Wijze",
           "type": "card",
@@ -4035,7 +4007,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V3",
-          "num": 112,
+          "num": 111,
           "title": "Classificatie – Nederlandse klanken",
           "cat": "Classificatie",
           "type": "drag",
@@ -4594,7 +4566,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V40",
-          "num": 113,
+          "num": 112,
           "title": "Wijze – IPA-tabel",
           "cat": "Wijze",
           "type": "blanks",
@@ -4623,7 +4595,7 @@ const DATA = {
         },
         {
           "code": "KLC1D51V9",
-          "num": 114,
+          "num": 113,
           "title": "Plaats – passieve articulatoren",
           "cat": "Plaats",
           "type": "blanks",
@@ -4652,7 +4624,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V8",
-          "num": 115,
+          "num": 114,
           "title": "Plaats – definities",
           "cat": "Plaats",
           "type": "blanks",
@@ -4680,7 +4652,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V26",
-          "num": 116,
+          "num": 115,
           "title": "Plaats – IPA-tabel",
           "cat": "Plaats",
           "type": "blanks",
@@ -4708,7 +4680,7 @@ const DATA = {
         },
         {
           "code": "KLC1D64V6",
-          "num": 117,
+          "num": 116,
           "title": "Wijze – klanken indelen",
           "cat": "Wijze",
           "type": "drag",
@@ -4807,7 +4779,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V21",
-          "num": 118,
+          "num": 117,
           "title": "Wijze – definities",
           "cat": "Wijze",
           "type": "blanks",
@@ -4836,7 +4808,7 @@ const DATA = {
         },
         {
           "code": "KLC1D62V1",
-          "num": 119,
+          "num": 118,
           "title": "Wijze – approximanten",
           "cat": "Wijze",
           "type": "card",
@@ -4849,7 +4821,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V34",
-          "num": 120,
+          "num": 119,
           "title": "Wijze – IPA-tabel",
           "cat": "Wijze",
           "type": "blanks",
@@ -4878,7 +4850,7 @@ const DATA = {
         },
         {
           "code": "KLC1D51V10",
-          "num": 121,
+          "num": 120,
           "title": "Plaats – passieve articulatoren",
           "cat": "Plaats",
           "type": "blanks",
@@ -4905,7 +4877,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V13",
-          "num": 122,
+          "num": 121,
           "title": "Plaats – definities",
           "cat": "Plaats",
           "type": "blanks",
@@ -4934,7 +4906,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V24",
-          "num": 123,
+          "num": 122,
           "title": "Plaats – IPA-tabel",
           "cat": "Plaats",
           "type": "blanks",
@@ -4961,7 +4933,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V17",
-          "num": 124,
+          "num": 123,
           "title": "Wijze – definities",
           "cat": "Wijze",
           "type": "blanks",
@@ -4990,7 +4962,7 @@ const DATA = {
         },
         {
           "code": "KLC1D56V2",
-          "num": 125,
+          "num": 124,
           "title": "Wijze – plosieven en fricatieven",
           "cat": "Wijze",
           "type": "card",
@@ -5003,7 +4975,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V37",
-          "num": 126,
+          "num": 125,
           "title": "Wijze – IPA-tabel",
           "cat": "Wijze",
           "type": "blanks",
@@ -5032,7 +5004,7 @@ const DATA = {
         },
         {
           "code": "KLC1D51V11",
-          "num": 127,
+          "num": 126,
           "title": "Plaats – passieve articulatoren",
           "cat": "Plaats",
           "type": "blanks",
@@ -5059,7 +5031,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V6",
-          "num": 128,
+          "num": 127,
           "title": "Plaats – definities",
           "cat": "Plaats",
           "type": "blanks",
@@ -5086,7 +5058,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V31",
-          "num": 129,
+          "num": 128,
           "title": "Plaats – IPA-tabel",
           "cat": "Plaats",
           "type": "blanks",
@@ -5114,7 +5086,7 @@ const DATA = {
         },
         {
           "code": "KLC1D66V1",
-          "num": 130,
+          "num": 129,
           "title": "Classificatie – kenmerken van consonanten",
           "cat": "Classificatie",
           "type": "blanks",
@@ -5150,7 +5122,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V18",
-          "num": 131,
+          "num": 130,
           "title": "Wijze – definities",
           "cat": "Wijze",
           "type": "blanks",
@@ -5179,7 +5151,7 @@ const DATA = {
         },
         {
           "code": "KLC1D58V2",
-          "num": 132,
+          "num": 131,
           "title": "Wijze – nasalen",
           "cat": "Wijze",
           "type": "card",
@@ -5192,7 +5164,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V41",
-          "num": 133,
+          "num": 132,
           "title": "Wijze – IPA-tabel",
           "cat": "Wijze",
           "type": "blanks",
@@ -5220,7 +5192,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V10",
-          "num": 134,
+          "num": 133,
           "title": "Plaats – definities",
           "cat": "Plaats",
           "type": "blanks",
@@ -5247,7 +5219,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V28",
-          "num": 135,
+          "num": 134,
           "title": "Plaats – IPA-tabel",
           "cat": "Plaats",
           "type": "blanks",
@@ -5273,7 +5245,7 @@ const DATA = {
         },
         {
           "code": "KLC1D65V1",
-          "num": 136,
+          "num": 135,
           "title": "Systemen – overzicht",
           "cat": "Systemen",
           "type": "card",
@@ -5286,7 +5258,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V20",
-          "num": 137,
+          "num": 136,
           "title": "Wijze – definities",
           "cat": "Wijze",
           "type": "blanks",
@@ -5314,20 +5286,20 @@ const DATA = {
         },
         {
           "code": "KLC1D61V1",
-          "num": 138,
+          "num": 137,
           "title": "Wijze – taps",
           "cat": "Wijze",
           "type": "card",
           "front": "<p>Wat is het verschil tussen een tap en een trilklank?</p>",
-          "back": "<p>Een trilklank is een serie van zeer korte afsluitingen; een tap heeft één enkele afsluiting. Bij een tap bouwt er geen spanning op en is er dus geen release burst. Voorbeeld: [ɾ] in Amerikaans-Engels <em>better</em>.</p>",
+          "back": "<p>Een trilklank is een serie van zeer korte afsluitingen; een tap heeft één enkele afsluiting. Bij een tap bouwt er geen spanning op en is er dus geen release burst.</p>",
           "ref": "Zie: week 1, college 1, dia 61",
           "image": null,
           "alt": "",
-          "theory": "<p>Bij een tap bouwt er geen spanning op, dus er is ook geen release burst. Voorbeeld: [ɾ] in Amerikaans-Engels <i>bette<b>r</b></i>.</p>"
+          "theory": "<p><b>[r]</b> trilklank: rollende tongpunt-r, zoals in <i>rood</i>.<br><b>[ɾ]</b> tap: één tikje van de tongpunt, zoals de r in <i>bureau</i>.<br>Op de dia: de tt in Amerikaans-Engels <i>better</i> is ook een [ɾ].</p>"
         },
         {
           "code": "KLC1D47V36",
-          "num": 139,
+          "num": 138,
           "title": "Wijze – IPA-tabel",
           "cat": "Wijze",
           "type": "blanks",
@@ -5356,7 +5328,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V1",
-          "num": 140,
+          "num": 139,
           "title": "Plaats – IPA-tabel",
           "cat": "Plaats",
           "type": "drag",
@@ -5573,7 +5545,7 @@ const DATA = {
         },
         {
           "code": "KLC1D66V2",
-          "num": 141,
+          "num": 140,
           "title": "Classificatie – laryngale kenmerken",
           "cat": "Classificatie",
           "type": "blanks",
@@ -5603,7 +5575,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V22",
-          "num": 142,
+          "num": 141,
           "title": "Wijze – definities",
           "cat": "Wijze",
           "type": "blanks",
@@ -5631,7 +5603,7 @@ const DATA = {
         },
         {
           "code": "KLC1D63V1",
-          "num": 143,
+          "num": 142,
           "title": "Wijze – approximanten",
           "cat": "Wijze",
           "type": "card",
@@ -5644,7 +5616,7 @@ const DATA = {
         },
         {
           "code": "KLC1D47V39",
-          "num": 144,
+          "num": 143,
           "title": "Wijze – IPA-tabel",
           "cat": "Wijze",
           "type": "blanks",
@@ -5672,7 +5644,7 @@ const DATA = {
         },
         {
           "code": "KLC1D66V3",
-          "num": 145,
+          "num": 144,
           "title": "Classificatie – supralaryngale kenmerken",
           "cat": "Classificatie",
           "type": "card",
@@ -5685,7 +5657,7 @@ const DATA = {
         },
         {
           "code": "KLC1D58V3",
-          "num": 146,
+          "num": 145,
           "title": "Wijze – nasalen",
           "cat": "Wijze",
           "type": "card",
@@ -5698,7 +5670,7 @@ const DATA = {
         },
         {
           "code": "KLC1D56V4",
-          "num": 147,
+          "num": 146,
           "title": "Wijze – plosieven en fricatieven",
           "cat": "Wijze",
           "type": "blanks",
@@ -5725,7 +5697,7 @@ const DATA = {
         },
         {
           "code": "KLC1D58V4",
-          "num": 148,
+          "num": 147,
           "title": "Wijze – nasalen",
           "cat": "Wijze",
           "type": "card",
@@ -5738,7 +5710,7 @@ const DATA = {
         },
         {
           "code": "KLC1D63V2",
-          "num": 149,
+          "num": 148,
           "title": "Wijze – approximanten",
           "cat": "Wijze",
           "type": "card",
@@ -14465,7 +14437,7 @@ const DATA = {
           "title": "Opdracht 1 – IPA-symbool",
           "cat": "Opdracht 1",
           "ref": "Zie: week 2, college 3, dia 17",
-          "theory": "<p>Stemloze uvulaire fricatief = [χ].</p>",
+          "theory": "<p>Stemloze uvulaire fricatief = [χ]. Uvula = huig.</p>",
           "question": "Opdracht 2: Geef het IPA-symbool van een <b>stemloze uvulaire fricatief</b>.",
           "answers": [
             "χ"
@@ -18672,7 +18644,7 @@ const DATA = {
           "title": "IPA-symbolen – symbool",
           "cat": "IPA-symbolen",
           "ref": "Zie: week 2, college 3, dia 17",
-          "theory": "<p>Stemloze uvulaire fricatief = [χ].</p>",
+          "theory": "<p>Stemloze uvulaire fricatief = [χ]. Uvula = huig.</p>",
           "question": "2.2 Geef het IPA-symbool van een <b>stemloze uvulaire fricatief</b>.",
           "answers": [
             "χ"
