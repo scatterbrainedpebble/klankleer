@@ -3569,7 +3569,7 @@ const DATA = {
           "cat": "Wijze",
           "type": "card",
           "front": "<p>Noem de zeven wijzen van articulatie.</p>",
-          "back": "<p>Plosieven, fricatieven, nasalen, lateralen, trilklanken (ratelaars), taps, approximanten</p>",
+          "back": "<p>Plosieven, fricatieven, nasalen, lateralen, trilklanken (ratelaars), taps, approximanten<br>Engels (mag ook): plosive, fricative, nasal, lateral, trill, tap/flap, approximant</p>",
           "ref": "Zie: week 1, college 1, dia 64",
           "image": null,
           "alt": "",
