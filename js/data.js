@@ -5295,7 +5295,7 @@ const DATA = {
           "ref": "Zie: week 1, college 1, dia 61",
           "image": null,
           "alt": "",
-          "theory": "<ul><li><b>[r]</b> trilklank: rollende tongpunt-r, zoals in <i>rood</i>.</li><li><b>[ɾ]</b> tap: één tikje van de tongpunt, zoals de r in <i>bureau</i>.</li><li>Op de dia: de tt in Amerikaans-Engels <i>better</i> is ook een [ɾ].</li></ul>"
+          "theory": "<p><b>[r]</b> trilklank: rollende tongpunt-r, zoals in <i>rood</i>.<br><b>[ɾ]</b> tap: één tikje van de tongpunt, zoals de r in <i>bureau</i>.<br>Op de dia: de tt in Amerikaans-Engels <i>better</i> is ook een [ɾ].</p>"
         },
         {
           "code": "KLC1D47V36",
