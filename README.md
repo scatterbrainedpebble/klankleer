@@ -2,7 +2,7 @@
 
 Een website om klankleer te oefenen: vragen per college, met herhaling van wat je onjuist had, een overzicht van je voortgang en een review van lastige vragen.
 
-De site staat op <https://scatterbrainedpebble.github.io/klankleer/>.
+De site staat online op <https://scatterbrainedpebble.github.io/klankleer-site/>, achter een wachtwoord (zie hieronder).
 
 ## Hoe de site in elkaar zit
 
@@ -52,6 +52,9 @@ js/
     habit.js          gewoontetracker tot het tentamen (#/gewoonte)
   vendor/pdfjs/     pdf.js van Mozilla (versie 3.11.174), om PDF's te tekenen; niet zelf aanpassen
 images/             de plaatjes bij de vragen
+tools/
+  encrypt-site.js   maakt de versleutelde versie van de site voor online (map dist/)
+  lock-page.html    het wachtwoordscherm van die versie
 android/            de Android-app (zie android/README.md)
 ```
 
@@ -102,3 +105,20 @@ npx prettier@3.3.3 --check .
 - `prettier@3.3.3` is het programma, met het versienummer erbij zodat de uitkomst altijd gelijk is.
 - `--check` kijkt alleen en verandert niets. Met `--write` op die plek past Prettier de bestanden aan.
 - `.` betekent: alle bestanden in deze map.
+
+## Online, achter een wachtwoord
+
+Deze repo is privé: de vragen en de plaatjes van de dia's zijn niet openbaar. Online staat alleen een
+versleutelde versie, in de openbare repo `klankleer-site`. Dat gaat zo:
+
+1. Na elke merge naar `main` draait `.github/workflows/site.yml` op GitHub.
+2. Die draait `node tools/encrypt-site.js dist`: de hele site (html, css, scripts en plaatjes) wordt één
+   bestand, versleuteld met het wachtwoord (AES-GCM; de sleutel komt uit het wachtwoord via PBKDF2).
+3. De map `dist/` wordt naar `klankleer-site` gezet. GitHub Pages laat die zien.
+
+Wie de site opent, ziet eerst het wachtwoordscherm (`tools/lock-page.html`). Met 'Onthoud mij op dit
+apparaat' bewaart de browser de sleutel, zodat je het wachtwoord daar maar één keer typt.
+
+Het wachtwoord staat nergens in de code, alleen als secret `SITE_PASSWORD` in de instellingen van deze repo
+(Settings › Secrets and variables › Actions). Een ander wachtwoord: pas dat secret aan en draai de workflow
+opnieuw (Actions › Online site › Run workflow).

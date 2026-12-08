@@ -2,7 +2,7 @@
 
 Een kleine Android-app rond de oefensite. De app:
 
-- laat de site zien (https://scatterbrainedpebble.github.io/klankleer/), dus een bijgewerkte site staat meteen ook in de app;
+- laat de site zien (https://scatterbrainedpebble.github.io/klankleer-site/, achter een wachtwoord), dus een bijgewerkte site staat meteen ook in de app;
 - stuurt elke dag een herinnering om **09:30**, **13:00** en **20:00** voor een sessie van 5 vragen (pagina `#/sessie`);
 - kijkt een uur later (10:30, 14:00, 21:00) of die sessie gedaan is, en herinnert je anders nog één keer;
 - houdt in de **gewoontetracker** (`#/gewoonte`) bij welke sessies je gedaan hebt, tot het tentamen op 28 januari 2027. Daarna stoppen de herinneringen.
@@ -31,7 +31,7 @@ meldt `js/pages/session.js` een afgeronde sessie aan de app, en slaat `js/pages/
 Dat gebeurt vanzelf op GitHub (`.github/workflows/android.yml`) bij elke wijziging in deze map.
 Na een merge naar `main` staat de nieuwste APK hier:
 
-https://github.com/scatterbrainedpebble/klankleer/releases/download/app/klankleer.apk
+https://github.com/scatterbrainedpebble/klankleer-site/releases/download/app/klankleer.apk
 
 ## De sleutel
 

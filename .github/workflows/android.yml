@@ -3,7 +3,7 @@
 # Wanneer:  bij elke wijziging in de map android/ (ook in een pull request),
 #           of met de hand via het tabblad Actions > Android-app > Run workflow.
 # Resultaat: de APK staat als 'artifact' bij de run (tabblad Actions).
-#           Na een merge naar main komt hij ook bij Releases, onder 'Klankleer-app',
+#           Na een merge naar main komt hij ook bij Releases van klankleer-site, onder 'Klankleer-app',
 #           met een vaste downloadlink (zie android/README.md).
 
 name: Android-app
@@ -47,12 +47,15 @@ jobs:
           name: klankleer-apk
           path: klankleer.apk
 
-      - name: APK bij Releases zetten (alleen op main)
+      # De APK komt bij de openbare repo klankleer-site, zodat de downloadlink ook werkt
+      # nu deze repo privé is. Daarvoor is het secret DEPLOY_TOKEN nodig (zie site.yml).
+      - name: APK bij Releases van klankleer-site zetten (alleen op main)
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
+          GH_REPO: scatterbrainedpebble/klankleer-site
         run: |
           gh release delete app --yes --cleanup-tag || true
-          gh release create app klankleer.apk \
+          gh release create app klankleer.apk --target main \
             --title "Klankleer-app" \
             --notes "Nieuwste versie van de Android-app (build ${{ github.run_number }}). Installeren: zie android/README.md."
