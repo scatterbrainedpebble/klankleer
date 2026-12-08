@@ -20697,6 +20697,7252 @@ const DATA = {
       ]
     },
     {
+      "id": "v7",
+      "title": "Verdieping syllabestructuur",
+      "week": "Verdieping · college 7",
+      "sub": "De hele syllabeboom: pre-margin, margin core, satellite, peak, coda en appendix",
+      "group": "verdieping",
+      "items": [
+        {
+          "type": "mc",
+          "code": "KLV7D61V1",
+          "title": "Boom – minimale syllabe",
+          "cat": "Boom",
+          "ref": "Zie: week 4, college 7, dia 61",
+          "theory": "<p>Een syllabe heeft een piek nodig: meestal een klinker.</p><p>Voorbeeld: <i>u</i> <span class=\"ipa\">[y]</span> is alleen een peak.</p>",
+          "question": "<p>Een syllabe kan heel klein zijn. Welke plek in de syllabeboom moet <b>altijd</b> gevuld zijn?</p>",
+          "answers": [
+            {
+              "text": "peak",
+              "correct": true
+            },
+            {
+              "text": "margin core",
+              "correct": false
+            },
+            {
+              "text": "coda",
+              "correct": false
+            },
+            {
+              "text": "satellite",
+              "correct": false
+            }
+          ],
+          "num": 1
+        },
+        {
+          "type": "mc",
+          "code": "KLV7D62V1",
+          "title": "Boom – optimale syllabe",
+          "cat": "Boom",
+          "ref": "Zie: week 4, college 7, dia 62",
+          "theory": "<p>Voorbeeld: <i>zo</i>, <i>na</i>.</p><p>Er zijn talen zonder coda, maar geen talen zonder CV.</p>",
+          "question": "<p>De <b>optimale syllabe</b> bestaat uit een margin core en een peak: een medeklinker en een klinker (CV). Wat is er bijzonder aan?</p>",
+          "answers": [
+            {
+              "text": "Hij komt in alle talen voor.",
+              "correct": true
+            },
+            {
+              "text": "Hij komt alleen in het Nederlands voor.",
+              "correct": false
+            },
+            {
+              "text": "Hij heeft altijd een coda.",
+              "correct": false
+            },
+            {
+              "text": "Hij heeft geen onset.",
+              "correct": false
+            }
+          ],
+          "num": 2
+        },
+        {
+          "type": "mc",
+          "code": "KLV7D63V1",
+          "title": "Boom – gesloten syllabe",
+          "cat": "Boom",
+          "ref": "Zie: week 4, college 7, dia 63",
+          "theory": "<p>Gesloten: eindigt op een medeklinker (CVC).</p><p>Open: eindigt op de klinker, zoals <i>zo</i>.</p>",
+          "question": "<p>De syllabe <b>kop</b> heeft na de peak nog een medeklinker, in de coda. Hoe heet zo’n syllabe?</p>",
+          "answers": [
+            {
+              "text": "gesloten syllabe",
+              "correct": true
+            },
+            {
+              "text": "open syllabe",
+              "correct": false
+            },
+            {
+              "text": "onsetloze syllabe",
+              "correct": false
+            },
+            {
+              "text": "minimale syllabe",
+              "correct": false
+            }
+          ],
+          "num": 3
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D59V1",
+          "title": "Boom – onderste rij",
+          "cat": "Boom",
+          "ref": "Zie: week 4, college 7, dia 59",
+          "theory": "<p>Onset: margin core + satellite.</p><p>Nucleus: peak + satellite.</p><p>Pre-margin vooraan en appendix achteraan hangen met een stippellijn aan de boom.</p>",
+          "question": "Hieronder staat de uitgebreide syllabeboom. Sleep de namen naar de onderste rij plekken.",
+          "size": {
+            "width": 900,
+            "height": 387
+          },
+          "bg": "images/KLV7D59V1.webp",
+          "hint": "Sleep de namen naar de vakjes. Op een telefoon kun je ook eerst een naam en dan een vakje aantikken. Met het toetsenbord: Tab naar een naam en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.56,
+              "y": 83.98,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 16.22,
+              "y": 83.98,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 29.89,
+              "y": 83.98,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                1,
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.56,
+              "y": 83.98,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                5
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.22,
+              "y": 83.98,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                1,
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 70.89,
+              "y": 83.98,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                6
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.56,
+              "y": 83.98,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                3
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "pre-margin",
+              "x": 2.22,
+              "y": 6.46,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "satellite",
+              "x": 18.11,
+              "y": 6.46,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "satellite",
+              "x": 34.0,
+              "y": 6.46,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "appendix",
+              "x": 49.89,
+              "y": 6.46,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "margin core",
+              "x": 65.78,
+              "y": 6.46,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "peak",
+              "x": 81.67,
+              "y": 6.46,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "coda",
+              "x": 2.22,
+              "y": 21.96,
+              "w": 8,
+              "h": 2.6
+            }
+          ],
+          "num": 4
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D65V1",
+          "title": "Boom – binnen en buiten de syllabe",
+          "cat": "Boom",
+          "ref": "Zie: week 4, college 7, dia 65",
+          "theory": "<p>Rhyme = nucleus (peak + satellite) + coda.</p><p>Buiten de syllabe: de gestippelde lijnen in de boom.</p>",
+          "question": "Waar hoort elke plek bij: bij de onset, bij de rhyme, of buiten de syllabe?",
+          "size": {
+            "width": 900,
+            "height": 520
+          },
+          "bg": "images/KLV7D65V1.webp",
+          "hint": "Sleep de plekken naar de vakjes. Op een telefoon kun je ook eerst een plek en dan een vakje aantikken. Met het toetsenbord: Tab naar een plek en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.22,
+              "y": 44.23,
+              "w": 16.69,
+              "h": 16.88,
+              "single": false,
+              "correct": [
+                5,
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 35.22,
+              "y": 44.23,
+              "w": 16.69,
+              "h": 16.88,
+              "single": false,
+              "correct": [
+                0,
+                2,
+                6
+              ],
+              "label": ""
+            },
+            {
+              "x": 68.11,
+              "y": 44.23,
+              "w": 16.69,
+              "h": 16.88,
+              "single": false,
+              "correct": [
+                4,
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "peak",
+              "x": 2.22,
+              "y": 4.81,
+              "w": 11,
+              "h": 2.6
+            },
+            {
+              "text": "appendix",
+              "x": 23.44,
+              "y": 4.81,
+              "w": 11,
+              "h": 2.6
+            },
+            {
+              "text": "satellite (nucleus)",
+              "x": 44.67,
+              "y": 4.81,
+              "w": 11,
+              "h": 2.6
+            },
+            {
+              "text": "satellite (onset)",
+              "x": 65.89,
+              "y": 4.81,
+              "w": 11,
+              "h": 2.6
+            },
+            {
+              "text": "pre-margin",
+              "x": 2.22,
+              "y": 17.31,
+              "w": 11,
+              "h": 2.6
+            },
+            {
+              "text": "margin core",
+              "x": 23.44,
+              "y": 17.31,
+              "w": 11,
+              "h": 2.6
+            },
+            {
+              "text": "coda",
+              "x": 44.67,
+              "y": 17.31,
+              "w": 11,
+              "h": 2.6
+            }
+          ],
+          "num": 5
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V1",
+          "title": "Boom – wat staat waar",
+          "cat": "Boom",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>Sonoor = veel klank: l, r, m, n, ng en w zijn sonoor; plofklanken het minst.</p>",
+          "question": "Welke omschrijving hoort bij welke plek?",
+          "size": {
+            "width": 900,
+            "height": 777
+          },
+          "bg": "images/KLV7D64V1.webp",
+          "hint": "Sleep de omschrijvingen naar de vakjes. Op een telefoon kun je ook eerst een omschrijving en dan een vakje aantikken. Met het toetsenbord: Tab naar een omschrijving en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 27.78,
+              "y": 39.25,
+              "w": 25.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                6
+              ],
+              "label": ""
+            },
+            {
+              "x": 27.78,
+              "y": 47.75,
+              "w": 25.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 27.78,
+              "y": 56.24,
+              "w": 25.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 27.78,
+              "y": 64.74,
+              "w": 25.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 27.78,
+              "y": 73.23,
+              "w": 25.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 27.78,
+              "y": 81.72,
+              "w": 25.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                5
+              ],
+              "label": ""
+            },
+            {
+              "x": 27.78,
+              "y": 90.22,
+              "w": 25.25,
+              "h": 3.25,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "extra medeklinker na de coda",
+              "x": 2.22,
+              "y": 3.22,
+              "w": 24,
+              "h": 2.6
+            },
+            {
+              "text": "de klinker",
+              "x": 46.56,
+              "y": 3.22,
+              "w": 24,
+              "h": 2.6
+            },
+            {
+              "text": "kern van de onset, minst sonoor",
+              "x": 2.22,
+              "y": 10.94,
+              "w": 24,
+              "h": 2.6
+            },
+            {
+              "text": "tweede klank van de onset, sonoor",
+              "x": 46.56,
+              "y": 10.94,
+              "w": 24,
+              "h": 2.6
+            },
+            {
+              "text": "sonore klank direct na de klinker",
+              "x": 2.22,
+              "y": 18.66,
+              "w": 24,
+              "h": 2.6
+            },
+            {
+              "text": "medeklinker na de nucleus",
+              "x": 46.56,
+              "y": 18.66,
+              "w": 24,
+              "h": 2.6
+            },
+            {
+              "text": "vóór de margin core, vaak een s",
+              "x": 2.22,
+              "y": 26.38,
+              "w": 24,
+              "h": 2.6
+            }
+          ],
+          "num": 6
+        },
+        {
+          "type": "mc",
+          "code": "KLV7D64V2",
+          "title": "Boom – sonority hierarchy",
+          "cat": "Boom",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>Voorbeelden: k<b>l</b>ap, t<b>r</b>ek, z<b>w</b>ak.</p><p>Plofklanken zijn het minst sonoor: die staan op de margin core.</p>",
+          "question": "<p>Van de margin core naar de peak worden de klanken steeds <b>sonoorder</b> (meer klank). Welke klanken staan daarom vaak op de satellite-plek van de onset?</p>",
+          "answers": [
+            {
+              "text": "l, r en w",
+              "correct": true
+            },
+            {
+              "text": "p, t en k",
+              "correct": false
+            },
+            {
+              "text": "s en f",
+              "correct": false
+            },
+            {
+              "text": "klinkers",
+              "correct": false
+            }
+          ],
+          "num": 7
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D63V2",
+          "title": "Simpel – kop",
+          "cat": "Simpel",
+          "ref": "Zie: week 4, college 7, dia 63",
+          "theory": "<p>Eén medeklinker in de onset: die staat altijd op de margin core.</p>",
+          "question": "Sleep elke klank van <b>kop</b> <span class=\"ipa\">[kɔp]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)<br><i>Tip: de klinker staat op de peak; een medeklinker ervóór op de margin core, een medeklinker erná in de coda.</i>",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D63V2.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "3. p",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. k",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ɔ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 8
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D63V3",
+          "title": "Simpel – vis",
+          "cat": "Simpel",
+          "ref": "Zie: week 4, college 7, dia 63",
+          "theory": "<p>De andere vijf plekken blijven leeg.</p>",
+          "question": "Sleep elke klank van <b>vis</b> <span class=\"ipa\">[vɪs]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D63V3.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "1. v",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. s",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ɪ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 9
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D57V1",
+          "title": "Simpel – ik",
+          "cat": "Simpel",
+          "ref": "Zie: week 4, college 7, dia 57",
+          "theory": "<p>Geen onset: een onsetloze syllabe.</p><p>De margin core mag leeg blijven; de peak niet.</p>",
+          "question": "Sleep elke klank van <b>ik</b> <span class=\"ipa\">[ɪk]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D57V1.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "2. k",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. ɪ",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 10
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D63V4",
+          "title": "Simpel – bus",
+          "cat": "Simpel",
+          "ref": "Zie: week 4, college 7, dia 63",
+          "theory": "<p>Gesloten syllabe: eindigt op een medeklinker.</p>",
+          "question": "Sleep elke klank van <b>bus</b> <span class=\"ipa\">[bʏs]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D63V4.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "3. s",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ʏ",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. b",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 11
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V3",
+          "title": "Onset – klap",
+          "cat": "Onset",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>[l] is sonoorder dan [k]: dichter bij de peak.</p>",
+          "question": "Sleep elke klank van <b>klap</b> <span class=\"ipa\">[klɑp]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)<br><i>Tip: staan er twee medeklinkers in de onset, dan staat de minst sonore (hier de plofklank) op de margin core en de sonoordere op de satellite.</i>",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V3.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "3. ɑ",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. k",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. l",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. p",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 12
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V4",
+          "title": "Onset – trek",
+          "cat": "Onset",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>[r] is sonoorder dan [t].</p>",
+          "question": "Sleep elke klank van <b>trek</b> <span class=\"ipa\">[trɛk]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V4.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "1. t",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. ɛ",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. k",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. r",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 13
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V5",
+          "title": "Onset – vlek",
+          "cat": "Onset",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>Ook een fricatief kan op de margin core staan: [v] is minder sonoor dan [l].</p>",
+          "question": "Sleep elke klank van <b>vlek</b> <span class=\"ipa\">[vlɛk]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V5.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "2. l",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. k",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. v",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. ɛ",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 14
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V6",
+          "title": "Onset – zwak",
+          "cat": "Onset",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>[ʋ] = de w van <i><b>w</b>at</i>: een approximant, sonoorder dan [z].</p>",
+          "question": "Sleep elke klank van <b>zwak</b> <span class=\"ipa\">[zʋɑk]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V6.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "3. ɑ",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. k",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ʋ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. z",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 15
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V7",
+          "title": "Onset – prik",
+          "cat": "Onset",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>[r] staat dichter bij de peak dan [p].</p>",
+          "question": "Sleep elke klank van <b>prik</b> <span class=\"ipa\">[prɪk]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V7.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "3. ɪ",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. p",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. k",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. r",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 16
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V8",
+          "title": "Onset – knip",
+          "cat": "Onset",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>Een nasaal is sonoorder dan een plofklank: [n] op de satellite.</p>",
+          "question": "Sleep elke klank van <b>knip</b> <span class=\"ipa\">[knɪp]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V8.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "2. n",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. k",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. ɪ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. p",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 17
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V9",
+          "title": "Onset – fris",
+          "cat": "Onset",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>[f] minder sonoor, [r] sonoorder.</p>",
+          "question": "Sleep elke klank van <b>fris</b> <span class=\"ipa\">[frɪs]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V9.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "3. ɪ",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. s",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. r",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. f",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 18
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V10",
+          "title": "Onset – kwik",
+          "cat": "Onset",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>Twee keer [k]: de eerste op de margin core, de laatste in de coda.</p>",
+          "question": "Sleep elke klank van <b>kwik</b> <span class=\"ipa\">[kʋɪk]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V10.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "1. k",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. k",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ʋ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. ɪ",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 19
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V11",
+          "title": "Rhyme – kalf",
+          "cat": "Rhyme",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>[l] direct na de klinker: satellite van de nucleus.</p><p>[f] daarna: coda.</p>",
+          "question": "Sleep elke klank van <b>kalf</b> <span class=\"ipa\">[kɑlf]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)<br><i>Tip: een sonore medeklinker (l, r, m, n, ng) direct na de klinker staat op de satellite van de nucleus; de medeklinker daarna staat in de coda.</i>",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V11.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "3. l",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. k",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ɑ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. f",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 20
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V12",
+          "title": "Rhyme – wolk",
+          "cat": "Rhyme",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>De [ʋ] staat hier alleen in de onset: margin core.</p><p>[l] na de klinker: satellite.</p>",
+          "question": "Sleep elke klank van <b>wolk</b> <span class=\"ipa\">[ʋɔlk]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V12.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "3. l",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ɔ",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. k",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. ʋ",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 21
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V13",
+          "title": "Rhyme – kamp",
+          "cat": "Rhyme",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>Na de peak daalt de sonoriteit: eerst [m], dan [p].</p>",
+          "question": "Sleep elke klank van <b>kamp</b> <span class=\"ipa\">[kɑmp]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V13.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "2. ɑ",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. p",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. m",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. k",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 22
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V14",
+          "title": "Rhyme – hard",
+          "cat": "Rhyme",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>De d aan het eind klinkt als [t].</p><p>[r] na de klinker: satellite.</p>",
+          "question": "Sleep elke klank van <b>hard</b> <span class=\"ipa\">[hɑrt]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V14.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "4. t",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. r",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. h",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ɑ",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 23
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V15",
+          "title": "Rhyme – bank",
+          "cat": "Rhyme",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>[ŋ] = de ng van <i>za<b>ng</b></i>: een nasaal, dus satellite.</p>",
+          "question": "Sleep elke klank van <b>bank</b> <span class=\"ipa\">[bɑŋk]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V15.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "1. b",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. ŋ",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. k",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ɑ",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 24
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V16",
+          "title": "Rhyme – melk",
+          "cat": "Rhyme",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>De [m] vooraan is de margin core: alleen in de onset.</p><p>Satellite van de nucleus = ná de klinker.</p>",
+          "question": "Sleep elke klank van <b>melk</b> <span class=\"ipa\">[mɛlk]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V16.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "4. k",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. m",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. l",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ɛ",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 25
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V17",
+          "title": "Rhyme – hemd",
+          "cat": "Rhyme",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>De d aan het eind klinkt als [t].</p>",
+          "question": "Sleep elke klank van <b>hemd</b> <span class=\"ipa\">[hɛmt]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V17.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "1. h",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. t",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. m",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ɛ",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 26
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V18",
+          "title": "Rhyme – vork",
+          "cat": "Rhyme",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>[r] na de klinker: satellite; [k]: coda.</p>",
+          "question": "Sleep elke klank van <b>vork</b> <span class=\"ipa\">[vɔrk]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V18.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "3. r",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. k",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ɔ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. v",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 27
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V19",
+          "title": "Twee satellites – brand",
+          "cat": "Twee satellites",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>Sonoriteit stijgt naar de peak ([b] → [r]) en daalt daarna ([n] → [t]).</p>",
+          "question": "Sleep elke klank van <b>brand</b> <span class=\"ipa\">[brɑnt]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V19.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "3. ɑ",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. b",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. n",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. t",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. r",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 28
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V20",
+          "title": "Twee satellites – plank",
+          "cat": "Twee satellites",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>Satellite in de onset: vóór de klinker.</p><p>Satellite in de nucleus: ná de klinker.</p>",
+          "question": "Sleep elke klank van <b>plank</b> <span class=\"ipa\">[plɑŋk]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V20.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "5. k",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. p",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. ɑ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. ŋ",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. l",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 29
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V21",
+          "title": "Twee satellites – kramp",
+          "cat": "Twee satellites",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>Spiegelbeeld: plofklank – sonoor – klinker – sonoor – plofklank.</p>",
+          "question": "Sleep elke klank van <b>kramp</b> <span class=\"ipa\">[krɑmp]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V21.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "5. p",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. r",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. ɑ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. k",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. m",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 30
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V22",
+          "title": "Twee satellites – zwart",
+          "cat": "Twee satellites",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>[ʋ] vóór de klinker, [r] erna: allebei sonoor.</p>",
+          "question": "Sleep elke klank van <b>zwart</b> <span class=\"ipa\">[zʋɑrt]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V22.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "4. r",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. ɑ",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ʋ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. z",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. t",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 31
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V23",
+          "title": "Twee satellites – blond",
+          "cat": "Twee satellites",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>De d aan het eind klinkt als [t].</p>",
+          "question": "Sleep elke klank van <b>blond</b> <span class=\"ipa\">[blɔnt]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V23.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "2. l",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. ɔ",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. b",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. t",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. n",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 32
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V24",
+          "title": "Twee satellites – dwerg",
+          "cat": "Twee satellites",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>De g aan het eind klinkt als [x].</p>",
+          "question": "Sleep elke klank van <b>dwerg</b> <span class=\"ipa\">[dʋɛrx]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V24.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "4. r",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ʋ",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. d",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. ɛ",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. x",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 33
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D68V1",
+          "title": "Pre-margin – step",
+          "cat": "Pre-margin",
+          "ref": "Zie: week 4, college 7, dia 68",
+          "theory": "<p>[t] is niet sonoor genoeg voor de satellite.</p><p>Daarom: [t] = margin core, en de [s] ervoor krijgt een eigen plek buiten de onset.</p>",
+          "question": "Sleep elke klank van <b>step</b> <span class=\"ipa\">[stɛp]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)<br><i>Tip: een plofklank is niet sonoor genoeg voor de satellite. Staat er een s vóór een plofklank, dan staat de plofklank op de margin core en de s op de pre-margin.</i>",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D68V1.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "3. ɛ",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. t",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. s",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. p",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 34
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D68V2",
+          "title": "Pre-margin – stok",
+          "cat": "Pre-margin",
+          "ref": "Zie: week 4, college 7, dia 68",
+          "theory": "<p>[s] vóór een plofklank: pre-margin.</p>",
+          "question": "Sleep elke klank van <b>stok</b> <span class=\"ipa\">[stɔk]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D68V2.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "2. t",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. s",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. k",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. ɔ",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 35
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D68V3",
+          "title": "Pre-margin – spek",
+          "cat": "Pre-margin",
+          "ref": "Zie: week 4, college 7, dia 68",
+          "theory": "<p>[p] is de margin core: de minst sonore klank.</p>",
+          "question": "Sleep elke klank van <b>spek</b> <span class=\"ipa\">[spɛk]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D68V3.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "2. p",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. ɛ",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. k",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. s",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 36
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D68V4",
+          "title": "Pre-margin – strand",
+          "cat": "Pre-margin",
+          "ref": "Zie: week 4, college 7, dia 68",
+          "theory": "<p>Drie medeklinkers vooraan: pre-margin, margin core, satellite.</p>",
+          "question": "Sleep elke klank van <b>strand</b> <span class=\"ipa\">[strɑnt]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D68V4.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                5
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "2. t",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. r",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. s",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. ɑ",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. n",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "6. t",
+              "x": 47.78,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 37
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D66V1",
+          "title": "Pre-margin – psi",
+          "cat": "Pre-margin",
+          "ref": "Zie: week 4, college 7, dia 66",
+          "theory": "<p>Hier staat de [s] op de margin core en de [p] op de pre-margin.</p><p>De [s] is niet sonoor genoeg voor de satellite.</p>",
+          "question": "Sleep elke klank van <b>psi</b> <span class=\"ipa\">[psi]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D66V1.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "2. s",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. p",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. i",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 38
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D68V5",
+          "title": "Pre-margin – straf",
+          "cat": "Pre-margin",
+          "ref": "Zie: week 4, college 7, dia 68",
+          "theory": "<p>[t] → [r] → [ɑ]: steeds sonoorder.</p><p>De [s] staat ervoor, buiten de onset.</p>",
+          "question": "Sleep elke klank van <b>straf</b> <span class=\"ipa\">[strɑf]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D68V5.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "1. s",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. ɑ",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. r",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. f",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. t",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 39
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D60V1",
+          "title": "Pre-margin – schrik",
+          "cat": "Pre-margin",
+          "ref": "Zie: week 4, college 7, dia 60",
+          "theory": "<p>Zoals bij <i>schaap</i>: [s] pre-margin, [x] margin core.</p><p>[x] = de ch van <i>la<b>ch</b>en</i>.</p>",
+          "question": "Sleep elke klank van <b>schrik</b> <span class=\"ipa\">[sxrɪk]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D60V1.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "2. x",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. k",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. s",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. r",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. ɪ",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 40
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D68V6",
+          "title": "Pre-margin – sprint",
+          "cat": "Pre-margin",
+          "ref": "Zie: week 4, college 7, dia 68",
+          "theory": "<p>Zelfde patroon als <i>strand</i>.</p>",
+          "question": "Sleep elke klank van <b>sprint</b> <span class=\"ipa\">[sprɪnt]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D68V6.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                5
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "6. t",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. p",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. ɪ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. n",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. s",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. r",
+              "x": 47.78,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 41
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D68V7",
+          "title": "Pre-margin – spurt",
+          "cat": "Pre-margin",
+          "ref": "Zie: week 4, college 7, dia 68",
+          "theory": "<p>[r] staat hier ná de klinker: satellite van de nucleus.</p>",
+          "question": "Sleep elke klank van <b>spurt</b> <span class=\"ipa\">[spʏrt]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D68V7.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "4. r",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. t",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. ʏ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. s",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. p",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 42
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D65V2",
+          "title": "Appendix – bask",
+          "cat": "Appendix",
+          "ref": "Zie: week 4, college 7, dia 65",
+          "theory": "<p>De coda heeft één plek: [s].</p><p>[k] past niet meer: appendix.</p>",
+          "question": "Sleep elke klank van <b>bask</b> <span class=\"ipa\">[bɑsk]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)<br><i>Tip: de coda heeft maar één plek; een medeklinker die daarna nog komt, staat in de appendix.</i>",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D65V2.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "2. ɑ",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. s",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. k",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. b",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 43
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D65V3",
+          "title": "Appendix – wesp",
+          "cat": "Appendix",
+          "ref": "Zie: week 4, college 7, dia 65",
+          "theory": "<p>[s] = coda, [p] = appendix.</p><p>Een s is geen satellite: die plek is voor sonore klanken.</p>",
+          "question": "Sleep elke klank van <b>wesp</b> <span class=\"ipa\">[ʋɛsp]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D65V3.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "4. p",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ɛ",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. ʋ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. s",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 44
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D65V4",
+          "title": "Appendix – vast",
+          "cat": "Appendix",
+          "ref": "Zie: week 4, college 7, dia 65",
+          "theory": "<p>Na [s] in de coda: [t] in de appendix.</p>",
+          "question": "Sleep elke klank van <b>vast</b> <span class=\"ipa\">[vɑst]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D65V4.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "1. v",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. t",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ɑ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. s",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 45
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D68V8",
+          "title": "Appendix – herfst",
+          "cat": "Appendix",
+          "ref": "Zie: week 4, college 7, dia 68",
+          "theory": "<p>De appendix kan twee klanken hebben: [st].</p>",
+          "question": "Sleep elke klank van <b>herfst</b> <span class=\"ipa\">[hɛrfst]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D68V8.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                5
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1,
+                4
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "1. h",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. s",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ɛ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. r",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "6. t",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. f",
+              "x": 47.78,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 46
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D68V9",
+          "title": "Appendix – markt",
+          "cat": "Appendix",
+          "ref": "Zie: week 4, college 7, dia 68",
+          "theory": "<p>[r] satellite, [k] coda: de [t] past niet meer in de rhyme.</p>",
+          "question": "Sleep elke klank van <b>markt</b> <span class=\"ipa\">[mɑrkt]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D68V9.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "3. r",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. t",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ɑ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. k",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. m",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 47
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D68V10",
+          "title": "Appendix – dorst",
+          "cat": "Appendix",
+          "ref": "Zie: week 4, college 7, dia 68",
+          "theory": "<p>Coda vol met [s]: [t] naar de appendix.</p>",
+          "question": "Sleep elke klank van <b>dorst</b> <span class=\"ipa\">[dɔrst]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D68V10.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "4. s",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. r",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ɔ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. d",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. t",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 48
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D68V11",
+          "title": "Appendix – ergst",
+          "cat": "Appendix",
+          "ref": "Zie: week 4, college 7, dia 68",
+          "theory": "<p>Geen onset: onsetloze syllabe.</p><p>Zoals <i>herfst</i>: twee klanken in de appendix.</p>",
+          "question": "Sleep elke klank van <b>ergst</b> <span class=\"ipa\">[ɛrxst]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D68V11.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0,
+                3
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "4. s",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. r",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. ɛ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. t",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. x",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 49
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D68V12",
+          "title": "Appendix – hengst",
+          "cat": "Appendix",
+          "ref": "Zie: week 4, college 7, dia 68",
+          "theory": "<p>[ŋ] = de ng van <i>za<b>ng</b></i>: sonoor, dus satellite.</p>",
+          "question": "Sleep elke klank van <b>hengst</b> <span class=\"ipa\">[hɛŋst]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D68V12.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "2. ɛ",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. t",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. h",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. s",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. ŋ",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 50
+        },
+        {
+          "type": "mc",
+          "code": "KLV7D60V2",
+          "title": "Taalverwerving – welke plek blijft",
+          "cat": "Taalverwerving",
+          "ref": "Zie: week 4, college 7, dia 60",
+          "theory": "<p>Voorbeeld: <i>kraag</i> → <span class=\"ipa\">[kaːx]</span>.</p>",
+          "question": "<p>Jonge kinderen laten vaak klanken weg uit een onset met meer medeklinkers. Welke plek van de onset <b>houden</b> ze?</p>",
+          "answers": [
+            {
+              "text": "margin core",
+              "correct": true
+            },
+            {
+              "text": "satellite",
+              "correct": false
+            },
+            {
+              "text": "pre-margin",
+              "correct": false
+            },
+            {
+              "text": "appendix",
+              "correct": false
+            }
+          ],
+          "num": 51
+        },
+        {
+          "type": "mc",
+          "code": "KLV7D60V3",
+          "title": "Taalverwerving – klap",
+          "cat": "Taalverwerving",
+          "ref": "Zie: week 4, college 7, dia 60",
+          "theory": "<p>[l] = satellite; [k] = margin core, die blijft.</p>",
+          "question": "<p>Een kind zegt <span class=\"ipa\">[kɑp]</span> voor <b>klap</b>. Op welke plek stond de klank die het weglaat?</p>",
+          "answers": [
+            {
+              "text": "satellite",
+              "correct": true
+            },
+            {
+              "text": "margin core",
+              "correct": false
+            },
+            {
+              "text": "pre-margin",
+              "correct": false
+            },
+            {
+              "text": "coda",
+              "correct": false
+            }
+          ],
+          "num": 52
+        },
+        {
+          "type": "mc",
+          "code": "KLV7D60V4",
+          "title": "Taalverwerving – stok",
+          "cat": "Taalverwerving",
+          "ref": "Zie: week 4, college 7, dia 60",
+          "theory": "<p>[s] = pre-margin: valt weg.</p><p>[t] = margin core: blijft.</p><p>Op de dia: <i>step</i> → [tɛp].</p>",
+          "question": "<p>Wat zegt een jong kind waarschijnlijk voor <b>stok</b>?</p>",
+          "answers": [
+            {
+              "text": "<span class=\"ipa\">[tɔk]</span>",
+              "correct": true
+            },
+            {
+              "text": "<span class=\"ipa\">[sɔk]</span>",
+              "correct": false
+            },
+            {
+              "text": "<span class=\"ipa\">[ɔk]</span>",
+              "correct": false
+            },
+            {
+              "text": "<span class=\"ipa\">[stɔ]</span>",
+              "correct": false
+            }
+          ],
+          "num": 53
+        },
+        {
+          "type": "mc",
+          "code": "KLV7D60V5",
+          "title": "Taalverwerving – trap",
+          "cat": "Taalverwerving",
+          "ref": "Zie: week 4, college 7, dia 60",
+          "theory": "<p>[r] = satellite: valt weg.</p>",
+          "question": "<p>Wat zegt een jong kind waarschijnlijk voor <b>trap</b>?</p>",
+          "answers": [
+            {
+              "text": "<span class=\"ipa\">[tɑp]</span>",
+              "correct": true
+            },
+            {
+              "text": "<span class=\"ipa\">[rɑp]</span>",
+              "correct": false
+            },
+            {
+              "text": "<span class=\"ipa\">[ɑp]</span>",
+              "correct": false
+            },
+            {
+              "text": "<span class=\"ipa\">[trɑ]</span>",
+              "correct": false
+            }
+          ],
+          "num": 54
+        },
+        {
+          "type": "mc",
+          "code": "KLV7D60V6",
+          "title": "Taalverwerving – schaap",
+          "cat": "Taalverwerving",
+          "ref": "Zie: week 4, college 7, dia 60",
+          "theory": "<p>Het kind houdt de margin core: [x].</p>",
+          "question": "<p>Een kind zegt <span class=\"ipa\">[xaːp]</span> voor <b>schaap</b>. Wat zegt dat over de [s]?</p>",
+          "answers": [
+            {
+              "text": "De [s] staat op de pre-margin.",
+              "correct": true
+            },
+            {
+              "text": "De [s] staat op de margin core.",
+              "correct": false
+            },
+            {
+              "text": "De [s] staat op de satellite.",
+              "correct": false
+            },
+            {
+              "text": "De [s] staat in de appendix.",
+              "correct": false
+            }
+          ],
+          "num": 55
+        },
+        {
+          "type": "mc",
+          "code": "KLV7D67V1",
+          "title": "Taalverwerving – snoep",
+          "cat": "Taalverwerving",
+          "ref": "Zie: week 4, college 7, dia 67",
+          "theory": "<p>[s] pre-margin + [n] margin core → [nup].</p><p>[s] margin core + [n] satellite → [sup].</p>",
+          "question": "<p>Bij <b>snoep</b> zegt het ene kind <span class=\"ipa\">[nup]</span> en het andere <span class=\"ipa\">[sup]</span>. Hoe kan dat?</p>",
+          "answers": [
+            {
+              "text": "Er zijn twee analyses van de onset mogelijk.",
+              "correct": true
+            },
+            {
+              "text": "Het ene kind houdt de satellite.",
+              "correct": false
+            },
+            {
+              "text": "De [s] staat in de appendix.",
+              "correct": false
+            },
+            {
+              "text": "Snoep heeft geen margin core.",
+              "correct": false
+            }
+          ],
+          "num": 56
+        },
+        {
+          "type": "mc",
+          "code": "KLV7D64V25",
+          "title": "Twee analyses – smurf",
+          "cat": "Twee analyses",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>Net als bij <i>snoep</i> kan het ook anders: [s] pre-margin, [m] margin core.</p>",
+          "question": "<p>In <b>smurf</b> <span class=\"ipa\">[smʏrf]</span> kun je de [m] op de satellite van de onset zetten. Waar staat de [s] dan?</p>",
+          "answers": [
+            {
+              "text": "margin core",
+              "correct": true
+            },
+            {
+              "text": "pre-margin",
+              "correct": false
+            },
+            {
+              "text": "peak",
+              "correct": false
+            },
+            {
+              "text": "appendix",
+              "correct": false
+            }
+          ],
+          "num": 57
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D68V13",
+          "title": "Alles – sterk",
+          "cat": "Alles",
+          "ref": "Zie: week 4, college 7, dia 68",
+          "theory": "<p>Pre-margin vooraan, satellite na de klinker.</p>",
+          "question": "Sleep elke klank van <b>sterk</b> <span class=\"ipa\">[stɛrk]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D68V13.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "2. t",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. s",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. k",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. r",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. ɛ",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 58
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D68V14",
+          "title": "Alles – sterkst",
+          "cat": "Alles",
+          "ref": "Zie: week 4, college 7, dia 68",
+          "theory": "<p>Alleen de satellite van de onset blijft leeg.</p>",
+          "question": "Sleep elke klank van <b>sterkst</b> <span class=\"ipa\">[stɛrkst]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D68V14.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                6
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3,
+                5
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "3. ɛ",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. s",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. t",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "6. s",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. r",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "7. t",
+              "x": 47.78,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. k",
+              "x": 56.89,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 59
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D68V15",
+          "title": "Alles – strengst",
+          "cat": "Alles",
+          "ref": "Zie: week 4, college 7, dia 68",
+          "theory": "<p>Alle zeven plekken zijn gevuld.</p>",
+          "question": "Sleep elke klank van <b>strengst</b> <span class=\"ipa\">[strɛŋst]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D68V15.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                6
+              ],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                5
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "6. s",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "7. t",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. r",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. t",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. ɛ",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. ŋ",
+              "x": 47.78,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. s",
+              "x": 56.89,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 60
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D68V16",
+          "title": "Alles – schrikt",
+          "cat": "Alles",
+          "ref": "Zie: week 4, college 7, dia 68",
+          "theory": "<p>Alleen de satellite van de nucleus blijft leeg.</p>",
+          "question": "Sleep elke klank van <b>schrikt</b> <span class=\"ipa\">[sxrɪkt]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D68V16.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                5
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "2. x",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. ɪ",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. r",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. s",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. k",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "6. t",
+              "x": 47.78,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 61
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D64V26",
+          "title": "Alles – trend",
+          "cat": "Alles",
+          "ref": "Zie: week 4, college 7, dia 64",
+          "theory": "<p>Zelfde patroon als <i>brand</i>.</p>",
+          "question": "Sleep elke klank van <b>trend</b> <span class=\"ipa\">[trɛnt]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D64V26.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "4. n",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. t",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. ɛ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. t",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. r",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 62
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D65V5",
+          "title": "Alles – kust",
+          "cat": "Alles",
+          "ref": "Zie: week 4, college 7, dia 65",
+          "theory": "<p>Zelfde patroon als <i>vast</i>.</p>",
+          "question": "Sleep elke klank van <b>kust</b> <span class=\"ipa\">[kʏst]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D65V5.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "4. t",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. k",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. s",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. ʏ",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 63
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D68V17",
+          "title": "Alles – stomp",
+          "cat": "Alles",
+          "ref": "Zie: week 4, college 7, dia 68",
+          "theory": "<p>[s] vóór [t]: pre-margin; [m] na de klinker: satellite.</p>",
+          "question": "Sleep elke klank van <b>stomp</b> <span class=\"ipa\">[stɔmp]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D68V17.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "2. t",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "4. m",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. p",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. s",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. ɔ",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 64
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D68V18",
+          "title": "Alles – vlecht",
+          "cat": "Alles",
+          "ref": "Zie: week 4, college 7, dia 68",
+          "theory": "<p>[x] is geen sonore klank: coda, niet satellite.</p><p>[t] daarna: appendix.</p>",
+          "question": "Sleep elke klank van <b>vlecht</b> <span class=\"ipa\">[vlɛxt]</span> naar zijn plek in de syllabeboom. Niet elke plek wordt gebruikt. (De klanken zijn genummerd in de volgorde van het woord.)",
+          "size": {
+            "width": 900,
+            "height": 425
+          },
+          "bg": "images/KLV7D68V18.webp",
+          "hint": "Sleep de klanken naar de vakjes. Op een telefoon kun je ook eerst een klank en dan een vakje aantikken. Met het toetsenbord: Tab naar een klank en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 2.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 16.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 30.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                2
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.44,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [],
+              "label": ""
+            },
+            {
+              "x": 71.11,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                0
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.78,
+              "y": 73.88,
+              "w": 7.0,
+              "h": 6.0,
+              "single": false,
+              "correct": [
+                4
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "4. x",
+              "x": 2.22,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "1. v",
+              "x": 11.33,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "3. ɛ",
+              "x": 20.44,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "2. l",
+              "x": 29.56,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            },
+            {
+              "text": "5. t",
+              "x": 38.67,
+              "y": 5.88,
+              "w": 4.3,
+              "h": 2.6
+            }
+          ],
+          "num": 65
+        },
+        {
+          "type": "drag",
+          "code": "KLV7D59V2",
+          "title": "Boom – de hele boom",
+          "cat": "Boom",
+          "ref": "Zie: week 4, college 7, dia 59",
+          "theory": "<p>syllable → onset + rhyme.</p><p>onset → margin (margin core + satellite).</p><p>rhyme → nucleus (peak + satellite) + coda.</p><p>Gestippeld: pre-margin en appendix.</p>",
+          "question": "Sleep alle namen naar hun plek in de uitgebreide syllabeboom.",
+          "size": {
+            "width": 900,
+            "height": 471
+          },
+          "bg": "images/KLV7D59V2.webp",
+          "hint": "Sleep de namen naar de vakjes. Op een telefoon kun je ook eerst een naam en dan een vakje aantikken. Met het toetsenbord: Tab naar een naam en Enter, daarna met Tab naar het juiste vakje en Enter.",
+          "zones": [
+            {
+              "x": 41.89,
+              "y": 35.88,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                7
+              ],
+              "label": ""
+            },
+            {
+              "x": 23.11,
+              "y": 52.87,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                4
+              ],
+              "label": ""
+            },
+            {
+              "x": 60.67,
+              "y": 52.87,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                5
+              ],
+              "label": ""
+            },
+            {
+              "x": 23.11,
+              "y": 69.85,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                9
+              ],
+              "label": ""
+            },
+            {
+              "x": 50.33,
+              "y": 69.85,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                11
+              ],
+              "label": ""
+            },
+            {
+              "x": 2.56,
+              "y": 86.84,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                3
+              ],
+              "label": ""
+            },
+            {
+              "x": 16.22,
+              "y": 86.84,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                1
+              ],
+              "label": ""
+            },
+            {
+              "x": 29.89,
+              "y": 86.84,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                2,
+                8
+              ],
+              "label": ""
+            },
+            {
+              "x": 43.56,
+              "y": 86.84,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                6
+              ],
+              "label": ""
+            },
+            {
+              "x": 57.22,
+              "y": 86.84,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                2,
+                8
+              ],
+              "label": ""
+            },
+            {
+              "x": 70.89,
+              "y": 86.84,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                10
+              ],
+              "label": ""
+            },
+            {
+              "x": 84.56,
+              "y": 86.84,
+              "w": 7.25,
+              "h": 2.62,
+              "single": true,
+              "correct": [
+                0
+              ],
+              "label": ""
+            }
+          ],
+          "els": [
+            {
+              "text": "appendix",
+              "x": 2.22,
+              "y": 5.31,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "margin core",
+              "x": 18.11,
+              "y": 5.31,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "satellite",
+              "x": 34.0,
+              "y": 5.31,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "pre-margin",
+              "x": 49.89,
+              "y": 5.31,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "onset",
+              "x": 65.78,
+              "y": 5.31,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "rhyme",
+              "x": 81.67,
+              "y": 5.31,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "peak",
+              "x": 2.22,
+              "y": 18.05,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "syllable",
+              "x": 18.11,
+              "y": 18.05,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "satellite",
+              "x": 34.0,
+              "y": 18.05,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "margin",
+              "x": 49.89,
+              "y": 18.05,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "coda",
+              "x": 65.78,
+              "y": 18.05,
+              "w": 8,
+              "h": 2.6
+            },
+            {
+              "text": "nucleus",
+              "x": 81.67,
+              "y": 18.05,
+              "w": 8,
+              "h": 2.6
+            }
+          ],
+          "num": 66
+        }
+      ]
+    },
+    {
       "id": "h1",
       "title": "Huiswerk opdracht 1",
       "week": "Huiswerk · opdracht 1",
@@ -21964,7 +29210,7 @@ const DATA = {
           "title": "Lettergrepen – syllabestructuur",
           "cat": "Lettergrepen",
           "ref": "Zie: week 4, college 7, dia 54",
-          "theory": "<p>Modelantwoord: ergst = onset [–], nucleus [ɛ], coda [rxst]. In de driedelige boom hangen onset en rijm onder de syllabe (σ), en nucleus en coda onder het rijm. Alleen de nucleus is verplicht. Vier medeklinkers in de coda; in het uitgebreide model (dia 65) zou de [t] in een appendix staan.</p>",
+          "theory": "<p>Modelantwoord: ergst = onset [–], nucleus [ɛ], coda [rxst]. In de driedelige boom hangen onset en rijm onder de syllabe (σ), en nucleus en coda onder het rijm. Alleen de nucleus is verplicht. Vier medeklinkers in de coda. In de uitgebreide boom (college 7, dia 59–68): [r] = satellite van de nucleus, [x] = coda, [s] en [t] = appendix.</p>",
           "question": "2.5 De syllabestructuur van <b>ergst</b> <span class=\"ipa\">[ɛrxst]</span>: sleep elke klank naar onset, nucleus of coda. (De klanken zijn genummerd in de volgorde van het woord.)",
           "size": {
             "width": 900,

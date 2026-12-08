@@ -17,8 +17,8 @@ const EXTRA_SECTIONS = [
   },
   {
     group: 'verdieping',
-    title: 'Verdieping werkcolleges',
-    text: 'Extra oefeningen in de stijl van de werkcolleges. Deze vragen komen niet uit de colleges zelf.',
+    title: 'Verdieping',
+    text: 'Extra oefeningen om de stof uit te diepen. Deze vragen komen niet letterlijk uit de colleges.',
   },
   {
     group: 'huiswerk',
