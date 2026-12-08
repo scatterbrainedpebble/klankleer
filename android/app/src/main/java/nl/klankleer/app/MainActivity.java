@@ -38,7 +38,7 @@ import java.nio.charset.StandardCharsets;
 public class MainActivity extends Activity {
 
     /** Het adres van de oefensite. */
-    static final String SITE_URL = "https://scatterbrainedpebble.github.io/klankleer/";
+    static final String SITE_URL = "https://scatterbrainedpebble.github.io/klankleer-site/";
 
     /** Een melding kan de app openen op een bepaalde pagina, bijvoorbeeld '#/sessie'. */
     static final String EXTRA_HASH = "hash";
