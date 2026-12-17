@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Zoekmachines: deze pagina niet opnemen. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Klankleer 1 – Oefenen</title>
+    <!--
+      lock-page.html – het wachtwoordscherm van de online site.
+
+      Dit is een sjabloon: tools/encrypt-site.js zet de versleutelde site in het blok
+      payload hieronder en schrijft het resultaat als index.html in de map dist/.
+
+      Hoe het werkt
+        1. Je typt het wachtwoord.
+        2. Uit het wachtwoord rekent de browser een sleutel uit (PBKDF2, veel rekenrondes,
+           zodat raden traag is).
+        3. Met die sleutel wordt de site ontsleuteld (AES-GCM). Klopt het wachtwoord niet,
+           dan lukt dat niet en zie je een melding.
+        4. De ontsleutelde site vervangt deze pagina.
+      Met 'Onthoud mij' bewaart de browser de sleutel (niet het wachtwoord zelf), zodat je
+      het wachtwoord op dit apparaat niet steeds hoeft te typen.
+    -->
+    <style>
+      :root {
+        --bg: #f4f5f7;
+        --panel: #ffffff;
+        --ink: #1d2330;
+        --muted: #5f6878;
+        --line: #dfe3ea;
+        --accent: #1f5fbf;
+        --bad: #b3261e;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #14171d;
+          --panel: #1d2129;
+          --ink: #e6e9ef;
+          --muted: #9aa3b2;
+          --line: #2e3440;
+          --accent: #6ea2ff;
+          --bad: #ff8a80;
+        }
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: system-ui, sans-serif;
+      }
+      form {
+        width: min(22rem, 90vw);
+        padding: 1.5rem;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: var(--panel);
+      }
+      h1 {
+        margin: 0 0 1rem;
+        font-size: 1.3rem;
+      }
+      input[type='password'] {
+        box-sizing: border-box;
+        width: 100%;
+        padding: 0.6rem;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--bg);
+        color: var(--ink);
+        font-size: 1rem;
+      }
+      label {
+        display: block;
+        margin: 0.8rem 0;
+        color: var(--muted);
+      }
+      button {
+        width: 100%;
+        padding: 0.6rem;
+        border: 0;
+        border-radius: 8px;
+        background: var(--accent);
+        color: #fff;
+        font-size: 1rem;
+        cursor: pointer;
+      }
+      #message {
+        min-height: 1.4em;
+        margin: 0.8rem 0 0;
+        color: var(--bad);
+      }
+    </style>
+  </head>
+  <body>
+    <form id="lock" hidden>
+      <h1>Klankleer 1</h1>
+      <input
+        id="password"
+        type="password"
+        placeholder="Wachtwoord"
+        autocomplete="current-password"
+        autofocus
+      />
+      <label><input id="remember" type="checkbox" checked /> Onthoud mij op dit apparaat</label>
+      <button type="submit">Openen</button>
+      <p id="message" role="alert"></p>
+    </form>
+
+    <!-- De versleutelde site (base64). Zonder het wachtwoord is dit onleesbaar. -->
+    <script id="payload" type="text/plain">
+      __PAYLOAD__
+    </script>
+
+    <script>
+      'use strict';
+
+      // Alles staat binnen deze functie, zodat de namen hier niet botsen met die van de site zelf.
+      (function () {
+        const SALT = '__SALT__'; // vaste 'zout'-waarde (base64): niet geheim, maakt de sleutel uniek voor deze site
+        const ROUNDS = __ROUNDS__; // aantal rekenrondes van PBKDF2
+        const STORAGE_KEY = 'klankleer-sleutel'; // waar 'Onthoud mij' de sleutel bewaart
+
+        const form = document.getElementById('lock');
+        const passwordField = document.getElementById('password');
+        const rememberBox = document.getElementById('remember');
+        const message = document.getElementById('message');
+
+        /** Zet base64-tekst om in bytes. */
+        function fromBase64(text) {
+          return Uint8Array.from(atob(text), (char) => char.charCodeAt(0));
+        }
+
+        /** Zet bytes om in base64-tekst. */
+        function toBase64(bytes) {
+          let text = '';
+          new Uint8Array(bytes).forEach((byte) => (text += String.fromCharCode(byte)));
+          return btoa(text);
+        }
+
+        /** Rekent uit het wachtwoord de sleutel uit (dit duurt bewust even). */
+        async function keyFromPassword(password) {
+          const base = await crypto.subtle.importKey(
+            'raw',
+            new TextEncoder().encode(password),
+            'PBKDF2',
+            false,
+            ['deriveBits'],
+          );
+          return crypto.subtle.deriveBits(
+            { name: 'PBKDF2', hash: 'SHA-256', salt: fromBase64(SALT), iterations: ROUNDS },
+            base,
+            256,
+          );
+        }
+
+        /** Ontsleutelt de site met de sleutel. Geeft een foutmelding als de sleutel niet klopt. */
+        async function decrypt(rawKey) {
+          const key = await crypto.subtle.importKey('raw', rawKey, 'AES-GCM', false, ['decrypt']);
+          const data = fromBase64(document.getElementById('payload').textContent.trim());
+          const iv = data.slice(0, 12); // de eerste 12 bytes: het startgetal van deze versleuteling
+          const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, key, data.slice(12));
+          return new TextDecoder().decode(plain);
+        }
+
+        /** Vervangt deze pagina door de ontsleutelde site. */
+        function show(html) {
+          document.open();
+          document.write(html);
+          document.close();
+        }
+
+        // Bij het openen: is er een bewaarde sleutel? Dan meteen ontsleutelen.
+        async function start() {
+          const saved = localStorage.getItem(STORAGE_KEY);
+          if (saved) {
+            try {
+              show(await decrypt(fromBase64(saved)));
+              return;
+            } catch (error) {
+              // De sleutel past niet meer (bijvoorbeeld omdat het wachtwoord is veranderd).
+              localStorage.removeItem(STORAGE_KEY);
+            }
+          }
+          form.hidden = false;
+          passwordField.focus();
+        }
+
+        form.addEventListener('submit', async (event) => {
+          event.preventDefault();
+          message.textContent = 'Even geduld…';
+          try {
+            const rawKey = await keyFromPassword(passwordField.value);
+            const html = await decrypt(rawKey);
+            if (rememberBox.checked) {
+              localStorage.setItem(STORAGE_KEY, toBase64(rawKey));
+            }
+            show(html);
+          } catch (error) {
+            message.textContent = 'Dit wachtwoord klopt niet.';
+            passwordField.select();
+          }
+        });
+
+        start();
+      })();
+    </script>
+  </body>
+</html>
